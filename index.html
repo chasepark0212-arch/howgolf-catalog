@@ -17,7 +17,13 @@
           <div class="brand-sub">해외 5개 카테고리 전수 정리 · 내부 참고 전용</div>
         </div>
       </div>
-      <div class="header-badge" id="headerSummary">데이터 불러오는 중...</div>
+      <div class="header-right">
+        <div class="snapshot-wrap">
+          <label class="snapshot-label" for="snapshotSelect">수집일</label>
+          <select id="snapshotSelect" class="snapshot-select" aria-label="수집 날짜 선택"></select>
+        </div>
+        <a id="csvDownloadLink" class="btn-csv" href="./data/history/2026-11-30/products.csv" download="howgolf_2026-11-30.csv">CSV 다운로드</a>
+      </div>
     </div>
   </header>
 
@@ -101,7 +107,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>출처: <strong>howgolf.co.kr</strong> · 수집일: <strong>2026-11-30</strong></div>
+      <div>출처: <strong>howgolf.co.kr</strong> · 수집일: <strong id="footerDate">2026-11-30</strong></div>
       <div class="footer-notice">내부 참고용 자료 (외부 배포 금지)</div>
     </div>
   </footer>
@@ -110,6 +116,8 @@
     const CATEGORIES = ['전체', '항공패키지', '일본골프', '중국골프', '동남아골프', '기타지역'];
 
     const state = {
+      snapshots: [],
+      activeDate: '2026-11-30',
       products: [],
       category: '전체',
       search: '',
@@ -353,19 +361,59 @@
       });
     }
 
+    async function loadSnapshot(snap) {
+      state.activeDate = snap.date;
+      const csvLink = document.getElementById('csvDownloadLink');
+      csvLink.href = snap.csv || './data/products.csv';
+      csvLink.setAttribute('download', `howgolf_${snap.date}.csv`);
+      document.getElementById('footerDate').textContent = snap.date;
+
+      const res = await fetch(snap.json);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      state.products = await res.json();
+      state.category = '전체';
+      renderCategoryTabs();
+      populateFilterOptions();
+      renderCatalog();
+    }
+
     async function init() {
       bindEvents();
+      const snapSel = document.getElementById('snapshotSelect');
+      snapSel.addEventListener('change', async e => {
+        const snap = state.snapshots.find(s => s.date === e.target.value);
+        if (snap) {
+          try {
+            await loadSnapshot(snap);
+          } catch (err) {
+            document.getElementById('catalogGrid').innerHTML = `
+              <div class="empty-state">
+                <h3>${escapeHtml(snap.date)} 데이터를 불러오지 못했습니다</h3>
+                <p>${escapeHtml(err.message)}</p>
+              </div>
+            `;
+          }
+        }
+      });
+
       try {
-        const res = await fetch('./data/products.json');
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        state.products = await res.json();
-        document.getElementById('headerSummary').textContent =
-          `총 ${state.products.length.toLocaleString('ko-KR')}개 상품 · 2026-11-30 수집`;
-        renderCategoryTabs();
-        populateFilterOptions();
-        renderCatalog();
+        let snapshots = [];
+        try {
+          const sRes = await fetch('./data/snapshots.json');
+          if (sRes.ok) snapshots = await sRes.json();
+        } catch (_) {}
+
+        if (!Array.isArray(snapshots) || !snapshots.length) {
+          snapshots = [{ date: '2026-11-30', count: 140, json: './data/products.json', csv: './data/products.csv' }];
+        }
+
+        state.snapshots = snapshots;
+        snapSel.innerHTML = snapshots.map(s =>
+          `<option value="${escapeHtml(s.date)}">${escapeHtml(s.date)} (${s.count}개)</option>`
+        ).join('');
+
+        await loadSnapshot(snapshots[0]);
       } catch (err) {
-        document.getElementById('headerSummary').textContent = '데이터 로드 실패';
         document.getElementById('catalogGrid').innerHTML = `
           <div class="empty-state">
             <h3>상품 데이터를 불러오지 못했습니다</h3>

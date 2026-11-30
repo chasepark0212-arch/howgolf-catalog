@@ -29,11 +29,14 @@
 
 ---
 
-## 3. 저장소 구조
-- `index.html` : 순수 HTML/Vanilla JS 기반 정적 카탈로그 페이지 (`./data/products.json` 동적 로드)
+## 3. 저장소 구조 (단일 저장소 · 날짜별 누적 관리)
+매번 새 저장소/프로젝트를 만들지 않고, 이 저장소(`howgolf-catalog`) 안에 날짜별 폴더로 데이터를 계속 누적합니다.
+- `index.html` : 순수 HTML/Vanilla JS 기반 정적 카탈로그 페이지 (상단 **수집일 드롭다운**으로 날짜별 전환 + CSV 다운로드)
 - `style.css` : 그린 포인트·화이트 배경·Pretendard 폰트·반응형 카드 그리드(데스크톱 4열 / 태블릿 2열 / 모바일 1열)
-- `data/products.json` : 전체 140개 상품 구조화 데이터
-- `data/products.csv` : Excel 한글 호환 UTF-8(BOM) 내보내기 파일
+- `data/snapshots.json` : 날짜별 수집 스냅샷 목록(최신순)
+- `data/history/YYYY-MM-DD/products.json` : 해당 수집일의 전체 상품 JSON 스냅샷
+- `data/history/YYYY-MM-DD/products.csv` : 해당 수집일의 Excel 한글 호환 CSV(UTF-8 BOM)
+- `data/products.json` · `data/products.csv` : 항상 최신 수집일 기준 복사본 유지
 - `README.md` : 수집 개요 및 데이터 필드 설명
 
 ---
