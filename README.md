@@ -32,7 +32,9 @@
 ## 3. 저장소 구조 (단일 저장소 · 날짜별 누적 관리)
 매번 새 저장소/프로젝트를 만들지 않고, 이 저장소(`howgolf-catalog`) 안에 날짜별 폴더로 데이터를 계속 누적합니다.
 - `index.html` : 순수 HTML/Vanilla JS 기반 정적 카탈로그 페이지 (상단 **수집일 드롭다운**으로 날짜별 전환 + CSV 다운로드)
-- `style.css` : 그린 포인트·화이트 배경·Pretendard 폰트·반응형 카드 그리드(데스크톱 4열 / 태블릿 2열 / 모바일 1열)
+- `style.css` : 그린 포인트·화이트 배경·G마켓 산스(Gmarket Sans) 자체 호스팅 웹폰트·반응형 카드 그리드(데스크톱 4열 / 태블릿 2열 / 모바일 1열)
+- `assets/fonts/` : G마켓 산스 WOFF2 웹폰트 (`Light` · `Medium` · `Bold`)
+- `assets/images/` : 다른 각도(Multi-Angle Reshoot)로 재촬영된 썸네일 이미지 (`800×500`, 16:10 JPEG)
 - `data/snapshots.json` : 날짜별 수집 스냅샷 목록(최신순)
 - `data/history/YYYY-MM-DD/products.json` : 해당 수집일의 전체 상품 JSON 스냅샷
 - `data/history/YYYY-MM-DD/products.csv` : 해당 수집일의 Excel 한글 호환 CSV(UTF-8 BOM)
