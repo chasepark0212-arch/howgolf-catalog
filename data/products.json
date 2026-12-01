@@ -601,7 +601,7 @@
       "./assets/gallery/gal_021.jpg",
       "./assets/gallery/gal_022.jpg",
       "./assets/gallery/gal_023.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/츄라오챠드CC (24).jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/gal_024.jpg",
       "./assets/gallery/gal_025.jpg",
       "./assets/gallery/gal_026.jpg"
     ],
@@ -1174,7 +1174,7 @@
     "thumbnail_url": "./assets/images/img_014.jpg",
     "gallery_urls": [
       "./assets/images/img_014.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/케도인_CC2.jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/gal_048.jpg",
       "./assets/gallery/gal_049.jpg",
       "./assets/gallery/gal_050.jpg",
       "./assets/images/img_014.jpg",
@@ -1546,12 +1546,12 @@
     "gallery_urls": [
       "./assets/images/img_018.jpg",
       "./assets/images/img_010.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/20260710_160725.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/호텔외관1_9EaOVbD.png?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/gal_056.jpg",
+      "./assets/gallery/gal_057.jpg",
       "./assets/images/img_010.jpg",
       "./assets/gallery/gal_036.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/가고시마 남국CC (43).jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/가고시마 남국CC (23).jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/gal_058.jpg",
+      "./assets/gallery/gal_059.jpg",
       "./assets/gallery/gal_041.jpg",
       "./assets/gallery/gal_042.jpg"
     ],
@@ -1658,7 +1658,7 @@
     "thumbnail_url": "./assets/images/img_009.jpg",
     "gallery_urls": [
       "./assets/images/img_009.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/시사이드CC (29).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/gal_060.jpg",
       "./assets/gallery/gal_041.jpg",
       "./assets/gallery/gal_033.jpg",
       "./assets/gallery/gal_034.jpg",
@@ -1723,12 +1723,12 @@
       "./assets/gallery/gal_061.jpg",
       "./assets/gallery/gal_062.jpg",
       "./assets/images/img_020.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/도쿠시마CC_2.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/도쿠시마CC_3.jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/gal_063.jpg",
+      "./assets/gallery/gal_064.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/그란디_나루토_17.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/그란디_나루토_16.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/J클래식_1.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/J클래식_2.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_066.jpg",
+      "./assets/gallery/gal_067.jpg",
+      "./assets/gallery/gal_068.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/65174",
     "collected_at": "2026-11-30T07:56:33.285Z",
@@ -1788,10 +1788,10 @@
       "./assets/gallery/gal_062.jpg",
       "./assets/gallery/gal_061.jpg",
       "./assets/images/img_019.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/도쿠시마CC_2.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/도쿠시마CC_3.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/J클래식_1.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/J클래식_2.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_063.jpg",
+      "./assets/gallery/gal_064.jpg",
+      "./assets/gallery/gal_067.jpg",
+      "./assets/gallery/gal_068.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/65172",
     "collected_at": "2026-11-30T07:58:47.195Z",
@@ -1845,15 +1845,15 @@
     "thumbnail_url": "./assets/images/img_021.jpg",
     "gallery_urls": [
       "./assets/images/img_021.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/비잔GC_4.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/선피아GC_3.jpeg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/JR클레멘트.jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/타카가와_동_도쿠시마GC_4.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/타카가와_동_도쿠시마GC_5.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/비잔GC_5.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/비잔GC_2.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/선피아GC_1.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/선피아GC_2.jpeg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_069.jpg",
+      "./assets/gallery/gal_070.jpg",
+      "./assets/gallery/gal_071.jpg",
+      "./assets/gallery/gal_072.jpg",
+      "./assets/gallery/gal_073.jpg",
+      "./assets/gallery/gal_074.jpg",
+      "./assets/gallery/gal_075.jpg",
+      "./assets/gallery/gal_076.jpg",
+      "./assets/gallery/gal_077.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/59970",
     "collected_at": "2026-11-30T07:58:52.296Z",
@@ -1915,13 +1915,13 @@
     "thumbnail_url": "./assets/images/img_022.jpg",
     "gallery_urls": [
       "./assets/images/img_022.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/선피아GC_2.jpeg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/타카가와_동_도쿠시마GC_4.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/JR클레멘트.jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/타카가와_동_도쿠시마GC_4.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/타카가와_동_도쿠시마GC_5.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/비잔GC_5.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/비잔GC_2.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_077.jpg",
+      "./assets/gallery/gal_072.jpg",
+      "./assets/gallery/gal_071.jpg",
+      "./assets/gallery/gal_072.jpg",
+      "./assets/gallery/gal_073.jpg",
+      "./assets/gallery/gal_074.jpg",
+      "./assets/gallery/gal_075.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/59964",
     "collected_at": "2026-11-30T08:04:58.272Z",
@@ -1974,11 +1974,11 @@
     "thumbnail_url": "./assets/images/img_023.jpg",
     "gallery_urls": [
       "./assets/images/img_023.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/사츠마CC8.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/사츠마_리조트_골프코스.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/사츠마 리조트 객실.jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/Y335865785.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/2_Fk4pern.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_078.jpg",
+      "./assets/gallery/gal_079.jpg",
+      "./assets/gallery/gal_080.jpg",
+      "./assets/gallery/gal_081.jpg",
+      "./assets/gallery/gal_082.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62808",
     "collected_at": "2026-11-30T08:01:03.940Z",
@@ -2040,7 +2040,7 @@
     "gallery_urls": [
       "./assets/images/img_024.jpg",
       "./assets/gallery/gal_032.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/공항36CC_2.jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/gal_083.jpg",
       "./assets/gallery/gal_034.jpg",
       "./assets/gallery/gal_034.jpg",
       "./assets/gallery/gal_035.jpg",
@@ -2156,7 +2156,7 @@
       "./assets/images/img_025.jpg",
       "./assets/gallery/gal_030.jpg",
       "./assets/gallery/gal_028.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/더펄스 호텔 서관 (70).jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/gal_084.jpg",
       "./assets/gallery/gal_028.jpg",
       "./assets/gallery/gal_030.jpg"
     ],
@@ -2208,12 +2208,12 @@
     "gallery_urls": [
       "./assets/images/img_026.jpg",
       "./assets/images/img_019.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/그란디_나루토_19.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/그란디_나루토_40.jpeg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/gal_085.jpg",
+      "./assets/gallery/gal_086.jpg",
       "./assets/gallery/gal_061.jpg",
       "./assets/images/img_019.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/그란디_나루토_17.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/그란디_나루토_16.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_066.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/59934",
     "collected_at": "2026-11-30T08:01:38.316Z",
@@ -2270,13 +2270,13 @@
     "thumbnail_url": "./assets/images/img_027.jpg",
     "gallery_urls": [
       "./assets/images/img_027.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/그란디_나루토_33.jpeg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/gal_087.jpg",
       "./assets/images/img_019.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/그란디_나루토_38.jpeg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/gal_088.jpg",
       "./assets/gallery/gal_061.jpg",
       "./assets/images/img_019.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/그란디_나루토_17.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/그란디_나루토_16.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_066.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/59931",
     "collected_at": "2026-11-30T08:01:43.442Z",
@@ -2349,15 +2349,15 @@
     "thumbnail_url": "./assets/images/img_028.jpg",
     "gallery_urls": [
       "./assets/images/img_028.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/니시후지CC_1.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/램브란트CC_1.png?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/gal_089.jpg",
+      "./assets/gallery/gal_090.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/램브란트CC_3.png?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/리버후지CC_3.png?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/gal_092.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/리버후지CC_2.png?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/미시마CC_3.png?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/미시마CC_2.png?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/gal_094.jpg",
+      "./assets/gallery/gal_095.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/후지차산CC_3.png?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/후지차산CC_2.png?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_097.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/55491",
     "collected_at": "2026-11-30T08:02:11.609Z",
@@ -2452,11 +2452,11 @@
     "thumbnail_url": "./assets/images/img_029.jpg",
     "gallery_urls": [
       "./assets/images/img_029.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/레인보우CC (12).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/레인보우CC (3).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/메인호텔 (11).jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/레인보우CC (12).jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/레인보우CC (5).jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_098.jpg",
+      "./assets/gallery/gal_099.jpg",
+      "./assets/gallery/gal_100.jpg",
+      "./assets/gallery/gal_098.jpg",
+      "./assets/gallery/gal_101.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/64088",
     "collected_at": "2026-11-30T08:02:16.626Z",
@@ -2555,7 +2555,7 @@
     "gallery_urls": [
       "./assets/images/img_030.jpg",
       "./assets/gallery/gal_028.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/타카치호CC (26).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/gal_102.jpg",
       "./assets/gallery/gal_047.jpg",
       "./assets/gallery/gal_028.jpg",
       "./assets/gallery/gal_030.jpg"
@@ -2629,11 +2629,11 @@
     "thumbnail_url": "./assets/images/img_031.jpg",
     "gallery_urls": [
       "./assets/images/img_031.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/해협_CC_4.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/해협_CC_7.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/플리포트_5성_호텔_4.jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/해협_CC_7.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/해협_CC_6.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_103.jpg",
+      "./assets/gallery/gal_104.jpg",
+      "./assets/gallery/gal_105.jpg",
+      "./assets/gallery/gal_104.jpg",
+      "./assets/gallery/gal_106.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/66157",
     "collected_at": "2026-11-30T08:02:44.165Z",
@@ -2694,11 +2694,11 @@
     "thumbnail_url": "./assets/images/img_032.jpg",
     "gallery_urls": [
       "./assets/images/img_032.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/그림1.jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/gal_107.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/그림2.png?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/봉황산_호텔_1.png?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/gal_109.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/그림2.png?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/그림1.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_107.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/65659",
     "collected_at": "2026-11-30T08:03:05.734Z",
@@ -2761,9 +2761,9 @@
       "./assets/images/img_033.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/봉황산CC_11.png?w=213&h=140&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/그림2.png?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/봉황산_호텔_1.png?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/gal_109.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/그림2.png?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/그림1.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_107.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/65680",
     "collected_at": "2026-11-30T08:03:10.927Z",
@@ -2822,13 +2822,13 @@
       "./assets/images/img_034.jpg",
       "./assets/images/img_035.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/신동양CC_8.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/시산_온천호텔_9.jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/gal_112.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/신동양CC_5.jpg?w=413&h=330&q=90&f=cover",
       "./assets/images/img_035.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/온천CC_7.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/온천CC_6.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/해협_CC_7.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/해협_CC_6.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_115.jpg",
+      "./assets/gallery/gal_104.jpg",
+      "./assets/gallery/gal_106.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/66092",
     "collected_at": "2026-11-30T08:03:33.209Z",
@@ -2885,14 +2885,14 @@
     "gallery_urls": [
       "./assets/images/img_035.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/신동양CC_5.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/신동양CC_6.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/시산_온천호텔_9.jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/해협_CC_7.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/해협_CC_6.jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/gal_116.jpg",
+      "./assets/gallery/gal_112.jpg",
+      "./assets/gallery/gal_104.jpg",
+      "./assets/gallery/gal_106.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/신동양CC_5.jpg?w=413&h=330&q=90&f=cover",
       "./assets/images/img_035.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/온천CC_7.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/온천CC_6.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_115.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/66044",
     "collected_at": "2026-11-30T08:03:38.483Z",
@@ -2938,10 +2938,10 @@
     "gallery_urls": [
       "./assets/images/img_036.jpg",
       "./assets/images/img_039.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/일피랑cc_5_1.jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/gal_117.jpg",
       "./assets/images/img_040.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/일피랑cc_1_1.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/일피랑cc_5_1.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_117.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/65281",
     "collected_at": "2026-11-30T08:04:00.832Z",
@@ -3163,10 +3163,10 @@
     "gallery_urls": [
       "./assets/images/img_039.jpg",
       "./assets/images/img_036.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/일피랑cc_5_1.jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/gal_117.jpg",
       "./assets/images/img_040.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/일피랑cc_1_1.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/일피랑cc_5_1.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_117.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/53964",
     "collected_at": "2026-11-30T08:06:03.354Z",
@@ -3214,7 +3214,7 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/일피랑cc_4_1.jpg?w=213&h=140&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/훈정운가_호텔_9_1.jpg?w=542&h=550&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/일피랑cc_1_1.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/일피랑cc_5_1.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_117.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/53971",
     "collected_at": "2026-11-30T08:06:08.856Z",
@@ -8087,8 +8087,8 @@
       "./assets/gallery/gal_033.jpg",
       "./assets/gallery/gal_034.jpg",
       "./assets/gallery/gal_035.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/가고시마 남국CC (43).jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/가고시마 남국CC (23).jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/gal_058.jpg",
+      "./assets/gallery/gal_059.jpg",
       "./assets/images/img_010.jpg",
       "./assets/gallery/gal_036.jpg",
       "./assets/gallery/gal_032.jpg",
@@ -8199,7 +8199,7 @@
     "thumbnail_url": "./assets/images/img_089.jpg",
     "gallery_urls": [
       "./assets/images/img_089.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/시사이드CC (29).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/gal_060.jpg",
       "./assets/images/img_010.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/스마일_호텔_가고시마_화실.jpg?w=542&h=550&q=90&f=cover",
       "./assets/gallery/gal_034.jpg",
@@ -8301,11 +8301,11 @@
     "thumbnail_url": "./assets/images/img_090.jpg",
     "gallery_urls": [
       "./assets/images/img_090.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/사츠마_리조트_골프코스.jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/gal_079.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/사츠마리조트_골프코스1.jpg?w=213&h=140&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/사츠마CC.jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/Y335865785.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/2_Fk4pern.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_081.jpg",
+      "./assets/gallery/gal_082.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/49827",
     "collected_at": "2026-11-30T08:29:34.893Z",
@@ -8624,12 +8624,12 @@
     "gallery_urls": [
       "./assets/images/img_093.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/국제C (20).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/시사이드CC (29).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/gal_060.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/그란세레소 가고시마 텐몬칸 답사 (11).jpg?w=542&h=550&q=90&f=cover",
       "./assets/images/img_010.jpg",
       "./assets/gallery/gal_036.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/가고시마 남국CC (43).jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/가고시마 남국CC (23).jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/gal_058.jpg",
+      "./assets/gallery/gal_059.jpg",
       "./assets/gallery/gal_041.jpg",
       "./assets/gallery/gal_042.jpg"
     ],
@@ -8843,7 +8843,7 @@
       "./assets/images/img_095.jpg",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/타카치호 C.C  (46).jpg?w=213&h=140&q=90&f=cover",
       "./assets/gallery/gal_027.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/더펄스 호텔 서관 (70).jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/gal_084.jpg",
       "./assets/gallery/gal_028.jpg",
       "./assets/gallery/gal_030.jpg"
     ],
@@ -9058,8 +9058,8 @@
       "./assets/gallery/gal_040.jpg",
       "./assets/images/img_010.jpg",
       "./assets/gallery/gal_036.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/가고시마 남국CC (43).jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/가고시마 남국CC (23).jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/gal_058.jpg",
+      "./assets/gallery/gal_059.jpg",
       "./assets/gallery/gal_034.jpg",
       "./assets/gallery/gal_035.jpg",
       "./assets/gallery/gal_041.jpg",
@@ -11887,7 +11887,7 @@
       "./assets/gallery/gal_021.jpg",
       "./assets/gallery/gal_022.jpg",
       "./assets/gallery/gal_023.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/츄라오챠드CC (24).jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/gal_024.jpg"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62768",
     "collected_at": "2026-11-30T08:41:32.450Z",
@@ -12229,7 +12229,7 @@
       "./assets/gallery/gal_021.jpg",
       "./assets/gallery/gal_022.jpg",
       "./assets/gallery/gal_023.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/츄라오챠드CC (24).jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/gal_024.jpg",
       "./assets/gallery/gal_025.jpg",
       "./assets/gallery/gal_026.jpg"
     ],
