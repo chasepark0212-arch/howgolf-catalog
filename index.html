@@ -108,9 +108,43 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>출처: <strong>howgolf.co.kr</strong> · 수집일: <strong id="footerDate">2026-11-30</strong></div>
-      <div class="footer-notice">내부 참고용 자료 (외부 배포 금지)</div>
+      <div class="footer-notice">마이티골프 자체 소개 문구 적용 완료 · 내부 참고용</div>
     </div>
   </footer>
+
+  <div class="detail-modal-backdrop" id="detailModalBackdrop" aria-hidden="true">
+    <div class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <span class="modal-badge" id="modalBadge"></span>
+          <h2 class="modal-title" id="modalTitle"></h2>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="닫기">&times;</button>
+      </div>
+      <div class="modal-body">
+        <img class="modal-hero" id="modalHero" src="" alt="" />
+        <div class="modal-specs" id="modalSpecs"></div>
+        <div class="modal-section">
+          <div class="modal-section-head">
+            <h3 class="modal-section-title">마이티골프 상품 소개</h3>
+            <button type="button" class="btn-copy-intro" id="modalCopyBtn">문구 복사</button>
+          </div>
+          <p class="modal-intro-box" id="modalIntro"></p>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">SEO 메타 정보</h3>
+          <div class="modal-seo-box">
+            <div><strong>Title:</strong> <span id="modalSeoTitle"></span></div>
+            <div><strong>Description:</strong> <span id="modalSeoDesc"></span></div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a class="btn-modal-link" id="modalDetailLink" href="#" target="_blank" rel="noopener noreferrer">원본 참고 페이지 열기 ↗</a>
+        <button type="button" class="btn-modal-close" id="modalCloseFooterBtn">닫기</button>
+      </div>
+    </div>
+  </div>
 
   <script>
     const CATEGORIES = ['전체', '항공패키지', '일본골프', '중국골프', '동남아골프', '기타지역'];
@@ -209,7 +243,8 @@
         if (q) {
           const titleHit = (p.title || '').toLowerCase().includes(q);
           const courseHit = (p.golf_courses || []).some(c => c.toLowerCase().includes(q));
-          if (!titleHit && !courseHit) return false;
+          const copyHit = (p.intro_copy || '').toLowerCase().includes(q);
+          if (!titleHit && !courseHit && !copyHit) return false;
         }
 
         if (state.priceRange !== 'ALL') {
@@ -281,11 +316,11 @@
         const priceDisplay = p.price_min ? `${fmtKrw(p.price_min)}~` : escapeHtml(p.price_raw || '가격 문의');
 
         return `
-          <a
+          <article
             class="product-card"
-            href="${escapeHtml(p.detail_url)}"
-            target="_blank"
-            rel="noopener noreferrer"
+            role="button"
+            tabindex="0"
+            data-product-id="${escapeHtml(p.product_id)}"
           >
             <div class="card-thumb-wrap">
               <img
@@ -305,14 +340,62 @@
               <div class="card-courses">
                 <span>${shownCourses || '골프장 정보 상세 확인'}${extraCourses}</span>
               </div>
+              ${p.intro_copy ? `<p class="card-desc">${escapeHtml(p.intro_copy)}</p>` : ''}
               <div class="card-footer">
                 <span class="price-label">최저가</span>
                 <span class="price-value">${priceDisplay}</span>
               </div>
             </div>
-          </a>
+          </article>
         `;
       }).join('');
+    }
+
+    function openDetailModal(productId) {
+      const p = state.products.find(x => String(x.product_id) === String(productId));
+      if (!p) return;
+      const backdrop = document.getElementById('detailModalBackdrop');
+      const regionLabel = p.sub_region ? `${p.category} · ${p.sub_region}` : p.category;
+      const priceDisplay = p.price_min ? `${fmtKrw(p.price_min)}~` : (p.price_raw || '가격 문의');
+      document.getElementById('modalBadge').textContent = `${regionLabel} · #${p.product_id}`;
+      document.getElementById('modalTitle').textContent = p.title || '';
+      const hero = document.getElementById('modalHero');
+      hero.src = p.thumbnail_url || '';
+      hero.alt = p.title || '';
+
+      const specs = [
+        { label: '여행 기간', val: normDuration(p.duration) || '문의' },
+        { label: '라운드', val: p.rounds || '문의' },
+        { label: '골프장', val: (p.golf_courses || []).join(', ') || '상세 확인' },
+        { label: '숙소', val: p.hotel || '상세 확인' },
+        { label: '항공', val: p.airline || '항공 제외 / 별도 확인' },
+        { label: '최저가', val: priceDisplay }
+      ];
+      document.getElementById('modalSpecs').innerHTML = specs.map(s => `
+        <div class="modal-spec-item">
+          <span class="modal-spec-label">${escapeHtml(s.label)}</span>
+          <span class="modal-spec-val">${escapeHtml(s.val)}</span>
+        </div>
+      `).join('');
+
+      document.getElementById('modalIntro').textContent = p.intro_copy || '소개 문구가 등록되지 않았습니다.';
+      document.getElementById('modalSeoTitle').textContent = p.seo_title || '-';
+      document.getElementById('modalSeoDesc').textContent = p.seo_description || '-';
+      document.getElementById('modalDetailLink').href = p.detail_url || '#';
+      const copyBtn = document.getElementById('modalCopyBtn');
+      copyBtn.textContent = '문구 복사';
+      copyBtn.dataset.copyText = p.intro_copy || '';
+
+      backdrop.classList.add('open');
+      backdrop.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeDetailModal() {
+      const backdrop = document.getElementById('detailModalBackdrop');
+      backdrop.classList.remove('open');
+      backdrop.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
     }
 
     function bindEvents() {
@@ -359,6 +442,42 @@
           renderCatalog();
         });
       });
+
+      const grid = document.getElementById('catalogGrid');
+      grid.addEventListener('click', e => {
+        const card = e.target.closest('.product-card');
+        if (card && card.dataset.productId) openDetailModal(card.dataset.productId);
+      });
+      grid.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          const card = e.target.closest('.product-card');
+          if (card && card.dataset.productId) {
+            e.preventDefault();
+            openDetailModal(card.dataset.productId);
+          }
+        }
+      });
+
+      const backdrop = document.getElementById('detailModalBackdrop');
+      backdrop.addEventListener('click', e => {
+        if (e.target === backdrop) closeDetailModal();
+      });
+      document.getElementById('modalCloseBtn').addEventListener('click', closeDetailModal);
+      document.getElementById('modalCloseFooterBtn').addEventListener('click', closeDetailModal);
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && backdrop.classList.contains('open')) closeDetailModal();
+      });
+      document.getElementById('modalCopyBtn').addEventListener('click', async e => {
+        const text = e.currentTarget.dataset.copyText || '';
+        if (!text) return;
+        try {
+          await navigator.clipboard.writeText(text);
+          e.currentTarget.textContent = '복사 완료!';
+          setTimeout(() => { document.getElementById('modalCopyBtn').textContent = '문구 복사'; }, 1500);
+        } catch (_) {
+          e.currentTarget.textContent = '복사 실패';
+        }
+      });
     }
 
     async function loadSnapshot(snap) {
@@ -368,7 +487,7 @@
       csvLink.setAttribute('download', `howgolf_${snap.date}.csv`);
       document.getElementById('footerDate').textContent = snap.date;
 
-      const res = await fetch(snap.json);
+      const res = await fetch(snap.json, { cache: 'no-store' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       state.products = await res.json();
       state.category = '전체';
