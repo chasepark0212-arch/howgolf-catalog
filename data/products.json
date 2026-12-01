@@ -409,7 +409,7 @@
       "항공불포함",
       "3박 4일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/가고시마 7C 케도인 3박4일 항공팩.png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_004.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/가고시마 7C 케도인 3박4일 항공팩.png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/케도인1.jpg?w=213&h=140&q=90&f=cover",
@@ -420,7 +420,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/케도인4.jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/47607",
-    "collected_at": "2026-11-30T07:52:51.266Z"
+    "collected_at": "2026-11-30T07:52:51.266Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/가고시마 7C 케도인 3박4일 항공팩.png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "52255",
@@ -1955,7 +1956,7 @@
       "비행기",
       "2박 3일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/도쿠시마항공팩1.png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_022.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/도쿠시마항공팩1.png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/선피아GC_2.jpeg?w=213&h=140&q=90&f=cover",
@@ -1967,7 +1968,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/비잔GC_2.jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/59964",
-    "collected_at": "2026-11-30T08:04:58.272Z"
+    "collected_at": "2026-11-30T08:04:58.272Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/도쿠시마항공팩1.png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "62808",
@@ -3083,7 +3085,7 @@
       "비행기",
       "3박 4일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/미션힐3_xZwyswL.png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_037.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/미션힐3_xZwyswL.png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/미션힐1_lACpoBM.png?w=213&h=140&q=90&f=cover",
@@ -3093,7 +3095,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/해구_미션힐CC_11_1.jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/65274",
-    "collected_at": "2026-11-30T08:04:05.773Z"
+    "collected_at": "2026-11-30T08:04:05.773Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/미션힐3_xZwyswL.png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "53990",
@@ -3152,7 +3155,7 @@
       "비행기",
       "4박 5일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/미션힐3_xZwyswL.png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_037.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/미션힐3_xZwyswL.png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/해구_미션힐CC_6_1.jpg?w=213&h=140&q=90&f=cover",
@@ -3162,7 +3165,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/해구_미션힐CC_11_1.jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/53990",
-    "collected_at": "2026-11-30T08:04:30.118Z"
+    "collected_at": "2026-11-30T08:04:30.118Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/미션힐3_xZwyswL.png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "53984",
@@ -5830,7 +5834,7 @@
       "비행기",
       "3박 5일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/닌빈로얄.png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_062.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/닌빈로얄.png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/DJI_0134.JPG?w=213&h=140&q=90&f=cover",
@@ -5840,7 +5844,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/로얄2.png?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/48311",
-    "collected_at": "2026-11-30T08:18:27.517Z"
+    "collected_at": "2026-11-30T08:18:27.517Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/닌빈로얄.png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "65415",
@@ -5957,7 +5962,7 @@
       "가성비골프",
       "3박 5일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/이글릿지1.jpg?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_063.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/이글릿지1.jpg?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/1_BLGNhCE.jpg?w=213&h=140&q=90&f=cover",
@@ -5965,7 +5970,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/퀘스트호텔_FKZYZaG.jpg?w=542&h=550&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/65415",
-    "collected_at": "2026-11-30T08:23:18.206Z"
+    "collected_at": "2026-11-30T08:23:18.206Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/이글릿지1.jpg?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "65316",
@@ -6548,7 +6554,7 @@
       "비행기",
       "3박 4일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/전국화원1.png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_069.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/전국화원1.png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/무봉2.jpg?w=213&h=140&q=90&f=cover",
@@ -6562,7 +6568,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/송바이링2.jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62917",
-    "collected_at": "2026-11-30T08:21:06.569Z"
+    "collected_at": "2026-11-30T08:21:06.569Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/전국화원1.png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "62930",
@@ -8156,7 +8163,7 @@
       "비행기",
       "5박 7일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/12_pK3WpIh.png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_083.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/12_pK3WpIh.png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/글랜메리cc (4).jpg?w=213&h=140&q=90&f=cover",
@@ -8166,7 +8173,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/글랜메리cc (3).jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/63224",
-    "collected_at": "2026-11-30T08:26:47.005Z"
+    "collected_at": "2026-11-30T08:26:47.005Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/12_pK3WpIh.png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "60807",
@@ -8276,7 +8284,7 @@
       "비행기",
       "7박 9일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/43_6NZPWsp.png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_084.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/43_6NZPWsp.png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (5).jpg?w=213&h=140&q=90&f=cover",
@@ -8286,7 +8294,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (8).jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/60807",
-    "collected_at": "2026-11-30T08:26:52.369Z"
+    "collected_at": "2026-11-30T08:26:52.369Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/43_6NZPWsp.png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "60805",
@@ -8635,7 +8644,7 @@
       "2인 플레이 가능",
       "3박 4일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/케도인항공팩_0y1Qr46.png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_087.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/케도인항공팩_0y1Qr46.png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/케도인5.jpg?w=213&h=140&q=90&f=cover",
@@ -8651,7 +8660,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/케도인4.jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/48769",
-    "collected_at": "2026-11-30T08:28:32.706Z"
+    "collected_at": "2026-11-30T08:28:32.706Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/케도인항공팩_0y1Qr46.png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "65286",
@@ -8885,7 +8895,7 @@
       "비행기",
       "4박 5일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/치란CC (2).jpg?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_088.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/치란CC (2).jpg?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/시사이드C (2).jpg?w=213&h=140&q=90&f=cover",
@@ -8901,7 +8911,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/공항36CC_3.jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/65287",
-    "collected_at": "2026-11-30T08:29:03.456Z"
+    "collected_at": "2026-11-30T08:29:03.456Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/치란CC (2).jpg?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "65283",
@@ -9234,7 +9245,7 @@
       "비행기",
       "3박 4일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/더펄스_cklTDyH.png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_091.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/더펄스_cklTDyH.png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/타카치호 C.C  (32).jpg?w=213&h=140&q=90&f=cover",
@@ -9244,7 +9255,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/타카치호 C.C  (7).jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/64221",
-    "collected_at": "2026-11-30T08:30:54.976Z"
+    "collected_at": "2026-11-30T08:30:54.976Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/더펄스_cklTDyH.png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "62209",
@@ -10292,7 +10304,7 @@
       "비행기",
       "2박 3일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (7).jpg?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_100.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (7).jpg?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (2).jpg?w=213&h=140&q=90&f=cover",
@@ -10302,7 +10314,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (6).jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62412",
-    "collected_at": "2026-11-30T08:33:44.870Z"
+    "collected_at": "2026-11-30T08:33:44.870Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (7).jpg?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "62456",
@@ -11228,7 +11241,7 @@
       "비행기",
       "2박 3일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/즈이엔CC니시고베_3.jpg?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_108.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/즈이엔CC니시고베_3.jpg?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/즈이엔CC니시고베_2.jpg?w=213&h=140&q=90&f=cover",
@@ -11242,7 +11255,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/아크요카와GC_6.jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/57418",
-    "collected_at": "2026-11-30T08:35:42.551Z"
+    "collected_at": "2026-11-30T08:35:42.551Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/즈이엔CC니시고베_3.jpg?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "48876",
@@ -11959,7 +11973,7 @@
       "비행기",
       "2박 3일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/2_za4XiQr.png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_116.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/2_za4XiQr.png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/초시CC_6.jpg?w=213&h=140&q=90&f=cover",
@@ -11969,7 +11983,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/초시CC_8.jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/55717",
-    "collected_at": "2026-11-30T08:39:00.032Z"
+    "collected_at": "2026-11-30T08:39:00.032Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/2_za4XiQr.png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "55724",
@@ -12047,7 +12062,7 @@
       "비행기",
       "3박 4일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/68_YRzpBZ5.png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_117.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/68_YRzpBZ5.png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/초시CC_4.jpg?w=213&h=140&q=90&f=cover",
@@ -12057,7 +12072,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/초시CC_8.jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/55724",
-    "collected_at": "2026-11-30T08:39:27.023Z"
+    "collected_at": "2026-11-30T08:39:27.023Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/68_YRzpBZ5.png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "62753",
@@ -12672,7 +12688,7 @@
       "비행기",
       "3박 4일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/하쿠류쿠CC7.jpg?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_122.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/하쿠류쿠CC7.jpg?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/오노미치_GC12.jpg?w=213&h=140&q=90&f=cover",
@@ -12686,7 +12702,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/혼고_컨트리클럽6.jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/55914",
-    "collected_at": "2026-11-30T08:40:36.437Z"
+    "collected_at": "2026-11-30T08:40:36.437Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/하쿠류쿠CC7.jpg?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "55889",
@@ -12798,7 +12815,7 @@
       "비행기",
       "2박 3일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/타케하라CC8.jpg?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_123.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/타케하라CC8.jpg?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/오노미치_GC12.jpg?w=213&h=140&q=90&f=cover",
@@ -12810,7 +12827,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/타케하라CC9.jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/55889",
-    "collected_at": "2026-11-30T08:44:49.585Z"
+    "collected_at": "2026-11-30T08:44:49.585Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/타케하라CC8.jpg?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "62910",
@@ -12920,7 +12938,7 @@
       "비행기",
       "3박 4일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/휴이트리조트 (6).jpg?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_124.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/휴이트리조트 (6).jpg?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/오키나와cc (5).jpg?w=213&h=140&q=90&f=cover",
@@ -12934,7 +12952,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/팜힐즈CC (11).jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62910",
-    "collected_at": "2026-11-30T08:41:06.107Z"
+    "collected_at": "2026-11-30T08:41:06.107Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/휴이트리조트 (6).jpg?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "62768",
@@ -13168,7 +13187,7 @@
       "비행기",
       "3박 4일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/사잔링크스CC (2).jpg?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_125.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/사잔링크스CC (2).jpg?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/사잔링크스CC (16).jpg?w=213&h=140&q=90&f=cover",
@@ -13182,7 +13201,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/사잔링크스CC (3).jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62857",
-    "collected_at": "2026-11-30T08:41:37.986Z"
+    "collected_at": "2026-11-30T08:41:37.986Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/사잔링크스CC (2).jpg?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "62879",
@@ -13293,7 +13313,7 @@
       "비행기",
       "3박 4일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/로와지르_나하1.png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_126.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/로와지르_나하1.png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/팜힐즈CC (1).jpg?w=213&h=140&q=90&f=cover",
@@ -13307,7 +13327,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/팜힐즈CC (11).jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62879",
-    "collected_at": "2026-11-30T08:42:04.230Z"
+    "collected_at": "2026-11-30T08:42:04.230Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/로와지르_나하1.png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "62870",
@@ -13416,7 +13437,7 @@
       "비행기",
       "3박 4일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/오키나와 실속 다색 석석패턴 3박4일 썸네일.png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_127.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/오키나와 실속 다색 석석패턴 3박4일 썸네일.png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/오키나와cc (5).jpg?w=213&h=140&q=90&f=cover",
@@ -13430,7 +13451,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/오키나와cc (5).jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62870",
-    "collected_at": "2026-11-30T08:42:09.994Z"
+    "collected_at": "2026-11-30T08:42:09.994Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/오키나와 실속 다색 석석패턴 3박4일 썸네일.png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "62889",
@@ -13539,7 +13561,7 @@
       "비행기",
       "3박 4일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/오키나와 휴이트 다색 조조패턴 3박4일 썸네일.png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_128.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/오키나와 휴이트 다색 조조패턴 3박4일 썸네일.png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/지앗타테라스CC (18).jpg?w=213&h=140&q=90&f=cover",
@@ -13553,7 +13575,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/팜힐즈CC (11).jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62889",
-    "collected_at": "2026-11-30T08:42:36.207Z"
+    "collected_at": "2026-11-30T08:42:36.207Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/오키나와 휴이트 다색 조조패턴 3박4일 썸네일.png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "62874",
@@ -13663,7 +13686,7 @@
       "비행기",
       "3박 4일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/오키나와 로와지르 나하 다색 3박4일 조조패턴 썸네일.jpg?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_129.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/오키나와 로와지르 나하 다색 3박4일 조조패턴 썸네일.jpg?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/오키나와cc (7).jpg?w=213&h=140&q=90&f=cover",
@@ -13677,7 +13700,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/팜힐즈CC (11).jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62874",
-    "collected_at": "2026-11-30T08:42:42.174Z"
+    "collected_at": "2026-11-30T08:42:42.174Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/오키나와 로와지르 나하 다색 3박4일 조조패턴 썸네일.jpg?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "62846",
@@ -13787,7 +13811,7 @@
       "비행기",
       "3박 4일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/일본 표지 (4).png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_130.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/일본 표지 (4).png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/사잔링크스CC (16).jpg?w=213&h=140&q=90&f=cover",
@@ -13801,7 +13825,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/팜힐즈CC (11).jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62846",
-    "collected_at": "2026-11-30T08:43:09.092Z"
+    "collected_at": "2026-11-30T08:43:09.092Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/일본 표지 (4).png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "51510",
@@ -13913,7 +13938,7 @@
       "동양의 몰디브",
       "3박 4일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/라이징선1.png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_131.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/라이징선1.png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/시기라베이_컨트리_클럽.jpg?w=213&h=140&q=90&f=cover",
@@ -13927,7 +13952,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/시기라베이_컨트리_클럽6.jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/51510",
-    "collected_at": "2026-11-30T08:43:41.864Z"
+    "collected_at": "2026-11-30T08:43:41.864Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/라이징선1.png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "63033",
@@ -14039,7 +14065,7 @@
       "비행기",
       "3박 4일"
     ],
-    "thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/브리즈베이_마리나1.png?w=526&h=auto&q=90&f=cover",
+    "thumbnail_url": "./assets/images/img_132.jpg",
     "gallery_urls": [
       "https://media.eoding.com/media/travelagent/1289/imagecontent/브리즈베이_마리나1.png?w=542&h=362&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/시기라베이_컨트리_클럽1.jpg?w=213&h=140&q=90&f=cover",
@@ -14053,7 +14079,8 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/시기라베이_컨트리_클럽6.jpg?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/63033",
-    "collected_at": "2026-11-30T08:43:48.676Z"
+    "collected_at": "2026-11-30T08:43:48.676Z",
+    "original_thumbnail_url": "https://media.eoding.com/media/travelagent/1289/imagecontent/브리즈베이_마리나1.png?w=526&h=auto&q=90&f=cover"
   },
   {
     "product_id": "63017",
