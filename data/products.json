@@ -2674,7 +2674,7 @@
       "./assets/gallery/japan-raembeuranteucc-gal090.webp",
       "./assets/gallery/japan-raembeuranteucc-gal091.webp",
       "./assets/gallery/japan-ribeohujicc-gal092.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/리버후지CC_2.png?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/japan-ribeohujicc-gal093.webp",
       "./assets/gallery/japan-misimacc-gal094.webp",
       "./assets/gallery/japan-misimacc-gal095.webp",
       "./assets/gallery/japan-hujichasancc-gal096.webp",
@@ -4370,11 +4370,11 @@
     "thumbnail_url": "./assets/images/malaysia-rompin-reseuntueo-img046.webp",
     "gallery_urls": [
       "./assets/images/malaysia-rompin-reseuntueo-img046.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/롬핀_골프_리조트의_해안_파노라마.png?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/맑은_하늘과_구름의_롬핀_CC.png?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/USGTF-KOREA_석대웅_프로_OUouc8J.png?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/롬핀_2.png?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/롬핀_1.png?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/malaysia-rompin-golf-resort-ui-haean-panorama-gal149.webp",
+      "./assets/gallery/malaysia-maleun-haneulgwa-gureumui-rompin-cc-gal150.webp",
+      "./assets/gallery/malaysia-usgtf-korea-seokdaeung-peuro-gal151.webp",
+      "./assets/gallery/malaysia-rompin-gal152.webp",
+      "./assets/gallery/malaysia-rompin-gal153.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/66502",
     "collected_at": "2026-11-30T08:09:00.417Z",
@@ -4438,9 +4438,9 @@
       "./assets/images/malaysia-golf-course-wireul-naneun-batik-eeo-img047.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/KG SAAS.jpg?w=213&h=140&q=90&f=cover",
       "./assets/gallery/malaysia-kg-saas-gal155.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/샤알람.jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/malaysia-syaalram-gal156.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/KG SAAS.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/KG SAAS (7).jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/malaysia-kg-saas-gal157.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/64447",
     "collected_at": "2026-11-30T08:12:17.579Z",
@@ -4504,17 +4504,17 @@
     "thumbnail_url": "./assets/images/malaysia-kgpa-img048.webp",
     "gallery_urls": [
       "./assets/images/malaysia-kgpa-img048.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/타식푸트라CC_7.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/그랜드_머큐어_쿠알라룸푸르_부킷_빈탕_1.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/그랜드_머큐어_쿠알라룸푸르_부킷_빈탕_7.jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/글랜메리cc (4).jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/글랜메리cc (3).jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/malaysia-tasikputeuracc-gal158.webp",
+      "./assets/gallery/malaysia-geuraendeu-meokyueo-kuala-lumpur-bukit-gal159.webp",
+      "./assets/gallery/malaysia-geuraendeu-meokyueo-kuala-lumpur-bukit-gal160.webp",
+      "./assets/gallery/malaysia-geulraenmericc-gal161.webp",
+      "./assets/gallery/malaysia-geulraenmericc-gal162.webp",
       "./assets/images/malaysia-kgpa-img048.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/KGPA_10.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/라만_푸트라_1.png?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/라만_푸트라_1.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/타식푸트라CC_7.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/타식푸트라CC_1.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/malaysia-kgpa-gal163.webp",
+      "./assets/gallery/malaysia-raman-puteura-gal164.webp",
+      "./assets/gallery/malaysia-raman-puteura-gal165.webp",
+      "./assets/gallery/malaysia-tasikputeuracc-gal158.webp",
+      "./assets/gallery/malaysia-tasikputeuracc-gal166.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/64872",
     "collected_at": "2026-11-30T08:12:22.782Z",
@@ -4588,11 +4588,11 @@
     "thumbnail_url": "./assets/images/malaysia-nilraiseupeuringseu-img049.webp",
     "gallery_urls": [
       "./assets/images/malaysia-nilraiseupeuringseu-img049.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/닐라이스프링스CC (4).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/닐라이스프링스CC (3).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/닐라이스프링스 리조트 (10).jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/닐라이스프링스CC (4).jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/닐라이스프링스CC (3).jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/malaysia-nilraiseupeuringseucc-gal167.webp",
+      "./assets/gallery/malaysia-nilraiseupeuringseucc-gal168.webp",
+      "./assets/gallery/malaysia-nilraiseupeuringseu-resort-gal169.webp",
+      "./assets/gallery/malaysia-nilraiseupeuringseucc-gal167.webp",
+      "./assets/gallery/malaysia-nilraiseupeuringseucc-gal168.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/64454",
     "collected_at": "2026-11-30T08:12:28.004Z",
@@ -4657,9 +4657,9 @@
     "gallery_urls": [
       "./assets/images/malaysia-beojayahilseu-img050.webp",
       "./assets/images/malaysia-beojayahilseu-img074.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (6).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/사뚜호텔.jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (5).jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-gal170.webp",
+      "./assets/gallery/malaysia-sattu-hotel-gal171.webp",
+      "./assets/gallery/malaysia-beojayahilseu-gal172.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/64448",
@@ -4722,11 +4722,11 @@
     "thumbnail_url": "./assets/images/malaysia-bangihanggongpaek-img051.webp",
     "gallery_urls": [
       "./assets/images/malaysia-bangihanggongpaek-img051.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (6)_OXYZLK0.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (1)_cRwpb25.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (8) (1).jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (6)_OXYZLK0.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (3)_3dyekL5.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/malaysia-bangicc-6-oxyzlk-gal173.webp",
+      "./assets/gallery/malaysia-bangicc-gal174.webp",
+      "./assets/gallery/malaysia-bangicc-8-gal175.webp",
+      "./assets/gallery/malaysia-bangicc-6-oxyzlk-gal173.webp",
+      "./assets/gallery/malaysia-bangicc-gal176.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/64451",
     "collected_at": "2026-11-30T08:10:24.523Z",
@@ -4829,15 +4829,15 @@
     "thumbnail_url": "./assets/images/thailand-geurinudeucc-img052.webp",
     "gallery_urls": [
       "./assets/images/thailand-geurinudeucc-img052.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/그린우드CC_1.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/호텔 제이 인스파이어드1.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/호텔 제이 인스파이어드 디럭스 시티뷰2.jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/파타비아 CC 8.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/파타비아 CC 4.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방프라CC_7.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방프라CC_6.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/트레저힐9.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/트레저힐8.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/thailand-geurinudeucc-gal177.webp",
+      "./assets/gallery/thailand-hotel-jei-inseupaieodeu-gal178.webp",
+      "./assets/gallery/thailand-hotel-jei-inseupaieodeu-direokseu-siti-gal179.webp",
+      "./assets/gallery/thailand-patabia-cc-gal180.webp",
+      "./assets/gallery/thailand-patabia-cc-gal181.webp",
+      "./assets/gallery/thailand-bangpeuracc-gal182.webp",
+      "./assets/gallery/thailand-bangpeuracc-gal183.webp",
+      "./assets/gallery/thailand-teurejeohil-gal184.webp",
+      "./assets/gallery/thailand-teurejeohil-gal185.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/61121",
     "collected_at": "2026-11-30T08:13:54.061Z",
@@ -4944,17 +4944,17 @@
     "thumbnail_url": "./assets/images/thailand-sentara-hotel-img053.webp",
     "gallery_urls": [
       "./assets/images/thailand-sentara-hotel-img053.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/왕노이CC_8.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/왕노이CC_9.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아유타야_센타라_호텔_1_1q8oFC6.jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/라차캄_CC_12.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/라차캄_CC_1.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/노턴랑싯_C_1.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/노턴랑싯_C_12.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/왕노이CC_9.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/왕노이CC_8.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방사이CC_12.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방사이CC_8.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/thailand-wangnoicc-gal186.webp",
+      "./assets/gallery/thailand-wangnoicc-gal187.webp",
+      "./assets/gallery/thailand-ayutaya-sentara-hotel-gal188.webp",
+      "./assets/gallery/thailand-rachakam-cc-gal189.webp",
+      "./assets/gallery/thailand-rachakam-cc-gal190.webp",
+      "./assets/gallery/thailand-noteonrangsit-c-gal191.webp",
+      "./assets/gallery/thailand-noteonrangsit-c-gal192.webp",
+      "./assets/gallery/thailand-wangnoicc-gal187.webp",
+      "./assets/gallery/thailand-wangnoicc-gal186.webp",
+      "./assets/gallery/thailand-bangsaicc-gal193.webp",
+      "./assets/gallery/thailand-bangsaicc-gal194.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/64238",
     "collected_at": "2026-11-30T08:14:24.765Z",
@@ -5068,17 +5068,17 @@
     "thumbnail_url": "./assets/images/thailand-di-aiyara-hotel-img054.webp",
     "gallery_urls": [
       "./assets/images/thailand-di-aiyara-hotel-img054.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/라차캄_CC_9.jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/thailand-rachakam-cc-gal195.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/아유타야cc_7.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/로얄방파인_2.jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/라차캄_CC_12.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/라차캄_CC_1.jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/thailand-royalbangpain-gal197.webp",
+      "./assets/gallery/thailand-rachakam-cc-gal189.webp",
+      "./assets/gallery/thailand-rachakam-cc-gal190.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/아유타야cc_7.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아유타야cc_9.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/노턴랑싯_C_1.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/노턴랑싯_C_12.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방사이CC_12.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방사이CC_8.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/thailand-ayutayacc-gal198.webp",
+      "./assets/gallery/thailand-noteonrangsit-c-gal191.webp",
+      "./assets/gallery/thailand-noteonrangsit-c-gal192.webp",
+      "./assets/gallery/thailand-bangsaicc-gal193.webp",
+      "./assets/gallery/thailand-bangsaicc-gal194.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62575",
     "collected_at": "2026-11-30T08:14:30.494Z",
@@ -5186,11 +5186,11 @@
     "thumbnail_url": "./assets/images/thailand-roteoseubaelricc-img055.webp",
     "gallery_urls": [
       "./assets/images/thailand-roteoseubaelricc-img055.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/로터스밸리CC (6).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/로터스밸리CC (4).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/사파야호텔 (2).jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/lotusvalley01.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/lamlukka01.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/thailand-roteoseubaelricc-gal199.webp",
+      "./assets/gallery/thailand-roteoseubaelricc-gal200.webp",
+      "./assets/gallery/thailand-sapaya-hotel-gal201.webp",
+      "./assets/gallery/thailand-lotusvalley-gal202.webp",
+      "./assets/gallery/thailand-lamlukka-gal203.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/64073",
     "collected_at": "2026-11-30T08:14:58.741Z",
@@ -5301,9 +5301,9 @@
       "./assets/images/thailand-reikeubyu-resort-img056.webp",
       "./assets/images/thailand-reikeubyucc-img058.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/레이크뷰CC (20).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/레이크뷰CC (21).jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/thailand-reikeubyucc-gal205.webp",
       "./assets/images/thailand-reikeubyucc-img058.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/레이크뷰CC (18).jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/thailand-reikeubyucc-gal206.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62538",
     "collected_at": "2026-11-30T08:15:04.506Z",
@@ -5400,11 +5400,11 @@
     "thumbnail_url": "./assets/images/thailand-roteoseubaelri-img057.webp",
     "gallery_urls": [
       "./assets/images/thailand-roteoseubaelri-img057.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/로터스밸리CC (5).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/로터스밸리CC (6).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/사파야호텔 (5).jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/lotusvalley01.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/lamlukka01.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/thailand-roteoseubaelricc-gal207.webp",
+      "./assets/gallery/thailand-roteoseubaelricc-gal199.webp",
+      "./assets/gallery/thailand-sapaya-hotel-gal208.webp",
+      "./assets/gallery/thailand-lotusvalley-gal202.webp",
+      "./assets/gallery/thailand-lamlukka-gal203.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/64065",
     "collected_at": "2026-11-30T08:15:31.589Z",
@@ -5514,11 +5514,11 @@
     "thumbnail_url": "./assets/images/thailand-reikeubyucc-img058.webp",
     "gallery_urls": [
       "./assets/images/thailand-reikeubyucc-img058.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/레이크뷰CC (35).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/레이크뷰CC (30).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/레이크뷰CC (39).jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/thailand-reikeubyucc-gal209.webp",
+      "./assets/gallery/thailand-reikeubyucc-gal210.webp",
+      "./assets/gallery/thailand-reikeubyucc-gal211.webp",
       "./assets/images/thailand-reikeubyucc-img058.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/레이크뷰CC (18).jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/thailand-reikeubyucc-gal206.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62534",
     "collected_at": "2026-11-30T08:16:59.276Z",
@@ -5622,15 +5622,15 @@
     "thumbnail_url": "./assets/images/thailand-di-aiyara-hotel-img054.webp",
     "gallery_urls": [
       "./assets/images/thailand-di-aiyara-hotel-img054.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/노턴랑싯_C_1.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/왕노이CC_8.jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/thailand-noteonrangsit-c-gal191.webp",
+      "./assets/gallery/thailand-wangnoicc-gal186.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/디 아이야라 호텔 (9).png?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/라차캄_CC_12.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/라차캄_CC_1.jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/thailand-rachakam-cc-gal189.webp",
+      "./assets/gallery/thailand-rachakam-cc-gal190.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/아유타야cc_7.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아유타야cc_9.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방사이CC_12.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방사이CC_8.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/thailand-ayutayacc-gal198.webp",
+      "./assets/gallery/thailand-bangsaicc-gal193.webp",
+      "./assets/gallery/thailand-bangsaicc-gal194.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62568",
     "collected_at": "2026-11-30T08:17:05.538Z",
@@ -5742,15 +5742,15 @@
     "thumbnail_url": "./assets/images/thailand-sentara-hotel-img059.webp",
     "gallery_urls": [
       "./assets/images/thailand-sentara-hotel-img059.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/노턴랑싯_C_12.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방사이CC_10.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아유타야_센타라_호텔_1_1q8oFC6.jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/라차캄_CC_12.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/라차캄_CC_1.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/노턴랑싯_C_1.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/노턴랑싯_C_12.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방사이CC_12.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방사이CC_8.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/thailand-noteonrangsit-c-gal192.webp",
+      "./assets/gallery/thailand-bangsaicc-gal213.webp",
+      "./assets/gallery/thailand-ayutaya-sentara-hotel-gal188.webp",
+      "./assets/gallery/thailand-rachakam-cc-gal189.webp",
+      "./assets/gallery/thailand-rachakam-cc-gal190.webp",
+      "./assets/gallery/thailand-noteonrangsit-c-gal191.webp",
+      "./assets/gallery/thailand-noteonrangsit-c-gal192.webp",
+      "./assets/gallery/thailand-bangsaicc-gal193.webp",
+      "./assets/gallery/thailand-bangsaicc-gal194.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/64227",
     "collected_at": "2026-11-30T08:17:42.450Z",
@@ -5981,11 +5981,11 @@
     "thumbnail_url": "./assets/images/vietnam-rejeondeubaelri-cc-3-img061.webp",
     "gallery_urls": [
       "./assets/images/vietnam-rejeondeubaelri-cc-3-img061.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/레전드밸리_CC_1_1.jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/vietnam-rejeondeubaelri-cc-1-gal218.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/ 레전드밸리CC (11).jpg?w=213&h=140&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/더 레전드밸리 호텔& 리조트 (7).jpg?w=542&h=550&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/레전드밸리_CC_1_2.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/레전드밸리_CC_1_1.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/vietnam-rejeondeubaelri-cc-1-gal218.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62371",
     "collected_at": "2026-11-30T08:18:21.193Z",
@@ -7189,9 +7189,9 @@
     "gallery_urls": [
       "./assets/images/malaysia-beojayahilseu-img073.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (6).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-gal170.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 골프텔 (2).jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (5).jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-gal172.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/60779",
@@ -7302,10 +7302,10 @@
     "thumbnail_url": "./assets/images/malaysia-beojayahilseu-img074.webp",
     "gallery_urls": [
       "./assets/images/malaysia-beojayahilseu-img074.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (6).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-gal170.webp",
       "./assets/images/malaysia-beojayahilseu-img073.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 골프텔 (2).jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (5).jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-gal172.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/60787",
@@ -7417,10 +7417,10 @@
     "gallery_urls": [
       "./assets/images/malaysia-bangi-img075.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (10).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (3)_3dyekL5.jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/malaysia-bangicc-gal176.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/테네라 호텔 (4).jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (6)_OXYZLK0.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (3)_3dyekL5.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/malaysia-bangicc-6-oxyzlk-gal173.webp",
+      "./assets/gallery/malaysia-bangicc-gal176.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62495",
     "collected_at": "2026-11-30T08:22:40.785Z",
@@ -7529,11 +7529,11 @@
     "thumbnail_url": "./assets/images/malaysia-geulraenmericc-img076.webp",
     "gallery_urls": [
       "./assets/images/malaysia-geulraenmericc-img076.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/글랜메리cc (4).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/글랜메리cc (3).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/샤알람.jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/글랜메리cc (4).jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/글랜메리cc (3).jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/malaysia-geulraenmericc-gal161.webp",
+      "./assets/gallery/malaysia-geulraenmericc-gal162.webp",
+      "./assets/gallery/malaysia-syaalram-gal156.webp",
+      "./assets/gallery/malaysia-geulraenmericc-gal161.webp",
+      "./assets/gallery/malaysia-geulraenmericc-gal162.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/63205",
     "collected_at": "2026-11-30T08:22:45.983Z",
@@ -7647,7 +7647,7 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/KG SAAS (6).jpg?w=213&h=140&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/샤알람 (2).jpg?w=542&h=550&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/KG SAAS.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/KG SAAS (7).jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/malaysia-kg-saas-gal157.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/60763",
     "collected_at": "2026-11-30T08:25:11.294Z",
@@ -7759,9 +7759,9 @@
       "./assets/images/malaysia-akapelra-hotel-img078.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/KG SAAS (6).jpg?w=213&h=140&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/KG SAAS.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/샤알람.jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/malaysia-syaalram-gal156.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/KG SAAS.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/KG SAAS (7).jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/malaysia-kg-saas-gal157.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/60773",
     "collected_at": "2026-11-30T08:25:16.384Z",
@@ -7873,9 +7873,9 @@
       "./assets/images/malaysia-kg-saas-img079.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/KG SAAS.jpg?w=213&h=140&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/KG SAAS (6).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/샤알람.jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/malaysia-syaalram-gal156.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/KG SAAS.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/KG SAAS (7).jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/malaysia-kg-saas-gal157.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/60742",
     "collected_at": "2026-11-30T08:25:41.127Z",
@@ -7986,10 +7986,10 @@
     "gallery_urls": [
       "./assets/images/malaysia-tenera-hotel-img080.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (8).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (3)_3dyekL5.jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/malaysia-bangicc-gal176.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/테네라 호텔 (5).jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (6)_OXYZLK0.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (3)_3dyekL5.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/malaysia-bangicc-6-oxyzlk-gal173.webp",
+      "./assets/gallery/malaysia-bangicc-gal176.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62491",
     "collected_at": "2026-11-30T08:25:46.573Z",
@@ -8099,11 +8099,11 @@
     "thumbnail_url": "./assets/images/malaysia-bangi-img081.webp",
     "gallery_urls": [
       "./assets/images/malaysia-bangi-img081.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (1)_cRwpb25.jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/malaysia-bangicc-gal174.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (7) (1).jpg?w=213&h=140&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/테네라 호텔 (7).jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (6)_OXYZLK0.jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (3)_3dyekL5.jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/malaysia-bangicc-6-oxyzlk-gal173.webp",
+      "./assets/gallery/malaysia-bangicc-gal176.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62496",
     "collected_at": "2026-11-30T08:26:12.453Z",
@@ -8213,10 +8213,10 @@
     "thumbnail_url": "./assets/images/malaysia-satto-hotel-img082.webp",
     "gallery_urls": [
       "./assets/images/malaysia-satto-hotel-img082.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (6).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-gal170.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (9).jpg?w=213&h=140&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/사뚜호텔 (11).jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (5).jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-gal172.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/60801",
@@ -8326,11 +8326,11 @@
     "thumbnail_url": "./assets/images/malaysia-geulraenmeri-c-c-img083.webp",
     "gallery_urls": [
       "./assets/images/malaysia-geulraenmeri-c-c-img083.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/글랜메리cc (4).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/글랜메리cc (3).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/malaysia-geulraenmericc-gal161.webp",
+      "./assets/gallery/malaysia-geulraenmericc-gal162.webp",
       "./assets/images/malaysia-geulraenmericc-img076.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/글랜메리cc (4).jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/글랜메리cc (3).jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/malaysia-geulraenmericc-gal161.webp",
+      "./assets/gallery/malaysia-geulraenmericc-gal162.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/63224",
     "collected_at": "2026-11-30T08:26:47.005Z",
@@ -8439,10 +8439,10 @@
     "thumbnail_url": "./assets/images/malaysia-beojayahilseu-c-c-img084.webp",
     "gallery_urls": [
       "./assets/images/malaysia-beojayahilseu-c-c-img084.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (5).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-gal172.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (3).jpg?w=213&h=140&q=90&f=cover",
       "./assets/images/malaysia-beojayahilseu-img074.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (5).jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-gal172.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/60807",
@@ -8555,7 +8555,7 @@
       "./assets/images/malaysia-beojayahilseu-img073.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (9).jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (5).jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-gal172.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/60805",
@@ -8665,10 +8665,10 @@
     "thumbnail_url": "./assets/images/malaysia-beojayahilseu-img086.webp",
     "gallery_urls": [
       "./assets/images/malaysia-beojayahilseu-img086.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (6).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-gal170.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (9).jpg?w=213&h=140&q=90&f=cover",
       "./assets/images/malaysia-beojayahilseu-img050.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (5).jpg?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-gal172.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/60786",
