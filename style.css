@@ -1572,3 +1572,25 @@ button, input, select, textarea {
     padding: 12px 14px;
   }
 }
+
+.seo-meta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--green-50);
+  border: 1px solid #bbf7d0;
+  font-size: 12px;
+  color: var(--ink-700);
+}
+
+.seo-meta-strip strong {
+  color: var(--green-900);
+}
+
+.seo-meta-strip code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color: var(--green-800);
+  font-weight: 600;
+}

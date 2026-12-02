@@ -34,7 +34,8 @@
 - `index.html` : 순수 HTML/Vanilla JS 기반 정적 카탈로그 페이지 (상단 **수집일 드롭다운**으로 날짜별 전환 + CSV 다운로드)
 - `style.css` : 그린 포인트·화이트 배경·G마켓 산스(Gmarket Sans) 자체 호스팅 웹폰트·반응형 카드 그리드(데스크톱 4열 / 태블릿 2열 / 모바일 1열)
 - `assets/fonts/` : G마켓 산스 WOFF2 웹폰트 (`Light` · `Medium` · `Bold`)
-- `assets/images/` : 다른 각도(Multi-Angle Reshoot)로 재촬영된 썸네일 이미지 (`800×500`, 16:10 JPEG)
+- `assets/images/` : 다른 각도(Multi-Angle Reshoot) 대표 썸네일 (`1200×750` WebP · SEO/GEO 시맨틱 영문 파일명 · `D-052`/`D-2026-12-02-02`)
+- `assets/gallery/` : 다른 각도 상세 갤러리 이미지 (`1200×750` WebP · SEO/GEO 시맨틱 영문 파일명)
 - `data/snapshots.json` : 날짜별 수집 스냅샷 목록(최신순)
 - `data/history/YYYY-MM-DD/products.json` : 해당 수집일의 전체 상품 JSON 스냅샷
 - `data/history/YYYY-MM-DD/products.csv` : 해당 수집일의 Excel 한글 호환 CSV(UTF-8 BOM)

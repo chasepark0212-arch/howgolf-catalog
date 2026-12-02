@@ -170,17 +170,22 @@
 
           <figure class="compare-pane">
             <figcaption class="pane-header">
-              <span class="pane-badge reshoot" id="reshootPaneBadge">재촬영본 (Multi-Angle)</span>
+              <span class="pane-badge reshoot" id="reshootPaneBadge">재촬영본 (1200×750 WebP)</span>
               <a class="pane-raw-link" id="reshootRawLink" href="#" target="_blank" rel="noopener noreferrer">새 탭 크게 보기</a>
             </figcaption>
             <div class="pane-img-box" id="reshootImgBox">
-              <img id="compareReshootImg" src="" alt="재촬영본 사진" />
+              <img id="compareReshootImg" src="" alt="재촬영본 사진" width="1200" height="750" />
               <div class="pane-pending-state" id="reshootPendingState" hidden>
                 <strong>재촬영 대기 중</strong>
                 <span>예약된 배치에서 자동으로 다른 각도 촬영이 진행됩니다.</span>
               </div>
             </div>
           </figure>
+        </div>
+
+        <div class="seo-meta-strip" id="modalSeoMeta">
+          <span><strong>SEO 파일명:</strong> <code id="modalSeoFile">—</code></span>
+          <span><strong>SEO alt:</strong> <span id="modalSeoAlt">—</span></span>
         </div>
 
         <div class="filmstrip-section">
@@ -318,12 +323,14 @@
         isReshot: thumbReshot,
         localUrl: thumbReshot ? thumbLocal : '',
         origUrl: toHiresOrigUrl(thumbOrig),
+        alt: p.thumbnail_alt || p.title,
         product_id: p.product_id,
         title: p.title
       });
 
       const gals = Array.isArray(p.gallery_urls) ? p.gallery_urls : [];
       const origGals = Array.isArray(p.original_gallery_urls) ? p.original_gallery_urls : gals;
+      const galAlts = Array.isArray(p.gallery_alts) ? p.gallery_alts : [];
 
       gals.forEach((gUrl, idx) => {
         const oUrl = origGals[idx] || gUrl;
@@ -337,6 +344,7 @@
           isReshot: reshot,
           localUrl: reshot ? gUrl : '',
           origUrl: toHiresOrigUrl(oUrl),
+          alt: galAlts[idx] || p.title,
           product_id: p.product_id,
           title: p.title
         });
@@ -559,7 +567,9 @@
               <img
                 class="card-thumb"
                 src="${escapeHtml(displayImg)}"
-                alt="${escapeHtml(p.title)}"
+                alt="${escapeHtml(p.thumbnail_alt || p.title)}"
+                width="1200"
+                height="750"
                 loading="lazy"
                 referrerpolicy="no-referrer"
               />
@@ -663,11 +673,12 @@
 
       if (cur.isReshot) {
         reshootImg.src = cur.localUrl;
+        reshootImg.alt = cur.alt || cur.title;
         reshootImg.hidden = false;
         pendingState.hidden = true;
         reshootRawLink.href = cur.localUrl;
         reshootRawLink.hidden = false;
-        reshootBadge.textContent = '재촬영본 (Multi-Angle)';
+        reshootBadge.textContent = '재촬영본 (1200×750 WebP)';
         reshootBadge.className = 'pane-badge reshoot';
       } else {
         reshootImg.hidden = true;
@@ -677,6 +688,10 @@
         reshootBadge.textContent = '재촬영 대기 중';
         reshootBadge.className = 'pane-badge pending';
       }
+
+      const fileNameOnly = cur.isReshot ? cur.localUrl.split('/').pop() : '(재촬영 대기 중)';
+      document.getElementById('modalSeoFile').textContent = fileNameOnly;
+      document.getElementById('modalSeoAlt').textContent = cur.alt || cur.title;
 
       document.getElementById('filmstripCount').textContent = String(photos.length);
       const doneCount = photos.filter(x => x.isReshot).length;
