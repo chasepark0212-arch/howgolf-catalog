@@ -5983,7 +5983,7 @@
       "./assets/images/vietnam-rejeondeubaelri-cc-3-img061.webp",
       "./assets/gallery/vietnam-rejeondeubaelri-cc-1-gal218.webp",
       "./assets/gallery/vietnam-rejeondeubaelricc-gal219.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/더 레전드밸리 호텔& 리조트 (7).jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/vietnam-deo-rejeondeubaelri-hotel-resort-gal220.webp",
       "./assets/gallery/vietnam-rejeondeubaelri-cc-1-gal221.webp",
       "./assets/gallery/vietnam-rejeondeubaelri-cc-1-gal218.webp"
     ],
@@ -6720,7 +6720,7 @@
       "./assets/gallery/taiwan-ebeogeurin-rorel-hotel-taijung-gal248.webp",
       "./assets/gallery/taiwan-jeongukhwawoncc-gal249.webp",
       "./assets/gallery/taiwan-jeongukhwawoncc-gal250.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/풍원CC_1.JPG?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/taiwan-pungwoncc-gal251.webp",
       "./assets/gallery/taiwan-pungwoncc-gal252.webp",
       "./assets/gallery/taiwan-songbairing-gal253.webp",
       "./assets/gallery/taiwan-songbairing-gal254.webp"
@@ -6802,12 +6802,12 @@
     "thumbnail_url": "./assets/images/taiwan-jeongukhwawon-img069.webp",
     "gallery_urls": [
       "./assets/images/taiwan-jeongukhwawon-img069.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/무봉2.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/전국화원2.jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/taiwan-mubong-gal255.webp",
+      "./assets/gallery/taiwan-jeongukhwawon-gal256.webp",
       "./assets/gallery/taiwan-ebeogeurin-rorel-hotel-taijung-gal257.webp",
       "./assets/gallery/taiwan-jeongukhwawoncc-gal249.webp",
       "./assets/gallery/taiwan-jeongukhwawoncc-gal250.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/풍원CC_1.JPG?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/taiwan-pungwoncc-gal251.webp",
       "./assets/gallery/taiwan-pungwoncc-gal252.webp",
       "./assets/gallery/taiwan-songbairing-gal253.webp",
       "./assets/gallery/taiwan-songbairing-gal254.webp"
@@ -6889,12 +6889,12 @@
     "thumbnail_url": "./assets/images/taiwan-pyoji-img070.webp",
     "gallery_urls": [
       "./assets/images/taiwan-pyoji-img070.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/풍원1.jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/taiwan-pungwon-gal258.webp",
       "./assets/gallery/taiwan-pungwon-gal246.webp",
       "./assets/gallery/taiwan-taijung-gukje-gal247.webp",
       "./assets/gallery/taiwan-jeongukhwawoncc-gal249.webp",
       "./assets/gallery/taiwan-jeongukhwawoncc-gal250.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/풍원CC_1.JPG?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/taiwan-pungwoncc-gal251.webp",
       "./assets/gallery/taiwan-pungwoncc-gal252.webp",
       "./assets/gallery/taiwan-songbairing-gal253.webp",
       "./assets/gallery/taiwan-songbairing-gal254.webp"
@@ -6978,7 +6978,7 @@
       "./assets/images/taiwan-pyoji-img071.webp",
       "./assets/gallery/taiwan-yangseung-gal240.webp",
       "./assets/gallery/taiwan-yangseung-gal259.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/양승1.jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/taiwan-yangseung-gal260.webp",
       "./assets/gallery/taiwan-mirama-gal242.webp",
       "./assets/gallery/taiwan-mirama-gal243.webp",
       "./assets/images/taiwan-goldeu-coast-img067.webp",
@@ -7190,7 +7190,7 @@
       "./assets/images/malaysia-beojayahilseu-img073.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp",
       "./assets/gallery/malaysia-beojayahilseu-gal170.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 골프텔 (2).jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-golf-tel-gal261.webp",
       "./assets/gallery/malaysia-beojayahilseu-gal172.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp"
     ],
@@ -7304,7 +7304,7 @@
       "./assets/images/malaysia-beojayahilseu-img074.webp",
       "./assets/gallery/malaysia-beojayahilseu-gal170.webp",
       "./assets/images/malaysia-beojayahilseu-img073.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 골프텔 (2).jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-golf-tel-gal261.webp",
       "./assets/gallery/malaysia-beojayahilseu-gal172.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp"
     ],
@@ -7416,9 +7416,9 @@
     "thumbnail_url": "./assets/images/malaysia-bangi-img075.webp",
     "gallery_urls": [
       "./assets/images/malaysia-bangi-img075.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (10).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/malaysia-bangicc-gal262.webp",
       "./assets/gallery/malaysia-bangicc-gal176.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/테네라 호텔 (4).jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/malaysia-tenera-hotel-gal263.webp",
       "./assets/gallery/malaysia-bangicc-6-oxyzlk-gal173.webp",
       "./assets/gallery/malaysia-bangicc-gal176.webp"
     ],
@@ -7644,8 +7644,8 @@
     "gallery_urls": [
       "./assets/images/malaysia-akapelra-hotel-img077.webp",
       "./assets/gallery/malaysia-kg-saas-gal154.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/KG SAAS (6).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/샤알람 (2).jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/malaysia-kg-saas-gal264.webp",
+      "./assets/gallery/malaysia-syaalram-gal265.webp",
       "./assets/gallery/malaysia-kg-saas-gal154.webp",
       "./assets/gallery/malaysia-kg-saas-gal157.webp"
     ],
@@ -7757,7 +7757,7 @@
     "thumbnail_url": "./assets/images/malaysia-akapelra-hotel-img078.webp",
     "gallery_urls": [
       "./assets/images/malaysia-akapelra-hotel-img078.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/KG SAAS (6).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/malaysia-kg-saas-gal264.webp",
       "./assets/gallery/malaysia-kg-saas-gal154.webp",
       "./assets/gallery/malaysia-syaalram-gal156.webp",
       "./assets/gallery/malaysia-kg-saas-gal154.webp",
@@ -7872,7 +7872,7 @@
     "gallery_urls": [
       "./assets/images/malaysia-kg-saas-img079.webp",
       "./assets/gallery/malaysia-kg-saas-gal154.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/KG SAAS (6).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/malaysia-kg-saas-gal264.webp",
       "./assets/gallery/malaysia-syaalram-gal156.webp",
       "./assets/gallery/malaysia-kg-saas-gal154.webp",
       "./assets/gallery/malaysia-kg-saas-gal157.webp"
@@ -7985,9 +7985,9 @@
     "thumbnail_url": "./assets/images/malaysia-tenera-hotel-img080.webp",
     "gallery_urls": [
       "./assets/images/malaysia-tenera-hotel-img080.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (8).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/malaysia-bangicc-gal266.webp",
       "./assets/gallery/malaysia-bangicc-gal176.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/테네라 호텔 (5).jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/malaysia-tenera-hotel-gal267.webp",
       "./assets/gallery/malaysia-bangicc-6-oxyzlk-gal173.webp",
       "./assets/gallery/malaysia-bangicc-gal176.webp"
     ],
@@ -8100,8 +8100,8 @@
     "gallery_urls": [
       "./assets/images/malaysia-bangi-img081.webp",
       "./assets/gallery/malaysia-bangicc-gal174.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/방이CC (7) (1).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/테네라 호텔 (7).jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/malaysia-bangicc-7-gal268.webp",
+      "./assets/gallery/malaysia-tenera-hotel-gal269.webp",
       "./assets/gallery/malaysia-bangicc-6-oxyzlk-gal173.webp",
       "./assets/gallery/malaysia-bangicc-gal176.webp"
     ],
@@ -8214,8 +8214,8 @@
     "gallery_urls": [
       "./assets/images/malaysia-satto-hotel-img082.webp",
       "./assets/gallery/malaysia-beojayahilseu-gal170.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (9).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/사뚜호텔 (11).jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-gal270.webp",
+      "./assets/gallery/malaysia-sattu-hotel-gal271.webp",
       "./assets/gallery/malaysia-beojayahilseu-gal172.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp"
     ],
@@ -8440,7 +8440,7 @@
     "gallery_urls": [
       "./assets/images/malaysia-beojayahilseu-c-c-img084.webp",
       "./assets/gallery/malaysia-beojayahilseu-gal172.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (3).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-gal272.webp",
       "./assets/images/malaysia-beojayahilseu-img074.webp",
       "./assets/gallery/malaysia-beojayahilseu-gal172.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp"
@@ -8554,7 +8554,7 @@
       "./assets/images/malaysia-beojayahilseu-c-c-img085.webp",
       "./assets/images/malaysia-beojayahilseu-img073.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (9).jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-gal270.webp",
       "./assets/gallery/malaysia-beojayahilseu-gal172.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp"
     ],
@@ -8666,7 +8666,7 @@
     "gallery_urls": [
       "./assets/images/malaysia-beojayahilseu-img086.webp",
       "./assets/gallery/malaysia-beojayahilseu-gal170.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/버자야힐스 (9).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/malaysia-beojayahilseu-gal270.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp",
       "./assets/gallery/malaysia-beojayahilseu-gal172.webp",
       "./assets/images/malaysia-beojayahilseu-img050.webp"
@@ -8780,15 +8780,15 @@
     "thumbnail_url": "./assets/images/japan-kagoshima-kedoin-hanggongpaek-img087.webp",
     "gallery_urls": [
       "./assets/images/japan-kagoshima-kedoin-hanggongpaek-img087.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/케도인5.jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/japan-kagoshima-kedoin-gal273.webp",
       "./assets/gallery/japan-kedoin-gal014.webp",
       "./assets/gallery/japan-kedoin-gal010.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/일본-케도인_인트로.png",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/KakaoTalk_20240329_163925816_02.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/KakaoTalk_20240329_163925816_03.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/20240409_064554.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/20231029_163327.jpg",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/20240409_064535.jpg",
+      "./assets/gallery/japan-kagoshima-kedoin-inteuro-gal274.webp",
+      "./assets/gallery/japan-kagoshima-kakaotalk-6-gal275.webp",
+      "./assets/gallery/japan-kagoshima-kakaotalk-6-gal276.webp",
+      "./assets/gallery/japan-kagoshima-kedoin-golf-club-gal277.webp",
+      "./assets/gallery/japan-kagoshima-kedoin-golf-club-gal278.webp",
+      "./assets/gallery/japan-kagoshima-kedoin-golf-club-gal279.webp",
       "./assets/images/japan-kedoin-img014.webp",
       "./assets/gallery/japan-kedoin-gal014.webp"
     ],
@@ -8913,7 +8913,7 @@
     "thumbnail_url": "./assets/images/japan-seaside-cc-img010.webp",
     "gallery_urls": [
       "./assets/images/japan-seaside-cc-img010.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/치란C (24).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/japan-kagoshima-chiranc-gal280.webp",
       "./assets/gallery/japan-chirancc-gal034.webp",
       "./assets/gallery/japan-seumail-hotel-kagoshima-oegwan-gal033.webp",
       "./assets/gallery/japan-chirancc-gal034.webp",
@@ -9041,7 +9041,7 @@
     "thumbnail_url": "./assets/images/japan-kagoshima-chirancc-img088.webp",
     "gallery_urls": [
       "./assets/images/japan-kagoshima-chirancc-img088.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/시사이드C (2).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/japan-kagoshima-seaside-c-gal281.webp",
       "./assets/images/japan-seaside-cc-img009.webp",
       "./assets/gallery/japan-seumail-hotel-kagoshima-oegwan-gal033.webp",
       "./assets/gallery/japan-chirancc-gal034.webp",
@@ -9175,7 +9175,7 @@
       "./assets/images/japan-kagoshima-gukjec-img089.webp",
       "./assets/gallery/japan-seaside-cc-gal060.webp",
       "./assets/images/japan-seaside-cc-img010.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/스마일_호텔_가고시마_화실.jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/japan-kagoshima-seumail-hotel-kagoshima-hwasil-gal282.webp",
       "./assets/gallery/japan-chirancc-gal034.webp",
       "./assets/gallery/japan-chirancc-gal035.webp",
       "./assets/gallery/japan-gonghang36cc-gal032.webp",
@@ -9287,8 +9287,8 @@
     "gallery_urls": [
       "./assets/images/japan-kagoshima-sacheuma-resort-oegwan-img090.webp",
       "./assets/gallery/japan-sacheuma-resort-golf-koseu-gal079.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/사츠마리조트_골프코스1.jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/사츠마CC.jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/japan-kagoshima-sacheuma-resort-golf-koseu-gal283.webp",
+      "./assets/gallery/japan-kagoshima-sacheumacc-gal284.webp",
       "./assets/gallery/japan-sacheuma-c-c-gal081.webp",
       "./assets/gallery/japan-sacheuma-c-c-gal082.webp"
     ],
@@ -9401,8 +9401,8 @@
     "gallery_urls": [
       "./assets/images/japan-kagoshima-deopeolseu-img091.webp",
       "./assets/gallery/japan-takachiho-c-c-gal045.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/타카치호 C.C  (15).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/더펄스 호텔 (29).jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/japan-kagoshima-takachiho-c-c-gal285.webp",
+      "./assets/gallery/japan-kagoshima-deopeolseu-hotel-gal286.webp",
       "./assets/gallery/japan-takachihocc-gal028.webp",
       "./assets/gallery/japan-takachiho-c-c-gal030.webp"
     ],
@@ -9515,8 +9515,8 @@
     "thumbnail_url": "./assets/images/japan-kagoshima-2saek-img092.webp",
     "gallery_urls": [
       "./assets/images/japan-kagoshima-2saek-img092.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/치란C (24).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/가고시마 남국CC (21).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/japan-kagoshima-chiranc-gal280.webp",
+      "./assets/gallery/japan-kagoshima-namgukcc-gal287.webp",
       "./assets/gallery/japan-geuranseretso-kagoshima-tenmonkan-gal040.webp",
       "./assets/images/japan-seaside-cc-img010.webp",
       "./assets/gallery/japan-seaside-cc-gal036.webp",
@@ -9637,9 +9637,9 @@
     "thumbnail_url": "./assets/images/japan-kagoshima-hotel-oegwan-img093.webp",
     "gallery_urls": [
       "./assets/images/japan-kagoshima-hotel-oegwan-img093.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/국제C (20).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/japan-kagoshima-gukjec-gal288.webp",
       "./assets/gallery/japan-seaside-cc-gal060.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/그란세레소 가고시마 텐몬칸 답사 (11).jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/japan-kagoshima-geuransereso-kagoshima-tenmonkan-dapsa-gal289.webp",
       "./assets/images/japan-seaside-cc-img010.webp",
       "./assets/gallery/japan-seaside-cc-gal036.webp",
       "./assets/gallery/japan-kagoshima-namgukcc-gal058.webp",
@@ -9763,8 +9763,8 @@
     "thumbnail_url": "./assets/images/japan-kagoshima-takachiho-kaminoyu-seokseokp-img094.webp",
     "gallery_urls": [
       "./assets/images/japan-kagoshima-takachiho-kaminoyu-seokseokp-img094.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/타카치호CC (37).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/타카치호CC (47).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/japan-kagoshima-takachihocc-gal290.webp",
+      "./assets/gallery/japan-kagoshima-takachihocc-gal291.webp",
       "./assets/gallery/japan-girisima-kaminoyu-geurinhil-hotel-gal047.webp",
       "./assets/gallery/japan-takachihocc-gal028.webp",
       "./assets/gallery/japan-takachiho-c-c-gal030.webp"
@@ -9877,7 +9877,7 @@
     "thumbnail_url": "./assets/images/japan-kagoshima-takachiho-deopeolseu-seokseo-img095.webp",
     "gallery_urls": [
       "./assets/images/japan-kagoshima-takachiho-deopeolseu-seokseo-img095.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/타카치호 C.C  (46).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/japan-kagoshima-takachiho-c-c-gal292.webp",
       "./assets/gallery/japan-takachihocc-gal027.webp",
       "./assets/gallery/japan-deopeolseu-hotel-seogwan-gal084.webp",
       "./assets/gallery/japan-takachihocc-gal028.webp",
@@ -9991,9 +9991,9 @@
     "thumbnail_url": "./assets/images/japan-kagoshima-takachiho-deopeolseu-seokseo-img096.webp",
     "gallery_urls": [
       "./assets/images/japan-kagoshima-takachiho-deopeolseu-seokseo-img096.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/타카치호 C.C  (20).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/타카치호 C.C  (15).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/더펄스 호텔 서관 (20).jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/japan-kagoshima-takachiho-c-c-gal293.webp",
+      "./assets/gallery/japan-kagoshima-takachiho-c-c-gal285.webp",
+      "./assets/gallery/japan-kagoshima-deopeolseu-hotel-seogwan-gal294.webp",
       "./assets/gallery/japan-takachihocc-gal028.webp",
       "./assets/gallery/japan-takachiho-c-c-gal030.webp"
     ],
@@ -10108,7 +10108,7 @@
     "gallery_urls": [
       "./assets/images/japan-kagoshima-sinae-dasaek-seokseokpaeteon-img097.webp",
       "./assets/images/japan-kagoshima-gukjec-img089.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/국제C (20).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/japan-kagoshima-gukjec-gal288.webp",
       "./assets/gallery/japan-geuranseretso-kagoshima-tenmonkan-gal040.webp",
       "./assets/images/japan-seaside-cc-img010.webp",
       "./assets/gallery/japan-seaside-cc-gal036.webp",
@@ -10243,7 +10243,7 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (1).jpg?w=213&h=140&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈 리조트 (2).jpg?w=542&h=550&q=90&f=cover",
       "./assets/images/japan-kumamoto-akamijeucc-img100.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (6).jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/japan-kumamoto-akamijeucc-gal297.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62453",
     "collected_at": "2026-11-30T08:37:40.313Z",
@@ -10354,10 +10354,10 @@
     "gallery_urls": [
       "./assets/images/japan-kumamoto-akamijeucc-img099.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (1).png?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (6).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/japan-kumamoto-akamijeucc-gal297.webp",
       "./assets/images/japan-kumamoto-akamijeucc-img100.webp",
       "./assets/images/japan-kumamoto-akamijeucc-img100.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (6).jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/japan-kumamoto-akamijeucc-gal297.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62449",
     "collected_at": "2026-11-30T08:37:45.314Z",
@@ -10470,7 +10470,7 @@
       "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (5).jpg?w=213&h=140&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈 리조트 (2).jpg?w=542&h=550&q=90&f=cover",
       "./assets/images/japan-kumamoto-akamijeucc-img100.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (6).jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/japan-kumamoto-akamijeucc-gal297.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62412",
     "collected_at": "2026-11-30T08:33:44.870Z",
@@ -10580,11 +10580,11 @@
     "thumbnail_url": "./assets/images/japan-kumamoto-pyoji-img101.webp",
     "gallery_urls": [
       "./assets/images/japan-kumamoto-pyoji-img101.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (3).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/japan-kumamoto-akamijeucc-gal300.webp",
       "./assets/images/japan-kumamoto-akamijeucc-img099.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈 리조트 (2).jpg?w=542&h=550&q=90&f=cover",
       "./assets/images/japan-kumamoto-akamijeucc-img100.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (6).jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/japan-kumamoto-akamijeucc-gal297.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62456",
     "collected_at": "2026-11-30T08:33:49.812Z",
@@ -10694,11 +10694,11 @@
     "thumbnail_url": "./assets/images/japan-kumamoto-pyoji-img101.webp",
     "gallery_urls": [
       "./assets/images/japan-kumamoto-pyoji-img101.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (3).jpg?w=213&h=140&q=90&f=cover",
+      "./assets/gallery/japan-kumamoto-akamijeucc-gal300.webp",
       "./assets/images/japan-kumamoto-akamijeucc-img100.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (6).jpg?w=542&h=550&q=90&f=cover",
+      "./assets/gallery/japan-kumamoto-akamijeucc-gal297.webp",
       "./assets/images/japan-kumamoto-akamijeucc-img100.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (6).jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/japan-kumamoto-akamijeucc-gal297.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62439",
     "collected_at": "2026-11-30T08:34:13.197Z",
@@ -10812,7 +10812,7 @@
       "./assets/images/japan-kumamoto-akamijeucc-img100.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈 리조트 (2).jpg?w=542&h=550&q=90&f=cover",
       "./assets/images/japan-kumamoto-akamijeucc-img100.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아카미즈CC (6).jpg?w=413&h=330&q=90&f=cover"
+      "./assets/gallery/japan-kumamoto-akamijeucc-gal297.webp"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/62432",
     "collected_at": "2026-11-30T08:34:18.588Z",
@@ -10914,12 +10914,12 @@
     "thumbnail_url": "./assets/images/japan-miyazaki-sinae-onsen-img103.webp",
     "gallery_urls": [
       "./assets/images/japan-miyazaki-sinae-onsen-img103.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아오시마CC (1).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아오시마CC (11).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아오시마CC (10).jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아오시마CC (1).jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아오시마CC (11).jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/미야자키 선샤인CC (10).png?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/japan-miyazaki-aosimacc-gal301.webp",
+      "./assets/gallery/japan-miyazaki-aosimacc-gal302.webp",
+      "./assets/gallery/japan-miyazaki-aosimacc-gal303.webp",
+      "./assets/gallery/japan-miyazaki-aosimacc-gal301.webp",
+      "./assets/gallery/japan-miyazaki-aosimacc-gal302.webp",
+      "./assets/gallery/japan-miyazaki-seonsyaincc-gal304.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/미야자키 선샤인CC (9).png?w=413&h=330&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/미야자키 레이크사이드CC (18).jpg?w=413&h=330&q=90&f=cover",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/미야자키 레이크사이드CC (17).jpg?w=413&h=330&q=90&f=cover"
@@ -11032,12 +11032,12 @@
     "thumbnail_url": "./assets/images/japan-miyazaki-pyoji-img104.webp",
     "gallery_urls": [
       "./assets/images/japan-miyazaki-pyoji-img104.webp",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아오시마CC (1).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아오시마CC (11).jpg?w=213&h=140&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아오시마CC (10).jpg?w=542&h=550&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아오시마CC (1).jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/아오시마CC (11).jpg?w=413&h=330&q=90&f=cover",
-      "https://media.eoding.com/media/travelagent/1289/imagecontent/미야자키 선샤인CC (10).png?w=413&h=330&q=90&f=cover",
+      "./assets/gallery/japan-miyazaki-aosimacc-gal301.webp",
+      "./assets/gallery/japan-miyazaki-aosimacc-gal302.webp",
+      "./assets/gallery/japan-miyazaki-aosimacc-gal303.webp",
+      "./assets/gallery/japan-miyazaki-aosimacc-gal301.webp",
+      "./assets/gallery/japan-miyazaki-aosimacc-gal302.webp",
+      "./assets/gallery/japan-miyazaki-seonsyaincc-gal304.webp",
       "https://media.eoding.com/media/travelagent/1289/imagecontent/미야자키 선샤인CC (9).png?w=413&h=330&q=90&f=cover"
     ],
     "detail_url": "https://www.howgolf.co.kr/master/63537",
