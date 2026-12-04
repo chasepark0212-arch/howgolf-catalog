@@ -4,9 +4,9 @@
   "summary": {
     "total": 549,
     "done_webp": 549,
-    "qa_pass": 395,
-    "qa_review": 140,
-    "qa_fail": 14,
+    "qa_pass": 400,
+    "qa_review": 149,
+    "qa_fail": 0,
     "qa_unscored": 0,
     "locked": 0
   },
@@ -1328,7 +1328,7 @@
       "height": 750,
       "format": "webp",
       "source_type": "ai_reshoot",
-      "status": "AI_FLAGGED",
+      "status": "AUTO_DONE",
       "roles": [
         "gallery"
       ],
@@ -1338,11 +1338,11 @@
         "64370"
       ],
       "ai_qa": {
-        "action": "USE_OFFICIAL_PHOTO",
-        "grade": "FAIL",
+        "action": "RETRY_RESHOOT",
+        "grade": "REVIEW",
         "key": "gal_047",
-        "reason": "출입문·거울 소실 및 플로어스탠드·커튼 위치 왜곡",
-        "score": 59
+        "reason": "구도 변화 없는 단순 확대 크롭, 재촬영 필요",
+        "score": 77
       }
     },
     "/media/travelagent/1289/imagecontent/케도인_CC2.jpg": {
@@ -3176,7 +3176,7 @@
       "height": 750,
       "format": "webp",
       "source_type": "ai_reshoot",
-      "status": "AI_FLAGGED",
+      "status": "AUTO_DONE",
       "roles": [
         "gallery"
       ],
@@ -3186,11 +3186,11 @@
         "53984"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "FAIL",
+        "action": "KEEP",
+        "grade": "PASS",
         "key": "gal_119",
-        "reason": "우측 고층 호텔 외관 왜곡 및 없는 호수·다리 생성",
-        "score": 58
+        "reason": "건물·코스 충실도 높고 시점 전진 및 화질 우수",
+        "score": 89
       }
     },
     "/media/travelagent/1289/imagecontent/해구_미션힐_호텔_7_1.jpg": {
@@ -4555,7 +4555,7 @@
       "height": 750,
       "format": "webp",
       "source_type": "ai_reshoot",
-      "status": "AI_FLAGGED",
+      "status": "AUTO_DONE",
       "roles": [
         "gallery"
       ],
@@ -4566,11 +4566,11 @@
         "62496"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "FAIL",
+        "action": "KEEP",
+        "grade": "PASS",
         "key": "gal_173",
-        "reason": "구도 변화가 없고 입구 상단에 존재하지 않는 지붕을 생성함",
-        "score": 58
+        "reason": "입구 구도 개선 우수하나 중앙 간판 영문 일부 뭉개짐",
+        "score": 82
       }
     },
     "/media/travelagent/1289/imagecontent/방이CC (1)_cRwpb25.jpg": {
@@ -4837,7 +4837,7 @@
       "height": 750,
       "format": "webp",
       "source_type": "ai_reshoot",
-      "status": "AI_FLAGGED",
+      "status": "AUTO_DONE",
       "roles": [
         "gallery"
       ],
@@ -4845,11 +4845,11 @@
         "61121"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "FAIL",
+        "action": "KEEP",
+        "grade": "PASS",
         "key": "gal_184",
-        "reason": "간판 글자 누락 및 울타리 뒤 가짜 코스 생성",
-        "score": 55
+        "reason": "로고·글자 완벽 유지 및 자연스러운 측면 구도 전환",
+        "score": 94
       }
     },
     "/media/travelagent/1289/imagecontent/트레저힐8.jpg": {
@@ -4862,7 +4862,7 @@
       "height": 750,
       "format": "webp",
       "source_type": "ai_reshoot",
-      "status": "AI_FLAGGED",
+      "status": "AUTO_DONE",
       "roles": [
         "gallery"
       ],
@@ -4871,10 +4871,10 @@
       ],
       "ai_qa": {
         "action": "RETRY_RESHOOT",
-        "grade": "FAIL",
+        "grade": "REVIEW",
         "key": "gal_185",
-        "reason": "좌우 반전 및 산·나무·카트 배치 왜곡",
-        "score": 54
+        "reason": "구름·나무 배치 동일한 단순 크롭, 각도 변화 부족",
+        "score": 77
       }
     },
     "/media/travelagent/1289/imagecontent/왕노이CC_8.jpg": {
@@ -9005,7 +9005,7 @@
       "height": 750,
       "format": "webp",
       "source_type": "ai_reshoot",
-      "status": "AI_FLAGGED",
+      "status": "AUTO_DONE",
       "roles": [
         "gallery"
       ],
@@ -9015,10 +9015,10 @@
       ],
       "ai_qa": {
         "action": "RETRY_RESHOOT",
-        "grade": "FAIL",
+        "grade": "REVIEW",
         "key": "gal_347",
-        "reason": "실제 구도가 좌우 반전되어 지형·요트·다리 위치가 왜곡됨",
-        "score": 59
+        "reason": "원본과 각도 거의 동일하며 시점 변화 부족",
+        "score": 78
       }
     },
     "/media/travelagent/1289/imagecontent/미즈나미CC_2.jpg": {
@@ -9542,7 +9542,7 @@
       "height": 750,
       "format": "webp",
       "source_type": "ai_reshoot",
-      "status": "AI_FLAGGED",
+      "status": "AUTO_DONE",
       "roles": [
         "gallery"
       ],
@@ -9550,11 +9550,11 @@
         "55717"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "FAIL",
+        "action": "KEEP",
+        "grade": "PASS",
         "key": "gal_368",
-        "reason": "수평선이 심하게 기울어 지형이 왜곡되고 부자연스러워 재촬영 필요",
-        "score": 58
+        "reason": "카트도로 측 시점 전환 자연스럽고 코스 충실",
+        "score": 94
       }
     },
     "/media/travelagent/1289/imagecontent/초시CC_1.jpg": {
@@ -9692,7 +9692,7 @@
       "height": 750,
       "format": "webp",
       "source_type": "ai_reshoot",
-      "status": "AI_FLAGGED",
+      "status": "AUTO_DONE",
       "roles": [
         "gallery"
       ],
@@ -9700,11 +9700,11 @@
         "62753"
       ],
       "ai_qa": {
-        "action": "USE_OFFICIAL_PHOTO",
-        "grade": "FAIL",
+        "action": "RETRY_RESHOOT",
+        "grade": "REVIEW",
         "key": "gal_374",
-        "reason": "간판 소실 및 외관 창문·발코니·주변 건물 구조 왜곡",
-        "score": 58
+        "reason": "각도 변화 미미하며 호텔·주차장 간판 글자 뭉개짐",
+        "score": 68
       }
     },
     "/media/travelagent/1289/imagecontent/하쿠류쿠CC4_WRvoO0w.jpg": {
@@ -9825,7 +9825,7 @@
       "height": 750,
       "format": "webp",
       "source_type": "ai_reshoot",
-      "status": "AI_FLAGGED",
+      "status": "AUTO_DONE",
       "roles": [
         "gallery"
       ],
@@ -9834,11 +9834,11 @@
         "62762"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "FAIL",
+        "action": "KEEP",
+        "grade": "PASS",
         "key": "gal_379",
-        "reason": "원본에 없는 중앙 대형 나무와 좌측 페어웨이·그린을 임의 생성함.",
-        "score": 58
+        "reason": "티박스 후방 시점 전환 및 코스·지형 재현 우수",
+        "score": 83
       }
     },
     "/media/travelagent/1289/imagecontent/타케하라CC7_U856f6g.jpg": {
@@ -11476,7 +11476,7 @@
       "height": 750,
       "format": "webp",
       "source_type": "ai_reshoot",
-      "status": "AI_FLAGGED",
+      "status": "AUTO_DONE",
       "roles": [
         "gallery",
         "thumbnail"
@@ -11485,11 +11485,11 @@
         "62025"
       ],
       "ai_qa": {
-        "action": "USE_OFFICIAL_PHOTO",
-        "grade": "FAIL",
+        "action": "RETRY_RESHOOT",
+        "grade": "REVIEW",
         "key": "img_025",
-        "reason": "온천 천장·퍼걸러 좌우 구조가 원본과 반전 왜곡됨",
-        "score": 56
+        "reason": "원본과 화각이 완전히 동일한 단순 확대·크롭본",
+        "score": 77
       }
     },
     "/media/travelagent/1289/imagecontent/도쿠시마_그란디_나루토_항공팩_3박4일_썸네일.png": {
@@ -11684,7 +11684,7 @@
       "height": 750,
       "format": "webp",
       "source_type": "ai_reshoot",
-      "status": "AI_FLAGGED",
+      "status": "AUTO_DONE",
       "roles": [
         "gallery",
         "thumbnail"
@@ -11694,10 +11694,10 @@
       ],
       "ai_qa": {
         "action": "RETRY_RESHOOT",
-        "grade": "FAIL",
+        "grade": "REVIEW",
         "key": "img_033",
-        "reason": "원본 코스와 지형·연못·벙커 구조가 다른 가상 이미지",
-        "score": 57
+        "reason": "합성 항공기는 제거됐으나 구도·화각 변화 없음",
+        "score": 78
       }
     },
     "/media/travelagent/1289/imagecontent/신동양CC_3.jpg": {
@@ -11872,7 +11872,7 @@
       "height": 750,
       "format": "webp",
       "source_type": "ai_reshoot",
-      "status": "AI_FLAGGED",
+      "status": "AUTO_DONE",
       "roles": [
         "gallery",
         "thumbnail"
@@ -11884,10 +11884,10 @@
       ],
       "ai_qa": {
         "action": "RETRY_RESHOOT",
-        "grade": "FAIL",
+        "grade": "REVIEW",
         "key": "img_040",
-        "reason": "호텔 측벽·발코니 좌우 반전 및 외벽 간판 소실(건축 왜곡)",
-        "score": 58
+        "reason": "각도 변화 없는 동일 구도이며 호텔 간판 글자 왜곡",
+        "score": 67
       }
     },
     "/media/travelagent/1289/imagecontent/항공팩_썸네일.png": {
@@ -11952,7 +11952,7 @@
       "height": 750,
       "format": "webp",
       "source_type": "ai_reshoot",
-      "status": "AI_FLAGGED",
+      "status": "AUTO_DONE",
       "roles": [
         "gallery",
         "thumbnail"
@@ -11962,10 +11962,10 @@
       ],
       "ai_qa": {
         "action": "RETRY_RESHOOT",
-        "grade": "FAIL",
+        "grade": "REVIEW",
         "key": "img_043",
-        "reason": "원본 구도·구름을 그대로 복제했고 합성 비행기가 남아 있음",
-        "score": 57
+        "reason": "항공기 제거는 깔끔하나 카메라 각도 변화 부족",
+        "score": 79
       }
     },
     "/media/travelagent/1289/imagecontent/파타야_프리미엄.png": {
@@ -12613,7 +12613,7 @@
       "height": 750,
       "format": "webp",
       "source_type": "ai_reshoot",
-      "status": "AI_FLAGGED",
+      "status": "AUTO_DONE",
       "roles": [
         "gallery",
         "thumbnail"
@@ -12623,10 +12623,10 @@
       ],
       "ai_qa": {
         "action": "RETRY_RESHOOT",
-        "grade": "FAIL",
+        "grade": "REVIEW",
         "key": "img_068",
-        "reason": "배경은 동일하고 전경 조형물 위치와 형태가 왜곡됨",
-        "score": 58
+        "reason": "하늘 보정은 자연스러우나 코스 카메라 각도 변화 미미",
+        "score": 79
       }
     },
     "/media/travelagent/1289/imagecontent/전국화원1.png": {
