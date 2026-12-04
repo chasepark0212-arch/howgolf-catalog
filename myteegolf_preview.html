@@ -1919,7 +1919,6 @@
         const holiday = hasHolidayTag(it);
         const dur = normDuration(it.duration) || '맞춤 일정';
         const rnd = it.rounds || '일정 내 라운드';
-        const courseLine = courses.length ? courses.slice(0, 2).join(', ') + (courses.length > 2 ? ` 외 ${courses.length - 2}` : '') : '현지 명문 코스';
 
         const topBadge = air
           ? `<span class="p-type-tag is-air">${AIR_SVG}<span>항공포함 · ${escapeHtml(airline)}</span></span>`
@@ -1938,7 +1937,6 @@
             <div class="p-thumb-wrap">
               <img class="p-thumb" src="${escapeHtml(it.thumbnail_url)}" alt="${escapeHtml(it.thumbnail_alt || cleanDisplayTitle(it))}" loading="lazy" width="1200" height="750" />
               ${topBadge}
-              <span class="p-photo-badge">사진 ${photos.length}장</span>
             </div>
             <div class="p-body">
               <div class="p-loc">
@@ -1947,7 +1945,7 @@
                 ${holiday ? '<span class="p-holiday-tag">연휴 출발</span>' : ''}
               </div>
               <div class="p-title">${escapeHtml(cleanDisplayTitle(it))}</div>
-              <div class="p-meta">${escapeHtml(dur)} · ${escapeHtml(rnd)} · ${escapeHtml(courseLine)}</div>
+              <div class="p-meta">${escapeHtml(dur)} · ${escapeHtml(rnd)}</div>
               <div class="p-price-row">
                 ${priceHtml}
                 ${airStatusPill}
@@ -2028,8 +2026,8 @@
           <div class="spec-v">${air ? `왕복 항공권 포함 (${escapeHtml(airline)})` : '항공권 별도 (현지 지상비 전용)'}</div>
         </div>
         <div class="spec-box">
-          <div class="spec-k">여행 기간 · 라운드</div>
-          <div class="spec-v">${escapeHtml(dur)} · ${escapeHtml(rnd)}</div>
+          <div class="spec-k">여행 기간 · 총 라운드</div>
+          <div class="spec-v">${escapeHtml(dur)} · ${escapeHtml(rnd)}${it.rounds_detail ? ` (${escapeHtml(it.rounds_detail)})` : ''}</div>
         </div>
         <div class="spec-box">
           <div class="spec-k">포함 골프장 (${courses.length || 1}곳)</div>
