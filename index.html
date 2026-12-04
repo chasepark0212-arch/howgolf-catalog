@@ -100,6 +100,9 @@
         <div class="sort-left">
           <div class="result-summary" id="resultSummary">전체 <strong>0개</strong> 상품</div>
           <div class="qa-toolbar" id="qaToolbar">
+            <button type="button" class="btn-qa-ai" id="aiWarnFilterBtn" title="AI Vision 1차 채점 주의(REVIEW)·불량(FAIL) 사진 포함 상품만 보기">
+              AI 주의·불량 <strong id="aiWarnCount">0</strong>개 상품
+            </button>
             <button type="button" class="btn-qa-filter" id="qaFilterBtn" title="재촬영 필요로 표시한 상품만 보기">
               재촬영 필요 <strong id="qaFlagCount">0</strong>건
             </button>
@@ -111,6 +114,7 @@
           <button type="button" class="sort-btn active" data-sort="price_asc">낮은 가격순</button>
           <button type="button" class="sort-btn" data-sort="price_desc">높은 가격순</button>
           <button type="button" class="sort-btn" data-sort="name_asc">상품명순</button>
+          <button type="button" class="sort-btn" data-sort="ai_qa_asc">AI 검수 주의순</button>
         </div>
       </div>
     </section>
@@ -188,6 +192,18 @@
           <span><strong>SEO alt:</strong> <span id="modalSeoAlt">—</span></span>
         </div>
 
+        <div class="ai-qa-strip" id="modalAiQaStrip" hidden>
+          <span class="ai-grade-pill" id="modalAiGrade">PASS</span>
+          <strong class="ai-score-num" id="modalAiScore">—점</strong>
+          <span class="ai-action-pill" id="modalAiAction">—</span>
+          <span class="ai-reason-text" id="modalAiReason">—</span>
+        </div>
+
+        <div class="intro-copy-strip" id="modalIntroStrip" hidden>
+          <div class="intro-copy-head"><strong>마이티골프 자체 소개문구 (`D-037`)</strong> · <span id="modalSeoTitle">—</span></div>
+          <p class="intro-copy-body" id="modalIntroCopy">—</p>
+        </div>
+
         <div class="filmstrip-section">
           <div class="filmstrip-head">
             <span class="filmstrip-label">이 상품의 전체 사진 (<span id="filmstripCount">0</span>장) · 키보드 <code>←</code> <code>→</code> 이동 / <code>ESC</code> 닫기</span>
@@ -228,11 +244,42 @@
       sort: 'price_asc',
       viewMode: 'reshoot', // 'reshoot' | 'original'
       flaggedOnly: false,
+      aiWarnOnly: false,
+      imageMasterByLocal: {}, // { './assets/...': entry }
       flags: loadFlags(), // { [photoKey]: { key, product_id, title, role, localUrl, origUrl } }
       modalProduct: null,
       modalPhotos: [],
       modalIndex: 0
     };
+
+    const AI_ACTION_LABELS = {
+      KEEP: '유지 권장',
+      RETRY_RESHOOT: '재촬영 권장',
+      USE_OFFICIAL_PHOTO: '공식사진 교체 권장'
+    };
+
+    function getAiQaForUrl(localUrl) {
+      if (!localUrl) return null;
+      const entry = state.imageMasterByLocal[localUrl];
+      return entry && entry.ai_qa ? entry.ai_qa : null;
+    }
+
+    function getProductAiSummary(p) {
+      const photos = buildProductPhotos(p);
+      let minScore = 100;
+      let hasScore = false;
+      let failCount = 0;
+      let reviewCount = 0;
+      photos.forEach(ph => {
+        const qa = getAiQaForUrl(ph.localUrl);
+        if (!qa || typeof qa.score !== 'number') return;
+        hasScore = true;
+        if (qa.score < minScore) minScore = qa.score;
+        if (qa.grade === 'FAIL') failCount += 1;
+        else if (qa.grade === 'REVIEW') reviewCount += 1;
+      });
+      return { hasScore, minScore: hasScore ? minScore : 999, failCount, reviewCount, warnCount: failCount + reviewCount };
+    }
 
     function loadFlags() {
       try {
@@ -370,6 +417,11 @@
       document.getElementById('qaClearBtn').hidden = count === 0;
       document.getElementById('qaFilterBtn').classList.toggle('active', state.flaggedOnly);
       document.getElementById('qaFilterBtn').classList.toggle('has-flags', count > 0);
+      const aiWarnProds = state.products.filter(p => getProductAiSummary(p).warnCount > 0).length;
+      document.getElementById('aiWarnCount').textContent = String(aiWarnProds);
+      const aiBtn = document.getElementById('aiWarnFilterBtn');
+      aiBtn.classList.toggle('active', state.aiWarnOnly);
+      aiBtn.classList.toggle('has-warn', aiWarnProds > 0);
     }
 
     async function copyFlaggedList() {
@@ -460,6 +512,11 @@
           if (st.flagged === 0) return false;
         }
 
+        if (state.aiWarnOnly) {
+          const ai = getProductAiSummary(p);
+          if (ai.warnCount === 0) return false;
+        }
+
         if (q) {
           const titleHit = (p.title || '').toLowerCase().includes(q);
           const courseHit = (p.golf_courses || []).some(c => c.toLowerCase().includes(q));
@@ -485,6 +542,11 @@
         }
         if (state.sort === 'price_desc') {
           return (b.price_min ?? -1) - (a.price_min ?? -1);
+        }
+        if (state.sort === 'ai_qa_asc') {
+          const sa = getProductAiSummary(a);
+          const sb = getProductAiSummary(b);
+          return (sa.minScore - sb.minScore) || (sb.failCount - sa.failCount) || (sb.reviewCount - sa.reviewCount);
         }
         return (a.title || '').localeCompare(b.title || '', 'ko');
       });
@@ -551,8 +613,16 @@
         const imgBadgeText = state.viewMode === 'original' ? '원본' : (thumbReshot ? '재촬영본' : '대기');
 
         const pStats = getProductPhotoStats(p);
+        const aiSum = getProductAiSummary(p);
         const flagPill = pStats.flagged > 0
           ? `<span class="card-flag-pill">⚑ 재촬영 필요 ${pStats.flagged}</span>`
+          : '';
+        const aiChip = aiSum.hasScore
+          ? (aiSum.failCount > 0
+            ? `<span class="meta-chip ai-fail">AI 불량 ${aiSum.failCount} (${aiSum.minScore}점)</span>`
+            : (aiSum.reviewCount > 0
+              ? `<span class="meta-chip ai-review">AI 주의 ${aiSum.reviewCount} (${aiSum.minScore}점)</span>`
+              : `<span class="meta-chip ai-pass">AI 통과 (${aiSum.minScore}점+)</span>`))
           : '';
 
         return `
@@ -583,6 +653,7 @@
                 <span class="meta-chip">${escapeHtml(durationText)}</span>
                 <span class="meta-chip neutral">${escapeHtml(roundsText)}</span>
                 <span class="meta-chip ${pStats.done === pStats.total ? 'done' : 'progress'}">사진 ${pStats.done}/${pStats.total}</span>
+                ${aiChip}
               </div>
               <h2 class="card-title">${escapeHtml(p.title)}</h2>
               <div class="card-courses">
@@ -693,6 +764,29 @@
       document.getElementById('modalSeoFile').textContent = fileNameOnly;
       document.getElementById('modalSeoAlt').textContent = cur.alt || cur.title;
 
+      const aiQa = getAiQaForUrl(cur.localUrl);
+      const aiStrip = document.getElementById('modalAiQaStrip');
+      if (aiQa) {
+        aiStrip.hidden = false;
+        const gEl = document.getElementById('modalAiGrade');
+        gEl.textContent = aiQa.grade;
+        gEl.className = `ai-grade-pill ${(aiQa.grade || '').toLowerCase()}`;
+        document.getElementById('modalAiScore').textContent = `${aiQa.score}점 / 100`;
+        document.getElementById('modalAiAction').textContent = AI_ACTION_LABELS[aiQa.action] || aiQa.action || '—';
+        document.getElementById('modalAiReason').textContent = aiQa.reason || '—';
+      } else {
+        aiStrip.hidden = true;
+      }
+
+      const introStrip = document.getElementById('modalIntroStrip');
+      if (state.modalProduct && state.modalProduct.intro_copy) {
+        introStrip.hidden = false;
+        document.getElementById('modalSeoTitle').textContent = state.modalProduct.seo_title || '';
+        document.getElementById('modalIntroCopy').textContent = state.modalProduct.intro_copy;
+      } else {
+        introStrip.hidden = true;
+      }
+
       document.getElementById('filmstripCount').textContent = String(photos.length);
       const doneCount = photos.filter(x => x.isReshot).length;
       document.getElementById('modalFooterInfo').textContent =
@@ -779,6 +873,11 @@
         renderCatalog();
       });
 
+      document.getElementById('aiWarnFilterBtn').addEventListener('click', () => {
+        state.aiWarnOnly = !state.aiWarnOnly;
+        renderCatalog();
+      });
+
       document.getElementById('qaFilterBtn').addEventListener('click', () => {
         state.flaggedOnly = !state.flaggedOnly;
         renderCatalog();
@@ -802,6 +901,7 @@
         state.rounds = 'ALL';
         state.sort = 'price_asc';
         state.flaggedOnly = false;
+        state.aiWarnOnly = false;
         document.getElementById('searchInput').value = '';
         document.getElementById('priceFilter').value = 'ALL';
         document.getElementById('durationFilter').value = 'ALL';
@@ -888,6 +988,19 @@
       });
 
       try {
+        try {
+          const mRes = await fetch('./data/image_master.json');
+          if (mRes.ok) {
+            const mData = await mRes.json();
+            const imgs = mData && mData.images ? mData.images : {};
+            const byLocal = {};
+            Object.values(imgs).forEach(entry => {
+              if (entry && entry.local_url) byLocal[entry.local_url] = entry;
+            });
+            state.imageMasterByLocal = byLocal;
+          }
+        } catch (_) {}
+
         let snapshots = [];
         try {
           const sRes = await fetch('./data/snapshots.json');
