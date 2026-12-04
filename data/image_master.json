@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "policy_ref": "D-052 / D-2026-12-02-02 / D-2026-12-04-01 / D-2026-12-04-02",
   "summary": {
-    "total": 549,
-    "done_webp": 549,
+    "total": 573,
+    "done_webp": 573,
     "ai_reshoot": 405,
     "supplier_original_clean": 133,
-    "official_photo": 11,
-    "qa_pass": 549,
+    "official_photo": 35,
+    "qa_pass": 573,
     "qa_review": 0,
     "qa_fail": 0,
     "qa_unscored": 0,
@@ -14339,7 +14339,487 @@
         "reason": "리조트 전경·성곽 건물·해안선 원형 충실하며 앵글 전환 우수",
         "score": 92
       }
+    },
+    "official::gal_418": {
+      "key": "gal_418",
+      "role": "gallery",
+      "local_url": "./assets/gallery/philippines-splendido-taal-cc-clubhouse-gal418.webp",
+      "original_url": "https://www.splendidotaalgolfclub.com/",
+      "official_page_url": "https://www.splendidotaalgolfclub.com/",
+      "official_source_url": "https://www.splendidotaalgolfclub.com/",
+      "alt": "필리핀 마닐라 스플렌디도 탈 CC 클럽하우스 및 페어웨이 공식 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_419": {
+      "key": "gal_419",
+      "role": "gallery",
+      "local_url": "./assets/gallery/philippines-splendido-taal-cc-fairway-gal419.webp",
+      "original_url": "https://www.splendidotaalgolfclub.com/",
+      "official_page_url": "https://www.splendidotaalgolfclub.com/",
+      "official_source_url": "https://www.splendidotaalgolfclub.com/",
+      "alt": "필리핀 마닐라 스플렌디도 탈 CC 일몰 페어웨이 및 카트길 공식 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_420": {
+      "key": "gal_420",
+      "role": "gallery",
+      "local_url": "./assets/gallery/philippines-splendido-taal-cc-course-gal420.webp",
+      "original_url": "https://www.splendidotaalgolfclub.com/",
+      "official_page_url": "https://www.splendidotaalgolfclub.com/",
+      "official_source_url": "https://www.splendidotaalgolfclub.com/",
+      "alt": "필리핀 마닐라 스플렌디도 탈 CC 탁 트인 코스 및 벙커 공식 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_421": {
+      "key": "gal_421",
+      "role": "gallery",
+      "local_url": "./assets/gallery/philippines-splendido-taal-cc-tower-gal421.webp",
+      "original_url": "https://www.splendidotaalgolfclub.com/",
+      "official_page_url": "https://www.splendidotaalgolfclub.com/",
+      "official_source_url": "https://www.splendidotaalgolfclub.com/",
+      "alt": "필리핀 마닐라 스플렌디도 탈 CC 스페인풍 클럽하우스 공식 외관",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_422": {
+      "key": "gal_422",
+      "role": "gallery",
+      "local_url": "./assets/gallery/malaysia-nilai-springs-cc-aerial-gal422.webp",
+      "original_url": "https://www.nilaisprings.com.my/",
+      "official_page_url": "https://www.nilaisprings.com.my/",
+      "official_source_url": "https://www.nilaisprings.com.my/",
+      "alt": "말레이시아 쿠알라룸푸르 닐라이스프링스 CC 리조트 및 코스 공식 항공 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_423": {
+      "key": "gal_423",
+      "role": "gallery",
+      "local_url": "./assets/gallery/malaysia-nilai-springs-cc-resort-gal423.webp",
+      "original_url": "https://www.nilaisprings.com.my/",
+      "official_page_url": "https://www.nilaisprings.com.my/",
+      "official_source_url": "https://www.nilaisprings.com.my/",
+      "alt": "말레이시아 쿠알라룸푸르 닐라이스프링스 CC 클럽하우스 및 골프텔 공식 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_424": {
+      "key": "gal_424",
+      "role": "gallery",
+      "local_url": "./assets/gallery/vietnam-laguna-langco-cc-coastal-gal424.webp",
+      "original_url": "https://www.lagunalangco.com/golf/",
+      "official_page_url": "https://www.lagunalangco.com/golf/",
+      "official_source_url": "https://www.lagunalangco.com/golf/",
+      "alt": "베트남 다낭 라구나랑코 CC 해변 골프코스 공식 항공 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 97,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_425": {
+      "key": "gal_425",
+      "role": "gallery",
+      "local_url": "./assets/gallery/japan-kagoshima-kamou-cc-fairway-gal425.webp",
+      "original_url": "https://kamou-cc.jp/course/",
+      "official_page_url": "https://kamou-cc.jp/course/",
+      "official_source_url": "https://kamou-cc.jp/course/",
+      "alt": "일본 가고시마 카모 CC 청명한 하늘과 페어웨이 공식 코스 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_426": {
+      "key": "gal_426",
+      "role": "gallery",
+      "local_url": "./assets/gallery/thailand-bangkok-greenvalley-cc-clubhouse-gal426.webp",
+      "original_url": "https://www.greenvalleybangkok.com/",
+      "official_page_url": "https://www.greenvalleybangkok.com/",
+      "official_source_url": "https://www.greenvalleybangkok.com/",
+      "alt": "태국 방콕 그린밸리 CC 시그니처 클럽하우스 공식 외관",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_427": {
+      "key": "gal_427",
+      "role": "gallery",
+      "local_url": "./assets/gallery/thailand-bangkok-greenvalley-cc-lake-gal427.webp",
+      "original_url": "https://www.greenvalleybangkok.com/",
+      "official_page_url": "https://www.greenvalleybangkok.com/",
+      "official_source_url": "https://www.greenvalleybangkok.com/",
+      "alt": "태국 방콕 그린밸리 CC 워터해저드 그린 공식 코스 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_428": {
+      "key": "gal_428",
+      "role": "gallery",
+      "local_url": "./assets/gallery/thailand-bangkok-greenvalley-cc-bunker-gal428.webp",
+      "original_url": "https://www.greenvalleybangkok.com/",
+      "official_page_url": "https://www.greenvalleybangkok.com/",
+      "official_source_url": "https://www.greenvalleybangkok.com/",
+      "alt": "태국 방콕 그린밸리 CC 호수 및 벙커 홀 공식 코스 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_429": {
+      "key": "gal_429",
+      "role": "gallery",
+      "local_url": "./assets/gallery/thailand-bangkok-greenvalley-cc-dining-gal429.webp",
+      "original_url": "https://www.greenvalleybangkok.com/",
+      "official_page_url": "https://www.greenvalleybangkok.com/",
+      "official_source_url": "https://www.greenvalleybangkok.com/",
+      "alt": "태국 방콕 그린밸리 CC 클럽하우스 레스토랑 공식 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_430": {
+      "key": "gal_430",
+      "role": "gallery",
+      "local_url": "./assets/gallery/thailand-bangkok-suwan-cc-aerial-gal430.webp",
+      "original_url": "http://www.suwangolf.com/",
+      "official_page_url": "http://www.suwangolf.com/",
+      "official_source_url": "http://www.suwangolf.com/",
+      "alt": "태국 방콕 수완 CC 호수·아일랜드 페어웨이 공식 항공 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 97,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_431": {
+      "key": "gal_431",
+      "role": "gallery",
+      "local_url": "./assets/gallery/thailand-bangkok-suwan-cc-lakeview-gal431.webp",
+      "original_url": "http://www.suwangolf.com/",
+      "official_page_url": "http://www.suwangolf.com/",
+      "official_source_url": "http://www.suwangolf.com/",
+      "alt": "태국 방콕 수완 CC 레이크사이드 및 클럽하우스 공식 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_432": {
+      "key": "gal_432",
+      "role": "gallery",
+      "local_url": "./assets/gallery/thailand-bangkok-suwan-cc-green-gal432.webp",
+      "original_url": "http://www.suwangolf.com/",
+      "official_page_url": "http://www.suwangolf.com/",
+      "official_source_url": "http://www.suwangolf.com/",
+      "alt": "태국 방콕 수완 CC 시그니처 벙커 및 그린 공식 코스 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 94,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_433": {
+      "key": "gal_433",
+      "role": "gallery",
+      "local_url": "./assets/gallery/thailand-pattaya-laemchabang-cc-lake-gal433.webp",
+      "original_url": "https://www.laemchabanggolf.com/wp-content/uploads/2026/04/golf24.jpg",
+      "official_page_url": "https://www.laemchabanggolf.com/golf-course/",
+      "official_source_url": "https://www.laemchabanggolf.com/wp-content/uploads/2026/04/golf24.jpg",
+      "alt": "태국 파타야 람차방 인터내셔널 CC 레이크 코스 공식 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_434": {
+      "key": "gal_434",
+      "role": "gallery",
+      "local_url": "./assets/gallery/thailand-pattaya-laemchabang-cc-island-gal434.webp",
+      "original_url": "https://www.laemchabanggolf.com/wp-content/uploads/2026/04/golf23.jpg",
+      "official_page_url": "https://www.laemchabanggolf.com/golf-course/",
+      "official_source_url": "https://www.laemchabanggolf.com/wp-content/uploads/2026/04/golf23.jpg",
+      "alt": "태국 파타야 람차방 인터내셔널 CC 아일랜드 그린 항공 공식 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 97,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_435": {
+      "key": "gal_435",
+      "role": "gallery",
+      "local_url": "./assets/gallery/thailand-pattaya-laemchabang-cc-waterhole-gal435.webp",
+      "original_url": "https://www.laemchabanggolf.com/wp-content/uploads/2026/04/golf22.jpg",
+      "official_page_url": "https://www.laemchabanggolf.com/golf-course/",
+      "official_source_url": "https://www.laemchabanggolf.com/wp-content/uploads/2026/04/golf22.jpg",
+      "alt": "태국 파타야 람차방 인터내셔널 CC 워터해저드·벙커 공식 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_436": {
+      "key": "gal_436",
+      "role": "gallery",
+      "local_url": "./assets/gallery/thailand-pattaya-laemchabang-cc-green-gal436.webp",
+      "original_url": "https://www.laemchabanggolf.com/wp-content/uploads/2026/04/golf21.jpg",
+      "official_page_url": "https://www.laemchabanggolf.com/golf-course/",
+      "official_source_url": "https://www.laemchabanggolf.com/wp-content/uploads/2026/04/golf21.jpg",
+      "alt": "태국 파타야 람차방 인터내셔널 CC 마운틴 레이크 그린 공식 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_437": {
+      "key": "gal_437",
+      "role": "gallery",
+      "local_url": "./assets/gallery/china-shenzhen-fenghuangshan-cc-green-gal437.webp",
+      "original_url": "http://www.phgc.com.cn/Works/Images/i/1291484139b954a9.jpg",
+      "official_page_url": "http://www.phgc.com.cn/Hole.aspx",
+      "official_source_url": "http://www.phgc.com.cn/Works/Images/i/1291484139b954a9.jpg",
+      "alt": "중국 심천 봉황산 CC 마운틴 그린 및 코스 공식 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 93,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_438": {
+      "key": "gal_438",
+      "role": "gallery",
+      "local_url": "./assets/gallery/vietnam-ninhbinh-royal-cc-sunset-gal438.webp",
+      "original_url": "https://royalgolf.com.vn/",
+      "official_page_url": "https://royalgolf.com.vn/",
+      "official_source_url": "https://royalgolf.com.vn/",
+      "alt": "베트남 하노이 닌빈 로얄 CC 석회암 산악 일몰 공식 항공 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 97,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_439": {
+      "key": "gal_439",
+      "role": "gallery",
+      "local_url": "./assets/gallery/vietnam-ninhbinh-royal-cc-clubhouse-gal439.webp",
+      "original_url": "https://royalgolf.com.vn/",
+      "official_page_url": "https://royalgolf.com.vn/",
+      "official_source_url": "https://royalgolf.com.vn/",
+      "alt": "베트남 하노이 닌빈 로얄 CC 클럽하우스 및 레이크 코스 공식 전경",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 97,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_440": {
+      "key": "gal_440",
+      "role": "gallery",
+      "local_url": "./assets/gallery/japan-miyazaki-sunshine-cc-clubhouse-gal440.webp",
+      "original_url": "https://sunshine-cc.jp/facility/",
+      "official_page_url": "https://sunshine-cc.jp/facility/",
+      "official_source_url": "https://sunshine-cc.jp/facility/",
+      "alt": "일본 미야자키 선샤인 CC 클럽하우스 입구 공식 외관",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
+    },
+    "official::gal_441": {
+      "key": "gal_441",
+      "role": "gallery",
+      "local_url": "./assets/gallery/japan-miyazaki-sunshine-cc-proshop-gal441.webp",
+      "original_url": "https://sunshine-cc.jp/facility/",
+      "official_page_url": "https://sunshine-cc.jp/facility/",
+      "official_source_url": "https://sunshine-cc.jp/facility/",
+      "alt": "일본 미야자키 선샤인 CC 프로샵 및 클럽하우스 공식 내부",
+      "width": 1200,
+      "height": 750,
+      "source_type": "official_photo",
+      "status": "OFFICIAL_REPLACED",
+      "ai_qa": {
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대안 A 보강: 공식 홈페이지 고해상도 실사 확보 및 컨택트시트 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:39:20"
     }
   },
-  "updated_at": "2026-12-04T20:17:01"
+  "updated_at": "2026-12-04T20:39:20"
 }
