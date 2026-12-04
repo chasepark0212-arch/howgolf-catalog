@@ -14,12 +14,12 @@
         <span class="brand-mark" aria-hidden="true">G</span>
         <div>
           <h1 class="brand-title">골프어때 해외 골프상품 카탈로그</h1>
-          <div class="brand-sub">해외 5개 카테고리 전수 정리 · 원본/재촬영 퀄리티 검수</div>
+          <div class="brand-sub">해외 5개 카테고리 전수 정리 · 하이브리드 이미지(AI 재촬영 + 제휴사 클린 원본) 검수</div>
         </div>
       </div>
       <div class="header-right">
         <div class="view-toggle" role="group" aria-label="이미지 보기 모드">
-          <button type="button" class="toggle-btn active" data-view="reshoot">재촬영본</button>
+          <button type="button" class="toggle-btn active" data-view="reshoot">적용본</button>
           <button type="button" class="toggle-btn" data-view="original">원본</button>
         </div>
         <div class="snapshot-wrap">
@@ -50,7 +50,7 @@
         <div class="stat-value" id="statMin">—</div>
       </div>
       <div class="stat-card">
-        <div class="stat-label">재촬영 진행률 (대표 / 갤러리)</div>
+        <div class="stat-label">이미지 준비율 (대표 / 갤러리)</div>
         <div class="stat-value accent" id="statReshoot">—</div>
       </div>
     </section>
@@ -208,7 +208,8 @@
           <div class="filmstrip-head">
             <span class="filmstrip-label">이 상품의 전체 사진 (<span id="filmstripCount">0</span>장) · 키보드 <code>←</code> <code>→</code> 이동 / <code>ESC</code> 닫기</span>
             <div class="filmstrip-legend">
-              <span><i class="dot done"></i>재촬영 완료</span>
+              <span><i class="dot done"></i>AI 재촬영</span>
+              <span><i class="dot clean"></i>클린 원본</span>
               <span><i class="dot pending"></i>대기 중</span>
               <span><i class="dot flagged"></i>재촬영 필요</span>
             </div>
@@ -262,6 +263,12 @@
       if (!localUrl) return null;
       const entry = state.imageMasterByLocal[localUrl];
       return entry && entry.ai_qa ? entry.ai_qa : null;
+    }
+
+    function getSourceTypeForUrl(localUrl) {
+      if (!localUrl) return 'ai_reshoot';
+      const entry = state.imageMasterByLocal[localUrl];
+      return entry && entry.source_type ? entry.source_type : 'ai_reshoot';
     }
 
     function getProductAiSummary(p) {
@@ -576,7 +583,7 @@
       const galPct = galTotal ? Math.round((galDone / galTotal) * 100) : 0;
       document.getElementById('statReshoot').textContent = `${thumbDone}/${list.length} · ${galPct}%`;
 
-      const modeLabel = state.viewMode === 'original' ? '원본 보기' : '재촬영본 보기';
+      const modeLabel = state.viewMode === 'original' ? '원본 보기' : '적용본 보기 (하이브리드)';
       document.getElementById('resultSummary').innerHTML =
         `${escapeHtml(state.category)} 기준 <strong>${list.length.toLocaleString('ko-KR')}개</strong> 상품 · <span class="mode-tag ${state.viewMode}">${modeLabel}</span>`;
     }
@@ -609,8 +616,14 @@
         const thumbReshot = isLocalReshoot(p.thumbnail_url);
         const origThumb = p.original_thumbnail_url || p.thumbnail_url;
         const displayImg = state.viewMode === 'original' ? origThumb : p.thumbnail_url;
-        const imgBadgeClass = state.viewMode === 'original' ? 'orig' : (thumbReshot ? 'reshoot' : 'pending');
-        const imgBadgeText = state.viewMode === 'original' ? '원본' : (thumbReshot ? '재촬영본' : '대기');
+        const thumbSourceType = thumbReshot ? getSourceTypeForUrl(p.thumbnail_url) : 'pending';
+        const isCleanOrig = thumbSourceType === 'supplier_original_clean';
+        const imgBadgeClass = state.viewMode === 'original'
+          ? 'orig'
+          : (thumbReshot ? (isCleanOrig ? 'clean' : 'reshoot') : 'pending');
+        const imgBadgeText = state.viewMode === 'original'
+          ? '원본'
+          : (thumbReshot ? (isCleanOrig ? '클린 원본' : 'AI 재촬영본') : '대기');
 
         const pStats = getProductPhotoStats(p);
         const aiSum = getProductAiSummary(p);
@@ -722,9 +735,12 @@
       document.getElementById('photoRolePill').textContent = cur.role;
       document.getElementById('photoKeyCode').textContent = cur.key;
 
+      const srcType = cur.isReshot ? getSourceTypeForUrl(cur.localUrl) : 'pending';
+      const isCleanOrig = srcType === 'supplier_original_clean';
+
       const statusPill = document.getElementById('photoStatusPill');
-      statusPill.textContent = cur.isReshot ? '재촬영 완료' : '재촬영 대기';
-      statusPill.className = `photo-status-pill ${cur.isReshot ? 'done' : 'pending'}`;
+      statusPill.textContent = cur.isReshot ? (isCleanOrig ? '클린 원본 적용' : 'AI 재촬영 완료') : '재촬영 대기';
+      statusPill.className = `photo-status-pill ${cur.isReshot ? (isCleanOrig ? 'clean' : 'done') : 'pending'}`;
 
       const flagBtn = document.getElementById('modalFlagBtn');
       flagBtn.classList.toggle('flagged', isFlagged);
@@ -749,8 +765,8 @@
         pendingState.hidden = true;
         reshootRawLink.href = cur.localUrl;
         reshootRawLink.hidden = false;
-        reshootBadge.textContent = '재촬영본 (1200×750 WebP)';
-        reshootBadge.className = 'pane-badge reshoot';
+        reshootBadge.textContent = isCleanOrig ? '클린 원본 (1200×750 WebP · 제휴사)' : 'AI 재촬영본 (1200×750 WebP)';
+        reshootBadge.className = `pane-badge ${isCleanOrig ? 'clean' : 'reshoot'}`;
       } else {
         reshootImg.hidden = true;
         reshootImg.src = '';
@@ -796,6 +812,8 @@
       strip.innerHTML = photos.map((ph, idx) => {
         const flg = Boolean(state.flags[ph.key]);
         const thumbSrc = ph.isReshot ? ph.localUrl : ph.origUrl;
+        const phClean = ph.isReshot && getSourceTypeForUrl(ph.localUrl) === 'supplier_original_clean';
+        const dotCls = flg ? 'flagged' : (ph.isReshot ? (phClean ? 'clean' : 'done') : 'pending');
         return `
           <button
             type="button"
@@ -804,7 +822,7 @@
             title="${escapeHtml(ph.role)} (${escapeHtml(ph.key)})"
           >
             <img src="${escapeHtml(thumbSrc)}" alt="${escapeHtml(ph.role)}" loading="lazy" referrerpolicy="no-referrer" />
-            <span class="film-dot ${flg ? 'flagged' : (ph.isReshot ? 'done' : 'pending')}"></span>
+            <span class="film-dot ${dotCls}"></span>
             <span class="film-caption">${idx === 0 ? '대표' : `#${idx}`}</span>
           </button>
         `;

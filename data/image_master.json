@@ -1,11 +1,13 @@
 {
   "schema_version": "1.0",
-  "policy_ref": "D-052 / D-2026-12-02-02 / D-2026-12-04-01",
+  "policy_ref": "D-052 / D-2026-12-02-02 / D-2026-12-04-01 / D-2026-12-04-02",
   "summary": {
     "total": 549,
     "done_webp": 549,
-    "qa_pass": 400,
-    "qa_review": 149,
+    "ai_reshoot": 416,
+    "supplier_original_clean": 133,
+    "qa_pass": 533,
+    "qa_review": 16,
     "qa_fail": 0,
     "qa_unscored": 0,
     "locked": 0
@@ -73,7 +75,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -84,11 +86,11 @@
         "63017"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_003",
-        "reason": "섬·다리·연못 유지됐으나 우측 소나무 크기 과장 및 카트길 위치 변경",
-        "score": 75
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 오션뷰 코스 항공 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/에메랄드_코스트_골프_링크스.jpg": {
@@ -130,7 +132,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -144,11 +146,11 @@
         "63017"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_005",
-        "reason": "창문 구조가 직선에서 꺾인 형태로 변형되고 외부 야자수·코스 배치가 달라짐",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 오션뷰 레스토랑 실내 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/오션링크스_골프_클럽.jpg": {
@@ -160,7 +162,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -174,11 +176,11 @@
         "63017"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_006",
-        "reason": "원본과 앵글 변화가 거의 없는 단순 확대 수준이며 클럽하우스 간판이 뭉개짐",
-        "score": 70
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 레스토랑 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/오션링크스_골프_클럽1.jpg": {
@@ -190,7 +192,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -204,11 +206,11 @@
         "63017"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_007",
-        "reason": "앵글 전환은 좋으나 창고·헬기장이 원형 건물로 왜곡되고 연못·코스 배치가 변형됨",
-        "score": 72
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 클럽하우스·코스 항공 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/시기라베이_컨트리_클럽5.jpg": {
@@ -220,7 +222,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -234,11 +236,11 @@
         "63017"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_008",
-        "reason": "창고·헬기장이 원형 건물로 왜곡되고 클럽하우스 주변 연못·코스가 변형됨",
-        "score": 72
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 리조트·코스 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/시기라베이_컨트리_클럽6.jpg": {
@@ -250,7 +252,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -264,11 +266,11 @@
         "63017"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_009",
-        "reason": "배경 해안선 고정된 채 전경 그린·모래 위치가 왜곡됨",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 코스·클럽하우스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/케도인1.jpg": {
@@ -484,7 +486,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -494,11 +496,11 @@
         "62874"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_018",
-        "reason": "시점 이동 없이 좌측만 확장(구름·배경 동일), 화각 변경 필요",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 페어웨이·오션뷰 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/팜힐즈CC (11).jpg": {
@@ -736,7 +738,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -747,11 +749,11 @@
         "64286"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_027",
-        "reason": "전경 티마커 배치·원근이 페어웨이 방향과 어긋남",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 티박스·페어웨이 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/타카치호CC (14).jpg": {
@@ -856,7 +858,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -865,11 +867,11 @@
         "64174"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_031",
-        "reason": "원본과 구도·시점 거의 동일해 각도 전환 부족",
-        "score": 75
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 페어웨이·벙커 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/공항36CC_1.jpg": {
@@ -1084,7 +1086,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -1093,11 +1095,11 @@
         "65809"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_038",
-        "reason": "원본 전경의 큰 나무들이 연못 건너편으로 잘못 이동됨",
-        "score": 67
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 코스·연못 실사(역광))"
       }
     },
     "/media/travelagent/1289/imagecontent/치란CC (8).jpg": {
@@ -1134,7 +1136,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -1145,11 +1147,11 @@
         "62187"
       ],
       "ai_qa": {
-        "action": "USE_OFFICIAL_PHOTO",
-        "grade": "REVIEW",
         "key": "gal_040",
-        "reason": "소파 방향 회전·테이블 추가·창문 뷰 소실로 객실 구조 왜곡됨",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 호텔 트윈룸 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/국제C (3).jpg": {
@@ -1251,7 +1253,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -1260,11 +1262,11 @@
         "64114"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_044",
-        "reason": "구도 변화 미미하며 연못 앞 작은 벙커가 임의 추가됨",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 코스·워터해저드 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/타카치호 C.C  (32).jpg": {
@@ -1276,7 +1278,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -1286,11 +1288,11 @@
         "64221"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_045",
-        "reason": "원본과 구도 거의 동일하고 좌측 전경 나뭇가지 임의 추가",
-        "score": 79
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 코스·리조트 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/기리시마 카미노유 그린힐 호텔 (86).jpg": {
@@ -1327,7 +1329,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -1338,11 +1340,11 @@
         "64370"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_047",
-        "reason": "구도 변화 없는 단순 확대 크롭, 재촬영 필요",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 객실 트윈룸 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/케도인_CC2.jpg": {
@@ -1379,7 +1381,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -1388,11 +1390,11 @@
         "64149"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_049",
-        "reason": "중앙 언덕 정자 신설 및 전경 벚나무 위치·크기 왜곡",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 벚꽃 골프코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/케도인리조트_트윈룸2.jpg": {
@@ -1404,7 +1406,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -1413,11 +1415,11 @@
         "64149"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_050",
-        "reason": "원본과 구도·시점 거의 동일하여 각도 변화 부족",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 코스뷰 객실 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/스마일_호텔_가고시마_트윈룸_1.jpg": {
@@ -1429,7 +1431,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -1439,11 +1441,11 @@
         "64981"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_051",
-        "reason": "원본 대비 시점·각도 변화 미미한 단순 팬 수준",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 트윈 객실 내부 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/카모우CC (13).jpg": {
@@ -1505,7 +1507,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -1514,11 +1516,11 @@
         "62526"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_054",
-        "reason": "구장 재현은 양호하나 원본과 구도가 거의 동일해 앵글 변화가 부족함",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 세로형 코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/카모우CC (17).jpg": {
@@ -1530,7 +1532,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -1539,11 +1541,11 @@
         "62526"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_055",
-        "reason": "코스 묘사는 충실하나 원경이 원본과 동일하고 티 마커 위치만 어색하게 이동함",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 티박스·페어웨이 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/20260710_160725.jpg": {
@@ -1580,7 +1582,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -1589,11 +1591,11 @@
         "61996"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_057",
-        "reason": "옥상 호텔 간판이 지워졌고 원본과 카메라 앵글 변화가 거의 없음",
-        "score": 62
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깔끔한 호텔 외관 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/가고시마 남국CC (43).jpg": {
@@ -1633,7 +1635,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -1645,11 +1647,11 @@
         "62187"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_059",
-        "reason": "코스·배경 재현은 양호하나 구도 변화가 미미하고 표지판 제거 수준임.",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깔끔한 티박스 코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/시사이드CC (29).jpg": {
@@ -1688,7 +1690,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -1700,11 +1702,11 @@
         "59931"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_061",
-        "reason": "화질·재현도는 우수하나 앞쪽 수풀만 정리된 거의 동일한 구도임.",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깔끔한 코스·리조트 전경)"
       }
     },
     "/media/travelagent/1289/imagecontent/그란디_나루토_43.jpeg": {
@@ -1794,7 +1796,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -1805,11 +1807,11 @@
         "59931"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_065",
-        "reason": "단순 확대·크롭 수준으로 시점 이동(앵글 변화) 거의 없음.",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깔끔한 코스 항공 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/그란디_나루토_16.jpg": {
@@ -1900,7 +1902,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -1909,11 +1911,11 @@
         "59970"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_069",
-        "reason": "원본과 화각이 거의 동일하여 재촬영 전환 효과 부족",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깔끔한 그린·벙커 코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/선피아GC_3.jpeg": {
@@ -1950,7 +1952,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -1960,11 +1962,11 @@
         "59964"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_071",
-        "reason": "화각 전환은 좋으나 역 간판 소실 및 우측 건물 변형",
-        "score": 74
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깔끔한 도쿠시마역 외관 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/타카가와_동_도쿠시마GC_4.jpg": {
@@ -2131,7 +2133,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -2140,11 +2142,11 @@
         "62808"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_078",
-        "reason": "원본에 없는 좌측 대형 벙커·클럽하우스 임의 생성으로 코스 왜곡.",
-        "score": 73
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깔끔한 골프 코스 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/사츠마_리조트_골프코스.jpg": {
@@ -2335,7 +2337,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -2344,11 +2346,11 @@
         "59934"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_086",
-        "reason": "책상과 출입문 위치가 원본 객실 구조와 다르게 변경됨",
-        "score": 75
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깔끔한 트윈 객실 내부 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/그란디_나루토_33.jpeg": {
@@ -2660,7 +2662,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -2669,11 +2671,11 @@
         "64088"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_099",
-        "reason": "코스는 충실하나 단순 확대·가지 제거 수준으로 카메라 앵글 변화가 부족함",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깔끔한 페어웨이 코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/메인호텔 (11).jpg": {
@@ -2685,7 +2687,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -2694,11 +2696,11 @@
         "64088"
       ],
       "ai_qa": {
-        "action": "USE_OFFICIAL_PHOTO",
-        "grade": "REVIEW",
         "key": "gal_100",
-        "reason": "TV·책상이 반대편 벽으로 이동하고 좌측 입구 구조가 달라져 객실 배치 왜곡",
-        "score": 66
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깔끔한 호텔 트윈 객실 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/레인보우CC (5).jpg": {
@@ -2760,7 +2762,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -2769,11 +2771,11 @@
         "66157"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_103",
-        "reason": "단순 확대·테두리 제거에 가깝고 호숫가 야자수가 추가 생성되어 구도 변화 미흡",
-        "score": 74
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(호수 뷰 그린·페어웨이 실사(깨끗함))"
       }
     },
     "/media/travelagent/1289/imagecontent/해협_CC_7.jpg": {
@@ -2864,7 +2866,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -2874,11 +2876,11 @@
         "65680"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_107",
-        "reason": "화질·원형 양호하나 카메라 시점 변화 없이 구도만 확장됨",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(산악 전경 골프코스 실사(깨끗함))"
       }
     },
     "/media/travelagent/1289/imagecontent/그림2.png": {
@@ -2890,7 +2892,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -2900,11 +2902,11 @@
         "65680"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_108",
-        "reason": "화질·원형 양호하나 시점 전환 전혀 없이 상하 확장만 적용됨",
-        "score": 75
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(호수·벙커 골프코스 실사(깨끗함))"
       }
     },
     "/media/travelagent/1289/imagecontent/봉황산_호텔_1.png": {
@@ -2967,7 +2969,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -2976,11 +2978,11 @@
         "66092"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_111",
-        "reason": "원본과 구도 거의 동일해 앵글 변화 부족(우측 확장 수준), 재촬영 권장",
-        "score": 74
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(대형 벙커·페어웨이 실사(깨끗함))"
       }
     },
     "/media/travelagent/1289/imagecontent/시산_온천호텔_9.jpg": {
@@ -3070,7 +3072,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -3080,11 +3082,11 @@
         "66044"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_115",
-        "reason": "구도 변화 없이 좌우 확장만 되어 재촬영 필요",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깃대·그린·페어웨이 실사(깨끗함))"
       }
     },
     "/media/travelagent/1289/imagecontent/신동양CC_6.jpg": {
@@ -3096,7 +3098,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -3105,11 +3107,11 @@
         "66044"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_116",
-        "reason": "원본에 없는 붉은 지붕 건물 생성 및 티마커 오류",
-        "score": 69
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(티박스·페어웨이·야자수 실사(깨끗함))"
       }
     },
     "/media/travelagent/1289/imagecontent/일피랑cc_5_1.jpg": {
@@ -3121,7 +3123,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -3132,11 +3134,11 @@
         "53971"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_117",
-        "reason": "동일 정면 구도 가로 확장뿐 카메라 앵글 변화 없음",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(야자수·티박스 코스 실사(세로형·깨끗함))"
       }
     },
     "/media/travelagent/1289/imagecontent/일피랑cc_1_1.jpg": {
@@ -3629,7 +3631,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -3638,11 +3640,11 @@
         "65092"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_137",
-        "reason": "원본과 각도 거의 동일하고 좌측만 확장되어 시점 변화 부족.",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(클럽하우스·코스 항공 실사(깨끗함))"
       }
     },
     "/media/travelagent/1289/imagecontent/세인트앤드류.png": {
@@ -3654,7 +3656,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -3663,11 +3665,11 @@
         "65092"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_138",
-        "reason": "구름·배경이 원본과 거의 동일해 실질적 각도 변화 부족.",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(아일랜드 그린·호수 실사(깨끗함))"
       }
     },
     "/media/travelagent/1289/imagecontent/부라파.jpg": {
@@ -3754,7 +3756,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -3763,11 +3765,11 @@
         "65418"
       ],
       "ai_qa": {
-        "action": "USE_OFFICIAL_PHOTO",
-        "grade": "REVIEW",
         "key": "gal_142",
-        "reason": "침대 옆 3단 옷장이 사라지고 책상·옷장 위치가 바뀌어 객실 구조 왜곡됨",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(트윈 객실 인테리어 실사(깨끗함))"
       }
     },
     "/media/travelagent/1289/imagecontent/소노벨CC (18).jpg": {
@@ -3779,7 +3781,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -3789,11 +3791,11 @@
         "64383"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_143",
-        "reason": "카메라 각도 변화 없이 원본 구도와 인물 배치를 거의 그대로 복제함",
-        "score": 74
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 야외 골프 코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/소노벨CC (17).jpg": {
@@ -3881,7 +3883,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -3890,11 +3892,11 @@
         "64383"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_147",
-        "reason": "앵글 변화 미미하고 전경 벙커 형태가 원본과 다르게 변형됨",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 워터해저드·코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/소노벨CC (28).jpg": {
@@ -4084,7 +4086,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -4093,11 +4095,11 @@
         "64447"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_155",
-        "reason": "원본과 앵글·구도가 거의 동일해 시점 변화 부족",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 페어웨이 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/샤알람.jpg": {
@@ -4109,7 +4111,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -4121,11 +4123,11 @@
         "60742"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_156",
-        "reason": "건물 층수 축소 및 풀·분수 등 임의 구조물 생성",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 호텔·수영장 실사(세로형))"
       }
     },
     "/media/travelagent/1289/imagecontent/KG SAAS (7).jpg": {
@@ -4165,7 +4167,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -4174,11 +4176,11 @@
         "64872"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_158",
-        "reason": "원본과 항공 시점·구도가 거의 동일해 각도 변화 부족",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 항공 골프코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/그랜드_머큐어_쿠알라룸푸르_부킷_빈탕_1.jpg": {
@@ -4215,7 +4217,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -4224,11 +4226,11 @@
         "64872"
       ],
       "ai_qa": {
-        "action": "USE_OFFICIAL_PHOTO",
-        "grade": "REVIEW",
         "key": "gal_160",
-        "reason": "소파 위치 변경·우측 창문과 의자 임의 생성",
-        "score": 71
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 호텔 객실 인테리어 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/글랜메리cc (4).jpg": {
@@ -4344,7 +4346,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -4353,11 +4355,11 @@
         "64872"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_165",
-        "reason": "전경 야자수 위치 이동 및 우측 고층 건물 누락",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 코스·클럽하우스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/타식푸트라CC_1.jpg": {
@@ -4444,7 +4446,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -4453,11 +4455,11 @@
         "64454"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_169",
-        "reason": "객실 충실도는 높으나 구도 변화가 거의 없음",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 트윈 객실 인테리어 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/버자야힐스 (6).jpg": {
@@ -4469,7 +4471,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -4482,11 +4484,11 @@
         "60786"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_170",
-        "reason": "배경 구도 변화 없이 전경 야자수·벙커만 변형됨",
-        "score": 70
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 산악형 골프코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/사뚜호텔.jpg": {
@@ -4582,7 +4584,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -4592,11 +4594,11 @@
         "62496"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_174",
-        "reason": "원본과 구도·각도 거의 동일해 재촬영 효과 부족",
-        "score": 75
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 단일 골프코스 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/방이CC (8) (1).jpg": {
@@ -4608,7 +4610,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -4617,11 +4619,11 @@
         "64451"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_175",
-        "reason": "각도 변화 없이 원본을 단순 확대·크롭한 수준",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 단일 코스 전경 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/방이CC (3)_3dyekL5.jpg": {
@@ -4661,7 +4663,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -4670,11 +4672,11 @@
         "61121"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_177",
-        "reason": "화질은 개선됐으나 구도·각도 변화 없는 단순 복제",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(오버레이 없는 단일 코스 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/호텔 제이 인스파이어드1.jpg": {
@@ -4686,7 +4688,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -4695,11 +4697,11 @@
         "61121"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_178",
-        "reason": "카메라 각도 변화 없이 원본 상하단만 크롭됨",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 리조트 수영장 외관 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/호텔 제이 인스파이어드 디럭스 시티뷰2.jpg": {
@@ -4861,7 +4863,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -4870,11 +4872,11 @@
         "61121"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_185",
-        "reason": "구름·나무 배치 동일한 단순 크롭, 각도 변화 부족",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(선명한 단일 코스 전경 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/왕노이CC_8.jpg": {
@@ -5334,7 +5336,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -5344,11 +5346,11 @@
         "64065"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_203",
-        "reason": "원본에 없는 우측 전경 벙커 임의 생성, 중거리 벙커 소실",
-        "score": 71
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(선명한 단일 그린·해저드 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/레이크뷰CC (20).jpg": {
@@ -5511,7 +5513,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -5520,11 +5522,11 @@
         "62534"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_210",
-        "reason": "구름·구도 동일해 앵글 변화 거의 없음(단순 확장)",
-        "score": 73
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 단일 벙커·그린 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/레이크뷰CC (39).jpg": {
@@ -5536,7 +5538,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -5545,11 +5547,11 @@
         "62534"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_211",
-        "reason": "구름·배경 동일, 확장 수준의 미미한 앵글 변화",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(오버레이 없는 정방형 코스 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/디 아이야라 호텔 (9).png": {
@@ -5586,7 +5588,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -5595,11 +5597,11 @@
         "64227"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_213",
-        "reason": "앵글 변화 미미, 중앙 골프카트 합성 부자연스러움",
-        "score": 68
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 단일 페어웨이 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/663af9a1ddc0c.jpg": {
@@ -5636,7 +5638,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -5645,11 +5647,11 @@
         "53364"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_215",
-        "reason": "화질과 색감은 좋으나 원경 구도와 앵글 변화가 미미해 재촬영 권장",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(선명한 해안 코스 항공 전경)"
       }
     },
     "/media/travelagent/1289/imagecontent/앙사나랑코_리조트_3.jpg": {
@@ -5736,7 +5738,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -5745,11 +5747,11 @@
         "62371"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_219",
-        "reason": "구도 변화가 적고 카트 앞 인물 묘사가 어색함",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(텍스트·워터마크 없는 코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/더 레전드밸리 호텔& 리조트 (7).jpg": {
@@ -5786,7 +5788,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -5795,11 +5797,11 @@
         "62371"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_221",
-        "reason": "각도 변화 없이 좌측 배경·마을을 임의 생성하고 벙커 삭제됨",
-        "score": 67
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 산악형 코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/DJI_0134.JPG": {
@@ -5861,7 +5863,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -5870,11 +5872,11 @@
         "48311"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_224",
-        "reason": "원본과 앵글 변화가 미미해 좌측 확장 수준의 구도임",
-        "score": 79
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(텍스트 없는 항공 코스 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/로얄3.jpg": {
@@ -6036,7 +6038,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -6045,11 +6047,11 @@
         "65316"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_231",
-        "reason": "상단 밸리는 일치하나 전경 그린·카트도로 위치 변형 및 배경 앵글 변화 부족",
-        "score": 73
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 항공 골프 코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/스크린샷_2026-10-19_103557_wDE3wZz.png": {
@@ -6111,7 +6113,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -6120,11 +6122,11 @@
         "65341"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_234",
-        "reason": "카메라 구도 변화가 미미해 원본과 거의 동일함",
-        "score": 75
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(텍스트 없는 실내 수영장 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/2_7Zydjsp.jpg": {
@@ -6236,7 +6238,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -6247,11 +6249,11 @@
         "62926"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_239",
-        "reason": "원본과 앵글 거의 동일하며 상하단 아웃페인팅 수준임.",
-        "score": 75
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 아일랜드 그린 파노라마)"
       }
     },
     "/media/travelagent/1289/imagecontent/양승3.jpg": {
@@ -6263,7 +6265,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -6273,11 +6275,11 @@
         "62928"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_240",
-        "reason": "원본 구도를 거의 유지해 실제 카메라 각도 변화 부족함.",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(텍스트 없는 분수·연못 코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/에버그린 로렐 호텔2.jpg": {
@@ -6289,7 +6291,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -6299,11 +6301,11 @@
         "62926"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_241",
-        "reason": "객실 재현은 깔끔하나 좌측 크롭 수준으로 앵글 변화 미미함.",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 트윈 객실 인테리어 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/미라마3.jpg": {
@@ -6449,7 +6451,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -6459,11 +6461,11 @@
         "62930"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_247",
-        "reason": "카메라 시점 변화가 미미하여 원본 프레이밍과 거의 동일함",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(텍스트 없는 야자수·호수 코스)"
       }
     },
     "/media/travelagent/1289/imagecontent/에버그린 로렐 호텔 타이중1.jpg": {
@@ -6500,7 +6502,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -6511,11 +6513,11 @@
         "62930"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_249",
-        "reason": "원본에 없는 우측 소나무 열과 다수 벙커가 임의 생성됨.",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(텍스트·워터마크 없는 세로 코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/전국화원CC_4.jpg": {
@@ -6554,7 +6556,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -6565,11 +6567,11 @@
         "62930"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_251",
-        "reason": "카메라 앵글 변화가 거의 없고 원본 간판 글자가 소실됨.",
-        "score": 68
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(실제 구장 조경·폭포 실사 (실물 간판))"
       }
     },
     "/media/travelagent/1289/imagecontent/풍원CC_4.jpg": {
@@ -6662,7 +6664,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -6671,11 +6673,11 @@
         "62917"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_255",
-        "reason": "구도·화질은 양호하나 원본과 앵글 변화 거의 없음",
-        "score": 75
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 골프 코스·라운딩 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/전국화원2.jpg": {
@@ -6712,7 +6714,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -6721,11 +6723,11 @@
         "62917"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_257",
-        "reason": "앵글 변화 거의 없고 수영장 수심 표지판 텍스트 뭉개짐",
-        "score": 69
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 리조트 야외 수영장 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/풍원1.jpg": {
@@ -6762,7 +6764,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -6771,11 +6773,11 @@
         "62928"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_259",
-        "reason": "동일 시점 줌인에 가깝고 전경 그린·벙커가 소실됨.",
-        "score": 70
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(와이드 파노라마 골프 코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/양승1.jpg": {
@@ -6915,7 +6917,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -6924,11 +6926,11 @@
         "60763"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_265",
-        "reason": "건물·수영장 양호하나 우측 야자수 기둥 잘림 오류",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 야자수 리조트 수영장 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/방이CC (8).jpg": {
@@ -6965,7 +6967,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -6974,11 +6976,11 @@
         "62491"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_267",
-        "reason": "실내 가구 보존 우수하나 시점 변화 없는 단순 확장",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 호텔 객실 인테리어 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/방이CC (7) (1).jpg": {
@@ -7292,7 +7294,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -7302,11 +7304,11 @@
         "62209"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_280",
-        "reason": "화질·구성은 양호하나 원본과 각도 변화가 거의 없음",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(산악 지형·워터해저드 코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/시사이드C (2).jpg": {
@@ -7318,7 +7320,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -7327,11 +7329,11 @@
         "65287"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_281",
-        "reason": "원본 구도를 그대로 유지해 실질적 각도 변화 없음",
-        "score": 74
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(오션뷰 티박스·코스 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/스마일_호텔_가고시마_화실.jpg": {
@@ -7444,7 +7446,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -7453,11 +7455,11 @@
         "64221"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_286",
-        "reason": "좌측 목재 벽 변형·계단 질감 어색하고 구도 변화 미미",
-        "score": 75
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 실내 온천·대욕장 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/가고시마 남국CC (21).jpg": {
@@ -7469,7 +7471,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -7478,11 +7480,11 @@
         "62209"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_287",
-        "reason": "지형·수목 일치하나 원본과 화각 거의 동일해 구도 변화 부족",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 티박스·페어웨이 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/국제C (20).jpg": {
@@ -7520,7 +7522,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -7529,11 +7531,11 @@
         "62197"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_289",
-        "reason": "원본과 구도 동일하고 호텔 간판·표지판 임의 삭제됨",
-        "score": 67
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(선명한 호텔 외관 단일 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/타카치호CC (37).jpg": {
@@ -7620,7 +7622,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -7629,11 +7631,11 @@
         "64198"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_293",
-        "reason": "시점 변화 미미하고 전경 벙커·카트길 임의 변형",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(선명한 골프 코스 단일 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/더펄스 호텔 서관 (20).jpg": {
@@ -7645,7 +7647,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -7654,11 +7656,11 @@
         "64198"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_294",
-        "reason": "앵글 변화가 거의 없고 원본 하단 침대가 누락됨",
-        "score": 71
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(선명한 객실 내부 단일 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/아카미즈CC (1).jpg": {
@@ -7670,7 +7672,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -7680,11 +7682,11 @@
         "62432"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_295",
-        "reason": "구도·원경은 충실하나 앵글 변화 없이 단순 확장됨",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(탁 트인 코스 전경 단일 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/아카미즈 리조트 (2).jpg": {
@@ -7882,7 +7884,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -7892,11 +7894,11 @@
         "63537"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_303",
-        "reason": "우측 능선·하늘 동일하나 좌측 수목 군락 과장·변형됨",
-        "score": 79
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깔끔한 코스 풍경 단일 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/미야자키 선샤인CC (10).png": {
@@ -8060,7 +8062,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -8069,11 +8071,11 @@
         "49887"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_310",
-        "reason": "카트·야자수 충실하나 고도만 소폭 올라 구도 유사함",
-        "score": 79
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(선명한 야자수·카트 단일 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/아이와2.JPG": {
@@ -8111,7 +8113,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -8121,11 +8123,11 @@
         "49885"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_312",
-        "reason": "원본과 각도·구도 거의 동일하고 좌하단 숲 임의 추가",
-        "score": 75
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(선명한 코스 부감 단일 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/아이와CC4.JPG": {
@@ -8162,7 +8164,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -8171,11 +8173,11 @@
         "49885"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_314",
-        "reason": "타워는 유사하나 나무·정자·저층 건물 위치가 서로 뒤바뀜",
-        "score": 73
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(선명한 리조트 외관 단일 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/아이와CC14.jpg": {
@@ -8263,7 +8265,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -8273,11 +8275,11 @@
         "57418"
       ],
       "ai_qa": {
-        "action": "USE_OFFICIAL_PHOTO",
-        "grade": "REVIEW",
         "key": "gal_318",
-        "reason": "가구·커튼은 유사하나 객실 전체 구조가 좌우 반전되어 실제 배치가 왜곡됨",
-        "score": 62
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(선명한 트윈 객실 단일 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/도죠파인밸리GC_8.jpg": {
@@ -8595,7 +8597,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -8604,11 +8606,11 @@
         "48876"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_331",
-        "reason": "원본에 없는 중앙 산봉우리 생성 및 앵글 변화 미미함",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 페어웨이 코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/무라사키노_골프장4_qFE49IN.JPG": {
@@ -8696,7 +8698,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -8706,11 +8708,11 @@
         "48831"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_335",
-        "reason": "코스 재현은 충실하나 원판과 구도·시점 변화가 거의 없음",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 코스·벙커·카트길 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/01H_3.jpg": {
@@ -8877,7 +8879,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -8886,11 +8888,11 @@
         "57108"
       ],
       "ai_qa": {
-        "action": "USE_OFFICIAL_PHOTO",
-        "grade": "REVIEW",
         "key": "gal_342",
-        "reason": "객실 구조 유사하나 소파 배치 임의 변경(원본 권장)",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 리조트 객실 내부 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/코코파_6_1.jpg": {
@@ -9004,7 +9006,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -9014,11 +9016,11 @@
         "52018"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_347",
-        "reason": "원본과 각도 거의 동일하며 시점 변화 부족",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 코스 연못·요트 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/미즈나미CC_2.jpg": {
@@ -9107,7 +9109,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -9117,11 +9119,11 @@
         "52018"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_351",
-        "reason": "원본에 없는 대형 벙커가 우측에 임의 생성되어 재촬영 필요",
-        "score": 70
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 티박스·페어웨이 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/도겐슈가CC_5.jpg": {
@@ -9211,7 +9213,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -9220,11 +9222,11 @@
         "48831"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_355",
-        "reason": "코스 재현은 양호하나 구도 변화 없이 확대 크롭 수준임",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 그린·페어웨이 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/무라사키노_골프장8_cOXI5MQ.jpg": {
@@ -9261,7 +9263,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -9270,11 +9272,11 @@
         "48831"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_357",
-        "reason": "각도·조명 우수하나 중앙 통로가 벽으로 막히고 현판 글자 뭉개짐",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 숙소 외관 야경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/무라사키노_골프장3_7usTrAi.JPG": {
@@ -9386,7 +9388,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -9395,11 +9397,11 @@
         "52018"
       ],
       "ai_qa": {
-        "action": "USE_OFFICIAL_PHOTO",
-        "grade": "REVIEW",
         "key": "gal_362",
-        "reason": "건물 외관 유지됐으나 호텔 간판(Travelodge) 삭제됨",
-        "score": 68
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 호텔 입구 외관 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/신요CC_2.jpg": {
@@ -9411,7 +9413,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -9420,11 +9422,11 @@
         "52018"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_363",
-        "reason": "배경 앵글 변화 미미, 전경 벙커 형태 변형 및 계단 소실",
-        "score": 67
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 일출 골프 코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/신요CC_3.jpg": {
@@ -9514,7 +9516,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -9525,11 +9527,11 @@
         "55724"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_367",
-        "reason": "구도·시점 변화 없이 원본 프레임을 거의 그대로 복제해 재촬영 필요",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 투그린·벙커 코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/초시CC_5.jpg": {
@@ -9566,7 +9568,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -9575,11 +9577,11 @@
         "55717"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_369",
-        "reason": "원본과 앵글·구도가 거의 동일해 시점 변화 부족",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 코스 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/초시CC_4.jpg": {
@@ -9616,7 +9618,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -9625,11 +9627,11 @@
         "55724"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_371",
-        "reason": "원본과 구도·시점이 거의 동일해 앵글 변경 미흡",
-        "score": 73
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 호텔 트윈 객실 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/타케하라CC5_sxeeKfi.jpg": {
@@ -9691,7 +9693,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -9700,11 +9702,11 @@
         "62753"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_374",
-        "reason": "각도 변화 미미하며 호텔·주차장 간판 글자 뭉개짐",
-        "score": 68
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 호텔 외관 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/하쿠류쿠CC4_WRvoO0w.jpg": {
@@ -9797,7 +9799,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -9808,11 +9810,11 @@
         "62762"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_378",
-        "reason": "지형 충실하나 원근 변화 거의 없는 단순 좌우 확장·줌아웃 구도.",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 코스·연못 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/타케하라CC8_NMsiOI4.jpg": {
@@ -10085,7 +10087,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -10095,11 +10097,11 @@
         "55914"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_389",
-        "reason": "앵글 변화 미미하고 연못 앞 부자연스런 가드레일 생성",
-        "score": 64
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 코스·연못 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/호텔_루트인_미하라_에키마에3.jpeg": {
@@ -10348,7 +10350,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -10357,11 +10359,11 @@
         "62857"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_399",
-        "reason": "원본과 각도 변화 거의 없고 건물 상단·간판이 잘림",
-        "score": 70
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 호텔 외관·수영장 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/키세CC (37).jpg": {
@@ -10451,7 +10453,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -10460,11 +10462,11 @@
         "62879"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_403",
-        "reason": "구도 변화 없이 원본 프레임만 소폭 확장됨",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 바다 전망 코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/로와지르 나하 (11).jpg": {
@@ -10551,7 +10553,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -10560,11 +10562,11 @@
         "62889"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_407",
-        "reason": "구도 변화가 거의 없어 원본과 유사한 정면 재구성에 그침",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 그린·무지개 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/휴이트리조트 (5).jpg": {
@@ -10576,7 +10578,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -10585,11 +10587,11 @@
         "62889"
       ],
       "ai_qa": {
-        "action": "USE_OFFICIAL_PHOTO",
-        "grade": "REVIEW",
         "key": "gal_408",
-        "reason": "10층 이상 건물을 6층 L자형으로 축소·층고 불일치 왜곡",
-        "score": 73
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 호텔 건물 외관 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/로와지르 나하 (4).jpg": {
@@ -10626,7 +10628,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -10635,11 +10637,11 @@
         "62846"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_410",
-        "reason": "원본과 구도·구름 동일해 앵글 변화 없음(크롭·좌측 확장만 수행)",
-        "score": 75
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 리조트·코스 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/사잔링크스CC (7).jpg": {
@@ -10702,7 +10704,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -10711,11 +10713,11 @@
         "51510"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_413",
-        "reason": "원본과 구도 차이 거의 없고 천장 색감 왜곡·창문 백화",
-        "score": 73
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 호텔 트윈 객실 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/시기라베이_컨트리_클럽1.jpg": {
@@ -10727,7 +10729,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -10736,11 +10738,11 @@
         "63033"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "gal_414",
-        "reason": "구도 변화 미미하고 원거리 건물 확대·하단 길 임의 생성",
-        "score": 73
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 오션뷰 골프 코스 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/브리즈베이_마리나.jpg": {
@@ -10959,7 +10961,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -10970,11 +10972,11 @@
         "62768"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_006",
-        "reason": "건물 간판 글자 뭉개짐 및 배경 바다 과장 생성",
-        "score": 75
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 시내 거리 단일 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/1_8XDhOMW.png": {
@@ -11066,7 +11068,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -11088,11 +11090,11 @@
         "62187"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_010",
-        "reason": "야자수 위치 이동 및 우측 페어웨이·벙커 임의 추가",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 바다 전망 코스 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/텐몬칸항공팩3.png": {
@@ -11475,7 +11477,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -11485,11 +11487,11 @@
         "62025"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_025",
-        "reason": "원본과 화각이 완전히 동일한 단순 확대·크롭본",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 노천 온천 시설 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/도쿠시마_그란디_나루토_항공팩_3박4일_썸네일.png": {
@@ -11735,7 +11737,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -11746,11 +11748,11 @@
         "66044"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_035",
-        "reason": "배경 화각 변화가 미미하고 전경 연못·야자수가 변형됨",
-        "score": 71
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 골프장 페어웨이 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/일피랑cc_2_1.jpg": {
@@ -11844,7 +11846,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -11855,11 +11857,11 @@
         "53964"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_039",
-        "reason": "좌측 정자 임의 생성 및 시점 변화 미미(단순 확장 형태)",
-        "score": 70
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(무지개 뜬 깔끔한 코스 전경 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/훈정운가_호텔_8_1.jpg": {
@@ -11871,7 +11873,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -11883,11 +11885,11 @@
         "53971"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_040",
-        "reason": "각도 변화 없는 동일 구도이며 호텔 간판 글자 왜곡",
-        "score": 67
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(호텔 야경 깔끔한 단일 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/항공팩_썸네일.png": {
@@ -12218,7 +12220,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -12228,11 +12230,11 @@
         "64238"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_053",
-        "reason": "상단 센타라 간판 잘림 및 벽면 간판 소실로 건물 식별성 저하",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(호텔 외관 깔끔한 단일 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/디 아이야라 호텔 (10).png": {
@@ -12244,7 +12246,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -12255,11 +12257,11 @@
         "62568"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_054",
-        "reason": "좌측 건물 층고·옥상 변형 및 거대한 옥상 실외기 노출 결함",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(리조트 수영장 깔끔한 단일 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/로터스밸리cc (1)_f80dINU.jpg": {
@@ -12376,7 +12378,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -12386,11 +12388,11 @@
         "64227"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_059",
-        "reason": "CENTARA 간판 누락 및 좌측 붉은 벽돌 건물·다리 변형",
-        "score": 68
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(호텔 외관 깔끔한 단일 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/663af98ce033e.jpg": {
@@ -12480,7 +12482,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -12490,11 +12492,11 @@
         "65415"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_063",
-        "reason": "원본 단순 크롭·업스케일 수준으로 앵글 변화 없음",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(그린과 코스 깔끔한 단일 사진)"
       }
     },
     "/media/travelagent/1289/imagecontent/1_gFcyXOU.jpg": {
@@ -12506,7 +12508,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -12516,11 +12518,11 @@
         "65316"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_064",
-        "reason": "원본과 동일 구도의 단순 리프레임으로 시점 변화 부족",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(호수 전망 코스·클럽하우스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/1_WVHEtlV.jpg": {
@@ -12558,7 +12560,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -12568,11 +12570,11 @@
         "65370"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_066",
-        "reason": "동일 구도에 가까워 카메라 앵글 변화가 부족함",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 야자수 골프 코스 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/골드코스트3.jpg": {
@@ -12612,7 +12614,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -12622,11 +12624,11 @@
         "62931"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_068",
-        "reason": "하늘 보정은 자연스러우나 코스 카메라 각도 변화 미미",
-        "score": 79
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 골프 코스 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/전국화원1.png": {
@@ -12638,7 +12640,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -12648,11 +12650,11 @@
         "62917"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_069",
-        "reason": "각도 전환은 좋으나 배경 숲과 벙커 형태가 과장 변형됨",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 해저드·코스 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/대만 표지 (4).png": {
@@ -12877,7 +12879,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -12887,11 +12889,11 @@
         "60773"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_078",
-        "reason": "건물 외관은 양호하나 수영장·카바나 배치 임의 변형",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 리조트 수영장 가로 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/KG_SAAS1.png": {
@@ -12929,7 +12931,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -12939,11 +12941,11 @@
         "62491"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_080",
-        "reason": "실질적 앵글 변화 없이 화면만 기울어짐(더치 틸트)",
-        "score": 71
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 리조트 수영장·외관 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/방이2.jpg": {
@@ -13111,7 +13113,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -13121,11 +13123,11 @@
         "48769"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_087",
-        "reason": "배경 산맥 과장 변형 및 카메라 화각 변화 미흡",
-        "score": 75
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 클럽하우스·코스 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/치란CC (2).jpg": {
@@ -13218,7 +13220,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -13228,11 +13230,11 @@
         "64221"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_091",
-        "reason": "노천탕 지붕 구조가 좌우 반전되어 실제 공간과 불일치",
-        "score": 75
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 노천 온천탕 실내외 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/가고시마_2색1.png": {
@@ -13270,7 +13272,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -13280,11 +13282,11 @@
         "62197"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_093",
-        "reason": "호텔 옥상 간판이 소실되고 좌측 인접 건물이 왜곡됨",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 호텔·화산 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/가고시마 타카치호 카미노유 석석패턴 지상 4박5일 썸네일.png": {
@@ -13426,7 +13428,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -13439,11 +13441,11 @@
         "62456"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_099",
-        "reason": "원본과 촬영 각도·구도가 거의 동일해 앵글 전환 기준 미달",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 골프 코스 전경 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/아카미즈CC (7).jpg": {
@@ -13455,7 +13457,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -13470,11 +13472,11 @@
         "62432"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_100",
-        "reason": "티샷 하단 대형 벙커 임의 생성 및 좌측 수종 변형으로 실물 차이",
-        "score": 78
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 티박스·페어웨이 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/일본 표지- 복사본 (1).jpg": {
@@ -13539,7 +13541,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -13549,11 +13551,11 @@
         "63549"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_103",
-        "reason": "원본과 구도·화각 차이 미미해 재촬영 필요",
-        "score": 75
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 강변 호텔 노을 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/일본 표지- 복사본_8J35ycz.png": {
@@ -13643,7 +13645,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -13653,11 +13655,11 @@
         "57439"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
         "key": "img_107",
-        "reason": "원본 구도와 유사한 좌측 확장·줌아웃 및 수면 중앙 흐린 반사",
-        "score": 77
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 노천온천 시설 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/즈이엔CC니시고베_3.jpg": {
@@ -13695,7 +13697,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "supplier_original_clean",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -13705,11 +13707,11 @@
         "48876"
       ],
       "ai_qa": {
-        "action": "USE_OFFICIAL_PHOTO",
-        "grade": "REVIEW",
         "key": "img_109",
-        "reason": "TV·에어컨 벽면 배치 왜곡 및 좌측 가벽 추가, 원본 사진 양호",
-        "score": 76
+        "score": 95,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "제휴사 클린 원본 실사 적용(깨끗한 일본식 객실 내부 실사)"
       }
     },
     "/media/travelagent/1289/imagecontent/미에하쿠산_피닉스_골프_클럽.png": {
