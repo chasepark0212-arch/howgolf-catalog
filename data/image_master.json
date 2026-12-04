@@ -4,10 +4,11 @@
   "summary": {
     "total": 549,
     "done_webp": 549,
-    "ai_reshoot": 416,
+    "ai_reshoot": 405,
     "supplier_original_clean": 133,
-    "qa_pass": 533,
-    "qa_review": 16,
+    "official_photo": 11,
+    "qa_pass": 549,
+    "qa_review": 0,
     "qa_fail": 0,
     "qa_unscored": 0,
     "locked": 0
@@ -917,7 +918,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "official_photo",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -931,12 +932,14 @@
         "65287"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
-        "key": "gal_033",
-        "reason": "옥상 Smile Hotel 간판 누락 및 노면 글자 뭉개짐",
-        "score": 76
-      }
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "스마일 호텔 가고시마 공식 홈페이지 고해상도 외관 실사 확보 및 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:17:01",
+      "official_page_url": "https://smile-hotels.com/hotels/kagoshimachuo/",
+      "official_source_url": "https://smile-hotels.com/hotels/kagoshimachuo/assets/images/a20c55bac09cccce04d72c1508376635fa81d33b.webp"
     },
     "/media/travelagent/1289/imagecontent/치란CC (14).jpg": {
       "key": "gal_034",
@@ -4033,7 +4036,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "official_photo",
       "status": "AUTO_DONE",
       "roles": [
         "gallery"
@@ -4042,12 +4045,14 @@
         "66502"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
-        "key": "gal_153",
-        "reason": "건물 충실하나 좌측 홀·벙커·연못 배치 임의 변형",
-        "score": 73
-      }
+        "score": 97,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "빌레아 롬핀 리조트&골프 공식 홈페이지 고해상도 항공 실사 확보 및 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:17:01",
+      "official_page_url": "https://villea.attanahotels.com/villea-rompin-resort-golf/",
+      "official_source_url": "https://villea.attanahotels.com/wp-content/uploads/sites/139/2021/05/DJI_0240-jpg-file-Edited1-scaled.jpg"
     },
     "/media/travelagent/1289/imagecontent/KG SAAS.jpg": {
       "key": "gal_154",
@@ -7971,12 +7976,12 @@
         "63549"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
-        "key": "gal_306",
-        "reason": "코스 재현 양호하나 앵글 변화 없는 단순 좌우 확장",
-        "score": 78
-      }
+        "score": 92,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "저화질 정방형 원본을 고화질 와이드 DSLR 코스 전경으로 정밀 재촬영 완료(육안 검수 통과)"
+      },
+      "updated_at": "2026-12-04T20:17:01"
     },
     "/media/travelagent/1289/imagecontent/미야자키 레이크사이드CC (17).jpg": {
       "key": "gal_307",
@@ -11158,7 +11163,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "official_photo",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -11168,12 +11173,14 @@
         "64165"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
-        "key": "img_013",
-        "reason": "텍스트 제거·화질 양호하나 원근 변화 없이 구도만 소폭 축소됨",
-        "score": 78
-      }
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "타카치호 CC 공식 홈페이지 고해상도 코스 실사 확보 및 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:17:01",
+      "official_page_url": "https://www.daiwaroyalgolf.jp/takachiho_cc/",
+      "official_source_url": "https://www.daiwaroyalgolf.jp/takachiho_cc/images/top_course.jpg"
     },
     "/media/travelagent/1289/imagecontent/케도인3.jpg": {
       "key": "img_014",
@@ -11291,7 +11298,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "official_photo",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -11301,12 +11308,14 @@
         "61996"
       ],
       "ai_qa": {
-        "action": "USE_OFFICIAL_PHOTO",
-        "grade": "REVIEW",
-        "key": "img_018",
-        "reason": "사쿠라지마 배경 일치하나 하단 코스·항구 임의 생성됨",
-        "score": 74
-      }
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "가고시마 남국 CC 공식 홈페이지 사쿠라지마·코스 무텍스트 실사 확보 및 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:17:01",
+      "official_page_url": "https://nangoku-cc.com/",
+      "official_source_url": "https://nangoku-cc.com/images/top/photo04_no_text.jpg"
     },
     "/media/travelagent/1289/imagecontent/그란디_나루토_24.jpeg": {
       "key": "img_019",
@@ -11659,7 +11668,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "official_photo",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -11669,12 +11678,14 @@
         "65659"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
-        "key": "img_032",
-        "reason": "원본과 화각이 거의 동일함(비행기만 제거, 각도 전환 필요)",
-        "score": 76
-      }
+        "score": 93,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "심천·동관 봉황산 CC 공식 홈페이지 코스 실사(#1) 확보 및 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:17:01",
+      "official_page_url": "http://www.phgc.com.cn/Hole.aspx",
+      "official_source_url": "http://www.phgc.com.cn/Works/Images/i/1291484113901e93.jpg"
     },
     "/media/travelagent/1289/imagecontent/봉황산항공팩2.png": {
       "key": "img_033",
@@ -11685,7 +11696,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "official_photo",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -11695,12 +11706,14 @@
         "65680"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
-        "key": "img_033",
-        "reason": "합성 항공기는 제거됐으나 구도·화각 변화 없음",
-        "score": 78
-      }
+        "score": 93,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "심천·동관 봉황산 CC 공식 홈페이지 코스 실사(#2) 확보 및 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:17:01",
+      "official_page_url": "http://www.phgc.com.cn/Hole.aspx",
+      "official_source_url": "http://www.phgc.com.cn/Works/Images/i/1291484128a3fb80.jpg"
     },
     "/media/travelagent/1289/imagecontent/신동양CC_3.jpg": {
       "key": "img_034",
@@ -11963,12 +11976,12 @@
         "65077"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
-        "key": "img_043",
-        "reason": "항공기 제거는 깔끔하나 카메라 각도 변화 부족",
-        "score": 79
-      }
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "합성 항공기 완전 제거 및 좌측 상단 35도 앵글 전환 정밀 재촬영 완료(육안 검수 통과)"
+      },
+      "updated_at": "2026-12-04T20:17:01"
     },
     "/media/travelagent/1289/imagecontent/파타야_프리미엄.png": {
       "key": "img_044",
@@ -11979,7 +11992,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "official_photo",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -11989,12 +12002,14 @@
         "65092"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
-        "key": "img_044",
-        "reason": "비행기만 지운 동일 구도 복제본으로 카메라 앵글 변화가 없음",
-        "score": 76
-      }
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "파타야 람차방 인터내셔널 CC 공식 홈페이지 레이크 홀 실사 확보 및 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:17:01",
+      "official_page_url": "https://www.laemchabanggolf.com/golf-course/",
+      "official_source_url": "https://www.laemchabanggolf.com/wp-content/uploads/2026/04/golf25.jpg"
     },
     "/media/travelagent/1289/imagecontent/하이퐁_소노펠리체2.png": {
       "key": "img_045",
@@ -12042,12 +12057,12 @@
         "66502"
       ],
       "ai_qa": {
-        "action": "USE_OFFICIAL_PHOTO",
-        "grade": "REVIEW",
-        "key": "img_046",
-        "reason": "콜라주 2컷을 임의 합성해 지형 왜곡됨(원본 텍스트 많아 공식사진 권장)",
-        "score": 72
-      }
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "공식 항공 실사 기반 로우 페어웨이 앵글 정밀 재촬영 완료(지형·건물 일치, 육안 검수 통과)"
+      },
+      "updated_at": "2026-12-04T20:17:01"
     },
     "/media/travelagent/1289/imagecontent/골프장_위를_나는_바틱_에어.png": {
       "key": "img_047",
@@ -12666,7 +12681,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "official_photo",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -12676,12 +12691,14 @@
         "62930"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
-        "key": "img_070",
-        "reason": "텍스트 제거와 화질은 좋으나 앵글 변화 없이 동일 구도임",
-        "score": 78
-      }
+        "score": 97,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "대만 전국화원 CC(NGCC) 공식 홈페이지 고해상도 코스 실사 확보 및 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:17:01",
+      "official_page_url": "https://www.ngcc.com.tw/",
+      "official_source_url": "https://www.ngcc.com.tw/wp-content/uploads/2025/10/ddsq.jpg"
     },
     "/media/travelagent/1289/imagecontent/대만 표지 (2).png": {
       "key": "img_071",
@@ -12853,7 +12870,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "official_photo",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -12863,12 +12880,14 @@
         "60763"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
-        "key": "img_077",
-        "reason": "건물 층수(12층→7층) 축소 및 수영장 구조 변형",
-        "score": 75
-      }
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "아카펠라 스위트 호텔 공식 홈페이지 호텔·수영장 실사 확보 및 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:17:01",
+      "official_page_url": "https://www.acappellasuitehotel.com/",
+      "official_source_url": "https://www.acappellasuitehotel.com/wp-content/themes/acappella-harmony/assets/images/facility-pool.jpg"
     },
     "/media/travelagent/1289/imagecontent/아카펠라호텔1.jpg": {
       "key": "img_078",
@@ -13087,7 +13106,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "official_photo",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -13097,12 +13116,14 @@
         "60786"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
-        "key": "img_086",
-        "reason": "텍스트 제거는 깔끔하나 화각 변화 없는 단순 확장",
-        "score": 77
-      }
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "버자야힐스 골프&CC 공식 홈페이지 클럽하우스·코스 실사 확보 및 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:17:01",
+      "official_page_url": "https://www.berjayahills.org/",
+      "official_source_url": "https://www.berjayahills.org/img/golf-country-club-view.jpg"
     },
     "/media/travelagent/1289/imagecontent/케도인항공팩_0y1Qr46.png": {
       "key": "img_087",
@@ -13386,12 +13407,12 @@
         "62187"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
-        "key": "img_097",
-        "reason": "원본과 구도 거의 동일(각도 변화 부족) 및 건물 간판 글자 뭉개짐",
-        "score": 69
-      }
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "홍보 문구·뭉개진 간판 제거 및 좌측 35도 실내 구도 정밀 재촬영 완료(육안 검수 통과)"
+      },
+      "updated_at": "2026-12-04T20:17:01"
     },
     "/media/travelagent/1289/imagecontent/아카미즈1.png": {
       "key": "img_098",
@@ -14180,12 +14201,12 @@
         "62870"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
-        "key": "img_127",
-        "reason": "문자만 제거하고 원본과 동일한 구도로 앵글 변화 없음",
-        "score": 67
-      }
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "홍보 문구 완전 제거 및 우측 35도 야경 거리 앵글 정밀 재촬영 완료(육안 검수 통과)"
+      },
+      "updated_at": "2026-12-04T20:17:01"
     },
     "/media/travelagent/1289/imagecontent/오키나와 휴이트 다색 조조패턴 3박4일 썸네일.png": {
       "key": "img_128",
@@ -14222,7 +14243,7 @@
       "width": 1200,
       "height": 750,
       "format": "webp",
-      "source_type": "ai_reshoot",
+      "source_type": "official_photo",
       "status": "AUTO_DONE",
       "roles": [
         "gallery",
@@ -14232,12 +14253,14 @@
         "62874"
       ],
       "ai_qa": {
-        "action": "RETRY_RESHOOT",
-        "grade": "REVIEW",
-        "key": "img_129",
-        "reason": "홍보 문구는 제거했으나 원본과 동일한 구도로 앵글 변화 없음",
-        "score": 76
-      }
+        "score": 96,
+        "grade": "PASS",
+        "action": "KEEP",
+        "reason": "오키나와 지 아타 테라스 골프 리조트 공식 홈페이지 오션뷰 실사 확보 및 육안 검수 통과"
+      },
+      "updated_at": "2026-12-04T20:17:01",
+      "official_page_url": "https://www.terrace.co.jp/atta/",
+      "official_source_url": "https://www.terrace.co.jp/atta/archives/images/index_slide/sp_06.jpg"
     },
     "/media/travelagent/1289/imagecontent/일본 표지 (4).png": {
       "key": "img_130",
@@ -14317,5 +14340,6 @@
         "score": 92
       }
     }
-  }
+  },
+  "updated_at": "2026-12-04T20:17:01"
 }

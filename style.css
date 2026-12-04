@@ -1072,6 +1072,10 @@ button, input, select, textarea {
   background: rgba(3, 105, 161, 0.92);
 }
 
+.card-source-badge.official {
+  background: rgba(109, 40, 217, 0.92);
+}
+
 .card-source-badge.orig {
   background: rgba(17, 24, 39, 0.88);
 }
@@ -1281,6 +1285,11 @@ button, input, select, textarea {
   color: #075985;
 }
 
+.photo-status-pill.official {
+  background: #ede9fe;
+  color: #5b21b6;
+}
+
 .photo-status-pill.pending {
   background: #fef3c7;
   color: #92400e;
@@ -1371,6 +1380,11 @@ button, input, select, textarea {
 
 .pane-badge.clean {
   background: #0369a1;
+  color: #ffffff;
+}
+
+.pane-badge.official {
+  background: #6d28d9;
   color: #ffffff;
 }
 
@@ -1473,6 +1487,7 @@ button, input, select, textarea {
 
 .dot.done { background: #16a34a; }
 .dot.clean { background: #0284c7; }
+.dot.official { background: #7c3aed; }
 .dot.pending { background: #d97706; }
 .dot.flagged { background: #dc2626; }
 
@@ -1523,6 +1538,7 @@ button, input, select, textarea {
 
 .film-dot.done { background: #16a34a; }
 .film-dot.clean { background: #0284c7; }
+.film-dot.official { background: #7c3aed; }
 .film-dot.pending { background: #d97706; }
 .film-dot.flagged { background: #dc2626; }
 
