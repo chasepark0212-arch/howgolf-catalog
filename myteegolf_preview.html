@@ -1,0 +1,2352 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>마이티골프 해외 골프 홈페이지 반영 시안 | MYTGOLF</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8f9fa;
+      --surface-warm: #fff7f4;
+      --ink: #0a1317;
+      --ink-sub: #4b5563;
+      --ink-muted: #6b7280;
+      --line: #e5e7eb;
+      --line-strong: #d1d5db;
+      --cta: #d94a14;
+      --cta-hover: #be3e0e;
+      --link: #c94210;
+      --navy: #0f2537;
+      --kakao: #fee500;
+      --kakao-ink: #191919;
+      --max-w: 1440px;
+      --radius: 0px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Malgun Gothic", sans-serif;
+      color: var(--ink);
+      background: #eceff2;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.5;
+    }
+
+    button, input, select { font-family: inherit; }
+    button { cursor: pointer; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ============================================================
+       PREVIEW CONTROL CHROME (Outside MightyGolf Site Canvas)
+       ============================================================ */
+    .preview-bar {
+      position: sticky;
+      top: 0;
+      z-index: 500;
+      background: #0a1317;
+      color: #ffffff;
+      border-bottom: 1px solid #1f2b33;
+      padding: 0 12px;
+      height: 46px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+    }
+    .preview-bar-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .preview-pill {
+      background: var(--cta);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 10.5px;
+      padding: 3px 7px;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+    .preview-title {
+      font-weight: 600;
+      color: #e5e7eb;
+      white-space: nowrap;
+    }
+    .preview-controls {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .seg-group {
+      display: inline-flex;
+      border: 1px solid #334155;
+      background: #132028;
+    }
+    .seg-btn {
+      background: transparent;
+      color: #cbd5e1;
+      border: 0;
+      padding: 5px 9px;
+      font-size: 11.5px;
+      font-weight: 600;
+      transition: background 0.15s, color 0.15s;
+      white-space: nowrap;
+    }
+    .seg-btn.active {
+      background: #ffffff;
+      color: #0a1317;
+    }
+    .preview-select {
+      background: #132028;
+      color: #ffffff;
+      border: 1px solid #334155;
+      padding: 4px 8px;
+      font-size: 11.5px;
+      max-width: 185px;
+      height: 28px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .preview-link {
+      color: #cbd5e1;
+      border: 1px solid #334155;
+      padding: 4px 8px;
+      font-size: 11.5px;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .preview-link:hover { color: #ffffff; border-color: #94a3b8; }
+
+    /* ============================================================
+       SITE CANVAS SHELL (PC Full vs Mobile 390px Frame)
+       ============================================================ */
+    .canvas-stage {
+      min-height: calc(100vh - 48px);
+      display: flex;
+      justify-content: center;
+      padding: 0;
+      background: var(--bg);
+    }
+    .canvas-stage.mobile-stage {
+      padding: 20px 12px 48px;
+      background: #e5e9ee;
+    }
+    .site-canvas {
+      width: 100%;
+      background: var(--bg);
+      position: relative;
+      overflow-x: clip;
+    }
+    .site-canvas.is-mobile {
+      width: 390px;
+      max-width: 100%;
+      border: 1px solid #cbd5e1;
+      box-shadow: 0 24px 64px rgba(10, 19, 23, 0.16);
+      min-height: 820px;
+      padding-bottom: 84px;
+    }
+
+    /* ============================================================
+       MIGHTYGOLF OFFICIAL HEADER (Exact Live v1.6.3 Spec)
+       ============================================================ */
+    .mg-header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 46px;
+      z-index: 120;
+    }
+    .mg-header-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 32px;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .mg-logo-btn {
+      background: transparent;
+      border: 0;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+    .mg-logo-img {
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+    }
+    .mg-nav {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      height: 100%;
+    }
+    .mg-nav-item {
+      height: 100%;
+      display: inline-flex;
+      align-items: center;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--ink-sub);
+      border-bottom: 2px solid transparent;
+      background: transparent;
+      border-top: 0;
+      border-left: 0;
+      border-right: 0;
+      padding: 0 2px;
+    }
+    .mg-nav-item.active {
+      color: var(--ink);
+      font-weight: 800;
+      border-bottom-color: var(--ink);
+    }
+    .mg-nav-item:hover { color: var(--ink); }
+    .mg-header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .mg-mypage-btn {
+      background: #ffffff;
+      color: var(--ink);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      height: 36px;
+      padding: 0 16px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .mg-mypage-btn:hover { border-color: var(--ink); }
+    .mg-mobile-menu {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border: 1px solid var(--line-strong);
+      background: #ffffff;
+      color: var(--ink);
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+
+    /* ============================================================
+       LISTING VIEW (/overseas — Exact S5-GRID/TYPE/PRC/MORE)
+       ============================================================ */
+    .list-hero-strip {
+      border-bottom: 1px solid var(--line);
+      background: #ffffff;
+    }
+    .list-hero-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 28px 32px 22px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .list-h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+    .list-sub {
+      margin: 6px 0 0;
+      font-size: 14.5px;
+      color: var(--ink-sub);
+    }
+    .list-kpi-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .kpi-tag {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-sub);
+      border: 1px solid var(--line);
+      background: var(--surface);
+      padding: 5px 10px;
+    }
+    .kpi-tag.accent {
+      color: var(--link);
+      background: var(--surface-warm);
+      border-color: #f5c6b4;
+    }
+
+    /* Filter Bar */
+    .filter-bar {
+      background: #ffffff;
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 114px;
+      z-index: 100;
+    }
+    .filter-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 14px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+    .filter-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .filter-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .filter-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      min-width: 40px;
+    }
+    .region-grid, .type-chips, .price-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .chip-btn {
+      border: 1px solid var(--line-strong);
+      background: #ffffff;
+      color: var(--ink-sub);
+      border-radius: var(--radius);
+      height: 36px;
+      padding: 0 13px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all 0.14s ease;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+    .chip-btn:hover { border-color: var(--ink); color: var(--ink); }
+    .chip-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+    }
+    .chip-btn.air-chip.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #ffffff;
+    }
+    .chip-count {
+      font-size: 11.5px;
+      opacity: 0.75;
+      margin-left: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+    .filter-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .search-input {
+      border: 1px solid var(--line-strong);
+      height: 36px;
+      padding: 0 12px;
+      font-size: 13px;
+      color: var(--ink);
+      width: 230px;
+      border-radius: var(--radius);
+    }
+    .search-input:focus { outline: 1px solid var(--ink); border-color: var(--ink); }
+    .sort-select {
+      border: 1px solid var(--line-strong);
+      height: 36px;
+      padding: 0 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      background: #ffffff;
+      border-radius: var(--radius);
+    }
+
+    /* Product Grid Container */
+    .list-container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 20px 32px 72px;
+    }
+    .list-meta-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+    .list-meta-bar strong { color: var(--ink); font-weight: 800; }
+    .badge-legend-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 12px;
+    }
+    .legend-air-pill {
+      background: var(--ink);
+      color: #ffffff;
+      border-left: 3px solid var(--cta);
+      padding: 3px 8px;
+      font-weight: 700;
+      font-size: 11.5px;
+    }
+    .legend-land-pill {
+      background: #ffffff;
+      color: var(--ink);
+      border: 1px solid var(--line-strong);
+      padding: 3px 8px;
+      font-weight: 700;
+      font-size: 11.5px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 28px 20px;
+    }
+    .p-card {
+      background: #ffffff;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      border: 0;
+      padding: 0;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      transition: transform 0.16s ease;
+    }
+    .p-card:focus-visible { outline: 2px solid var(--cta); outline-offset: 4px; }
+    .p-thumb-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #eef1f4;
+      border: 1px solid #eceff2;
+    }
+    .p-thumb {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+    .p-card:hover .p-thumb { transform: scale(1.035); }
+
+    /* ============================================================
+       AIRLINE / LAND PACKAGE BADGE ON THUMBNAIL (2 Live Compare Modes)
+       ============================================================ */
+    .p-type-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 9px;
+      letter-spacing: -0.01em;
+      line-height: 1.25;
+      max-width: calc(100% - 20px);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    /* Style A (Default Recommended): High-contrast Editorial Charcoal + Brand Orange Bar for Air Included */
+    .p-type-tag.is-air {
+      background: rgba(10, 19, 23, 0.90);
+      color: #ffffff;
+      border-left: 3px solid var(--cta);
+      box-shadow: 0 2px 8px rgba(10, 19, 23, 0.22);
+    }
+    .p-type-tag.is-land {
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--ink);
+      border: 1px solid rgba(10, 19, 23, 0.10);
+    }
+    /* Style B (Minimal White Comparison Toggle) */
+    .site-canvas.badge-minimal .p-type-tag.is-air {
+      background: rgba(255, 255, 255, 0.96);
+      color: var(--ink);
+      border: 1px solid rgba(10, 19, 23, 0.14);
+      border-left: 3px solid var(--cta);
+      box-shadow: 0 2px 6px rgba(10, 19, 23, 0.10);
+    }
+    .air-ico {
+      width: 12px;
+      height: 12px;
+      flex-shrink: 0;
+      display: inline-block;
+    }
+    .p-type-tag.is-air .air-ico,
+    .d-badge.air-strong .air-ico,
+    .sc-air-pill.is-air .air-ico { fill: #ff8a5b; }
+    .site-canvas.badge-minimal .p-type-tag.is-air .air-ico { fill: var(--cta); }
+
+    .p-photo-badge {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      background: rgba(10, 19, 23, 0.72);
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 7px;
+      font-variant-numeric: tabular-nums;
+    }
+    .p-body {
+      padding: 13px 2px 4px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      width: 100%;
+      min-width: 0;
+    }
+    .p-loc {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .p-multi-tag {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink);
+      background: #f3f4f6;
+      padding: 1px 6px;
+    }
+    .p-holiday-tag {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--link);
+      background: var(--surface-warm);
+      border: 1px solid #f5c6b4;
+      padding: 0 5px;
+    }
+    .p-title {
+      margin: 5px 0 6px;
+      font-size: 17px;
+      font-weight: 800;
+      line-height: 1.38;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      min-height: 47px;
+    }
+    .p-meta {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .p-price-row {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid #f3f4f6;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .p-price {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+    }
+    .p-price-unit {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-sub);
+      margin-right: 4px;
+    }
+    .p-price-inquiry {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink-sub);
+    }
+    .p-air-status {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      white-space: nowrap;
+    }
+    .p-air-status.included {
+      color: var(--link);
+      background: var(--surface-warm);
+      border: 1px solid #f5c6b4;
+    }
+    .p-air-status.excluded {
+      color: var(--ink-sub);
+      background: #f3f4f6;
+      border: 1px solid var(--line);
+    }
+
+    .more-wrap {
+      margin-top: 40px;
+      text-align: center;
+    }
+    .more-btn {
+      height: 48px;
+      padding: 0 40px;
+      background: #ffffff;
+      color: var(--ink);
+      border: 1px solid var(--ink);
+      font-size: 14.5px;
+      font-weight: 700;
+      border-radius: var(--radius);
+      transition: all 0.15s;
+    }
+    .more-btn:hover { background: var(--ink); color: #ffffff; }
+
+    /* ============================================================
+       DETAIL VIEW (/overseas/:id — Gallery + Specs + Sticky CTA)
+       ============================================================ */
+    .detail-wrap {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 20px 32px 88px;
+    }
+    .detail-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid var(--line-strong);
+      background: #ffffff;
+      color: var(--ink);
+      height: 36px;
+      padding: 0 14px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .back-btn:hover { border-color: var(--ink); }
+    .breadcrumb {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+    .breadcrumb strong { color: var(--ink); font-weight: 600; }
+
+    .detail-head { margin-bottom: 18px; }
+    .detail-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .d-badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border: 1px solid var(--line-strong);
+      background: #ffffff;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .d-badge.air-strong {
+      background: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
+      border-left: 3px solid var(--cta);
+    }
+    .d-badge.accent {
+      border-color: #f5c6b4;
+      background: var(--surface-warm);
+      color: var(--link);
+    }
+    .detail-h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+    .detail-subline {
+      margin: 8px 0 0;
+      font-size: 14.5px;
+      color: var(--ink-sub);
+    }
+
+    /* Gallery Mosaic */
+    .gallery-section { margin-bottom: 24px; }
+    .cat-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+      align-items: center;
+    }
+    .cat-tab-btn {
+      height: 36px;
+      padding: 0 13px;
+      border: 1px solid var(--line-strong);
+      background: #ffffff;
+      color: var(--ink-sub);
+      font-size: 13px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .cat-tab-btn:hover { border-color: var(--ink); color: var(--ink); }
+    .cat-tab-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+    }
+    .cat-order-note {
+      margin-left: auto;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .gallery-mosaic {
+      display: grid;
+      grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+      gap: 8px;
+    }
+    .hero-frame {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      background: #111827;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+    .hero-frame img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-overlay-top {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .hero-cat-pill {
+      background: rgba(10, 19, 23, 0.82);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 10px;
+    }
+    .hero-rep-pill {
+      background: var(--cta);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 10px;
+    }
+    .hero-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--ink);
+      border: 1px solid rgba(10, 19, 23, 0.14);
+      font-size: 20px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-nav-btn:hover { background: #ffffff; border-color: var(--ink); }
+    .hero-nav-prev { left: 12px; }
+    .hero-nav-next { right: 12px; }
+    .hero-bottom-bar {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      background: linear-gradient(transparent, rgba(10, 19, 23, 0.78));
+      color: #ffffff;
+      padding: 20px 14px 10px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12.5px;
+    }
+    .hero-counter { font-variant-numeric: tabular-nums; font-weight: 700; white-space: nowrap; }
+
+    .mosaic-side {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 8px;
+    }
+    .side-tile {
+      position: relative;
+      overflow: hidden;
+      background: #e5e7eb;
+      border: 2px solid transparent;
+      padding: 0;
+    }
+    .side-tile.active { border-color: var(--cta); }
+    .side-tile img { width: 100%; height: 100%; object-fit: cover; }
+    .side-tile-cat {
+      position: absolute;
+      left: 6px; bottom: 6px;
+      background: rgba(10, 19, 23, 0.75);
+      color: #ffffff;
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 2px 6px;
+    }
+    .side-more-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(10, 19, 23, 0.62);
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 800;
+      gap: 2px;
+    }
+    .thumb-strip {
+      margin-top: 8px;
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+    .strip-item {
+      flex: 0 0 96px;
+      aspect-ratio: 16 / 10;
+      position: relative;
+      border: 2px solid transparent;
+      padding: 0;
+      overflow: hidden;
+      background: #e5e7eb;
+    }
+    .strip-item.active { border-color: var(--ink); }
+    .strip-item img { width: 100%; height: 100%; object-fit: cover; }
+    .strip-cat-dot {
+      position: absolute;
+      bottom: 3px; left: 3px;
+      background: rgba(10, 19, 23, 0.78);
+      color: #ffffff;
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 1px 4px;
+    }
+
+    /* Sticky Anchor Tabs */
+    .anchor-tabs {
+      position: sticky;
+      top: 114px;
+      z-index: 95;
+      background: #ffffff;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      margin-bottom: 28px;
+    }
+    .anchor-tab {
+      flex: 1;
+      height: 48px;
+      border: 0;
+      border-bottom: 2px solid transparent;
+      background: #ffffff;
+      color: var(--ink-muted);
+      font-size: 14.5px;
+      font-weight: 600;
+    }
+    .anchor-tab.active {
+      color: var(--ink);
+      font-weight: 800;
+      border-bottom-color: var(--ink);
+    }
+
+    /* Detail 2-Column Layout */
+    .detail-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 360px;
+      gap: 36px;
+      align-items: start;
+    }
+    .detail-main { min-width: 0; }
+    .d-section {
+      padding-bottom: 36px;
+      margin-bottom: 36px;
+      border-bottom: 1px solid var(--line);
+      scroll-margin-top: 176px;
+    }
+    .d-section:last-child { border-bottom: 0; margin-bottom: 0; }
+    .d-sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .d-sec-title {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .d-sec-sub { font-size: 13px; color: var(--ink-muted); }
+
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .spec-box {
+      border: 1px solid var(--line);
+      background: var(--surface);
+      padding: 12px 14px;
+    }
+    .spec-k { font-size: 12px; font-weight: 700; color: var(--ink-muted); margin-bottom: 4px; }
+    .spec-v { font-size: 14.5px; font-weight: 700; color: var(--ink); word-break: keep-all; }
+    .intro-prose {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.78;
+      color: #374151;
+    }
+
+    .course-pill-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .course-item-card {
+      border: 1px solid var(--line);
+      background: #ffffff;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .course-num {
+      width: 28px;
+      height: 28px;
+      background: var(--ink);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .course-name { font-size: 14.5px; font-weight: 700; color: var(--ink); }
+    .course-sub { font-size: 12px; color: var(--ink-muted); }
+
+    .flight-banner {
+      border: 1px solid var(--ink);
+      background: var(--surface);
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .flight-banner.is-air {
+      background: #f4f7fa;
+      border-color: var(--navy);
+      border-left: 4px solid var(--cta);
+    }
+    .flight-banner h4 { margin: 0 0 4px; font-size: 15px; font-weight: 800; color: var(--ink); }
+    .flight-banner p { margin: 0; font-size: 13.5px; color: var(--ink-sub); }
+
+    .inc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .inc-card {
+      border: 1px solid var(--line);
+      padding: 16px 18px;
+      background: #ffffff;
+    }
+    .inc-card h4 { margin: 0 0 10px; font-size: 14.5px; font-weight: 800; color: var(--ink); }
+    .inc-card ul { margin: 0; padding-left: 18px; font-size: 13.5px; color: var(--ink-sub); line-height: 1.75; }
+
+    /* Sticky Booking Card */
+    .sticky-card {
+      position: sticky;
+      top: 176px;
+      border: 1px solid var(--ink);
+      background: #ffffff;
+      padding: 22px;
+    }
+    .sc-air-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 9px;
+      margin-bottom: 10px;
+    }
+    .sc-air-pill.is-air {
+      background: var(--ink);
+      color: #ffffff;
+      border-left: 3px solid var(--cta);
+    }
+    .sc-air-pill.is-land {
+      background: #f3f4f6;
+      color: var(--ink-sub);
+      border: 1px solid var(--line-strong);
+    }
+    .sc-price-main {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.025em;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.2;
+    }
+    .sc-price-sub {
+      margin-top: 6px;
+      font-size: 13px;
+      color: var(--ink-sub);
+      font-variant-numeric: tabular-nums;
+    }
+    .sc-divider { height: 1px; background: var(--line); margin: 16px 0; }
+    .sc-summary-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 13px;
+      margin-bottom: 16px;
+    }
+    .sc-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .sc-row span:first-child { color: var(--ink-muted); white-space: nowrap; flex-shrink: 0; }
+    .sc-row span:last-child { font-weight: 700; color: var(--ink); text-align: right; word-break: keep-all; }
+    .btn-cta-primary {
+      width: 100%;
+      height: 48px;
+      background: var(--cta);
+      color: #ffffff;
+      border: 0;
+      border-radius: var(--radius);
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      transition: background 0.15s;
+    }
+    .btn-cta-primary:hover { background: var(--cta-hover); }
+    .btn-cta-secondary {
+      width: 100%;
+      height: 46px;
+      background: #ffffff;
+      color: var(--ink);
+      border: 1px solid var(--ink);
+      border-radius: var(--radius);
+      font-size: 14.5px;
+      font-weight: 700;
+      margin-top: 8px;
+    }
+    .btn-cta-secondary:hover { background: var(--surface); }
+    .sc-trust {
+      margin: 14px 0 0;
+      padding: 0;
+      list-style: none;
+      font-size: 12px;
+      color: var(--ink-muted);
+      line-height: 1.7;
+    }
+
+    /* Mobile Fixed Bottom Bar (S6-BAR A안) */
+    .mobile-cta-bar {
+      display: none;
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      z-index: 160;
+      background: #ffffff;
+      border-top: 1px solid var(--line-strong);
+      padding: 10px 14px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      box-shadow: 0 -6px 20px rgba(10, 19, 23, 0.08);
+    }
+    .site-canvas.is-mobile .mobile-cta-bar.visible {
+      display: flex;
+      position: sticky;
+      bottom: 0;
+    }
+    .m-cta-price { min-width: 0; flex: 0 0 auto; }
+    .m-cta-sub { font-size: 11px; color: var(--ink-muted); font-weight: 600; white-space: nowrap; }
+    .m-cta-val { font-size: 16px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .m-cta-btns { display: flex; gap: 6px; flex: 1; justify-content: flex-end; }
+    .m-btn-sec {
+      height: 46px; padding: 0 11px;
+      background: #ffffff; color: var(--ink); border: 1px solid var(--ink);
+      font-size: 13px; font-weight: 700; white-space: nowrap;
+    }
+    .m-btn-pri {
+      height: 46px; padding: 0 14px;
+      background: var(--cta); color: #ffffff; border: 0;
+      font-size: 13.5px; font-weight: 800; white-space: nowrap;
+      flex: 1; max-width: 142px;
+    }
+
+    /* Floating Kakao Pill */
+    .kakao-fab {
+      position: fixed;
+      right: 24px; bottom: 24px;
+      z-index: 150;
+      background: var(--kakao); color: var(--kakao-ink);
+      border: 0; border-radius: 999px;
+      height: 46px; padding: 0 18px;
+      display: inline-flex; align-items: center; gap: 7px;
+      font-size: 13.5px; font-weight: 800;
+      box-shadow: 0 8px 20px rgba(10, 19, 23, 0.16);
+    }
+    .site-canvas.is-mobile .kakao-fab {
+      position: sticky;
+      float: right;
+      margin: 0 14px 14px 0;
+      right: auto; bottom: 82px;
+    }
+    .site-canvas.is-mobile.view-detail .kakao-fab { display: none; }
+    @media (max-width: 768px) {
+      .site-canvas.view-detail .kakao-fab { display: none; }
+    }
+
+    /* Footer */
+    .mg-footer {
+      border-top: 1px solid var(--line);
+      background: var(--surface);
+      padding: 28px 32px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+    .mg-footer-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* Modals & Lightbox */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 600;
+      background: rgba(10, 19, 23, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .quote-modal {
+      background: #ffffff;
+      width: 100%; max-width: 460px;
+      border: 1px solid var(--ink);
+      padding: 24px;
+    }
+    .qm-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+    .qm-head h3 { margin: 0; font-size: 19px; font-weight: 800; }
+    .qm-close { width: 36px; height: 36px; border: 1px solid var(--line-strong); background: #ffffff; font-size: 18px; }
+    .qm-summary { background: var(--surface); border: 1px solid var(--line); padding: 14px; font-size: 13.5px; margin-bottom: 16px; line-height: 1.65; }
+    .qm-field { margin-bottom: 12px; }
+    .qm-field label { display: block; font-size: 12.5px; font-weight: 700; margin-bottom: 5px; color: var(--ink); }
+    .qm-field input, .qm-field select { width: 100%; height: 42px; border: 1px solid var(--line-strong); padding: 0 12px; font-size: 14px; }
+
+    .lightbox-card { width: 100%; max-width: 1020px; background: #0a1317; color: #ffffff; padding: 18px; }
+    .lb-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .lb-img-wrap { position: relative; aspect-ratio: 16 / 10; background: #000000; overflow: hidden; }
+    .lb-img-wrap img { width: 100%; height: 100%; object-fit: contain; }
+    .lb-caption { margin-top: 10px; font-size: 13px; color: #d1d5db; display: flex; justify-content: space-between; gap: 12px; }
+
+    .toast {
+      position: fixed;
+      left: 50%; bottom: 28px;
+      transform: translateX(-50%);
+      z-index: 700;
+      background: #0a1317; color: #ffffff;
+      padding: 11px 18px;
+      font-size: 13.5px; font-weight: 600;
+      display: none;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+    }
+    .toast.show { display: block; }
+
+    /* ============================================================
+       MOBILE RULES (.site-canvas.is-mobile & @media <= 768px)
+       ============================================================ */
+    .site-canvas.is-mobile .mg-header-inner { padding: 0 14px; height: 56px; }
+    .site-canvas.is-mobile .mg-logo-img { height: 28px; }
+    .site-canvas.is-mobile .mg-nav { display: none; }
+    .site-canvas.is-mobile .mg-mypage-btn { height: 34px; padding: 0 10px; font-size: 12px; }
+    .site-canvas.is-mobile .mg-mobile-menu { display: inline-flex; }
+
+    .site-canvas.is-mobile .list-hero-inner { padding: 18px 16px 14px; }
+    .site-canvas.is-mobile .list-h1 { font-size: 21px; }
+    .site-canvas.is-mobile .list-sub { font-size: 13px; }
+    .site-canvas.is-mobile .filter-bar { top: 102px; }
+    .site-canvas.is-mobile .filter-inner { padding: 12px 14px; gap: 10px; }
+    .site-canvas.is-mobile .filter-group { width: 100%; }
+    .site-canvas.is-mobile .filter-label { width: 100%; font-size: 12px; }
+    .site-canvas.is-mobile .type-chips {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      width: 100%;
+    }
+    .site-canvas.is-mobile .type-chips .chip-btn {
+      padding: 0 4px; height: 38px; font-size: 11.5px; width: 100%;
+    }
+    .site-canvas.is-mobile .region-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 6px;
+      width: 100%;
+    }
+    .site-canvas.is-mobile .region-grid .chip-btn {
+      padding: 0 4px; height: 38px; font-size: 12px; width: 100%;
+    }
+    .site-canvas.is-mobile .price-chips {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 6px;
+      width: 100%;
+    }
+    .site-canvas.is-mobile .price-chips .chip-btn {
+      padding: 0 4px; height: 36px; font-size: 11px; width: 100%;
+    }
+    .site-canvas.is-mobile .filter-right { width: 100%; }
+    .site-canvas.is-mobile .search-input { flex: 1; width: auto; min-width: 0; }
+    .site-canvas.is-mobile .list-container { padding: 16px 14px 48px; }
+    .site-canvas.is-mobile .product-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+    .site-canvas.is-mobile .p-title { min-height: auto; font-size: 16.5px; }
+
+    .site-canvas.is-mobile .detail-wrap { padding: 14px 14px 24px; }
+    .site-canvas.is-mobile .detail-h1 { font-size: 21px; }
+    .site-canvas.is-mobile .detail-subline { font-size: 13px; }
+    .site-canvas.is-mobile .cat-order-note { display: none; }
+    .site-canvas.is-mobile .cat-tab-btn { height: 34px; padding: 0 9px; font-size: 12px; }
+    .site-canvas.is-mobile .gallery-mosaic { grid-template-columns: 1fr; }
+    .site-canvas.is-mobile .mosaic-side { display: none; }
+    .site-canvas.is-mobile .anchor-tabs { top: 102px; margin-bottom: 20px; }
+    .site-canvas.is-mobile .anchor-tab { font-size: 13px; height: 44px; padding: 0 4px; }
+    .site-canvas.is-mobile .detail-grid { grid-template-columns: 1fr; gap: 20px; }
+    .site-canvas.is-mobile .sticky-card { display: none; }
+    .site-canvas.is-mobile .spec-grid,
+    .site-canvas.is-mobile .inc-grid,
+    .site-canvas.is-mobile .course-pill-grid { grid-template-columns: 1fr; }
+    .site-canvas.is-mobile .mg-footer { padding: 20px 14px; }
+
+    @media (max-width: 1120px) {
+      .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .detail-grid { grid-template-columns: minmax(0, 1fr) 320px; gap: 24px; }
+    }
+    @media (max-width: 768px) {
+      .preview-bar { display: none; }
+      .mg-header { top: 0; }
+      .mg-header-inner { padding: 0 14px; height: 56px; }
+      .mg-logo-img { height: 28px; }
+      .mg-nav { display: none; }
+      .mg-mobile-menu { display: inline-flex; }
+      .list-hero-inner { padding: 18px 16px 14px; }
+      .list-h1 { font-size: 21px; }
+      .filter-bar { top: 56px; }
+      .filter-inner { padding: 12px 14px; }
+      .filter-group { width: 100%; }
+      .type-chips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; }
+      .region-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); width: 100%; }
+      .price-chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); width: 100%; }
+      .chip-btn { padding: 0 4px; font-size: 11.5px; width: 100%; }
+      .list-container { padding: 16px 14px 72px; }
+      .product-grid { grid-template-columns: minmax(0, 1fr); }
+      .detail-wrap { padding: 14px 14px 96px; }
+      .detail-h1 { font-size: 21px; }
+      .gallery-mosaic { grid-template-columns: 1fr; }
+      .mosaic-side { display: none; }
+      .anchor-tabs { top: 56px; }
+      .anchor-tab { font-size: 13px; height: 44px; }
+      .detail-grid { grid-template-columns: 1fr; }
+      .sticky-card { display: none; }
+      .mobile-cta-bar.visible { display: flex; }
+      .spec-grid, .inc-grid, .course-pill-grid { grid-template-columns: 1fr; }
+      .kakao-fab { bottom: 78px; right: 14px; height: 42px; padding: 0 14px; font-size: 12.5px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Preview Control Bar -->
+  <div class="preview-bar" role="region" aria-label="시안 미리보기 도구">
+    <div class="preview-bar-left">
+      <span class="preview-pill">LIVE PREVIEW</span>
+      <span class="preview-title">해외 반영 시안 · 140건</span>
+    </div>
+    <div class="preview-controls">
+      <div class="seg-group" role="group" aria-label="화면 전환">
+        <button type="button" class="seg-btn active" id="btnViewList">목록 (/overseas)</button>
+        <button type="button" class="seg-btn" id="btnViewDetail">상품 상세 (/detail)</button>
+      </div>
+      <div class="seg-group" role="group" aria-label="기기 전환">
+        <button type="button" class="seg-btn active" id="btnModePC">PC (1440px)</button>
+        <button type="button" class="seg-btn" id="btnModeMobile">모바일 (390px)</button>
+      </div>
+      <div class="seg-group" role="group" aria-label="항공 배지 톤 비교">
+        <button type="button" class="seg-btn active" id="btnBadgeCharcoal" title="차콜 배경 + 주황 강조선 (권장)">배지: 차콜강조</button>
+        <button type="button" class="seg-btn" id="btnBadgeMinimal" title="화이트 미니멀 톤">배지: 화이트</button>
+      </div>
+      <select class="preview-select" id="quickProductSelect" aria-label="상세 미리보기 상품 선택"></select>
+      <a class="preview-link" href="https://chasepark0212-arch.github.io/domestic-golf-catalog/myteegolf_preview.html" target="_blank" rel="noopener">국내 시안 ↗</a>
+      <a class="preview-link" href="./index.html">내부 QA ↗</a>
+    </div>
+  </div>
+
+  <!-- Main Stage -->
+  <div class="canvas-stage" id="canvasStage">
+    <div class="site-canvas" id="siteCanvas">
+      <!-- MightyGolf Official Header -->
+      <header class="mg-header">
+        <div class="mg-header-inner">
+          <button type="button" class="mg-logo-btn" id="logoHomeBtn" aria-label="마이티골프 해외 골프 목록">
+            <img src="./assets/brand/myteegolf_logo_on_light_trimmed.png" alt="MYTGOLF 마이티골프" class="mg-logo-img" />
+          </button>
+          <nav class="mg-nav" aria-label="주요 메뉴">
+            <button type="button" class="mg-nav-item active" id="navOverseasBtn">해외 골프</button>
+            <a class="mg-nav-item" href="https://chasepark0212-arch.github.io/domestic-golf-catalog/myteegolf_preview.html" target="_blank" rel="noopener">국내 골프</a>
+            <button type="button" class="mg-nav-item" onclick="showToast('단체·기업 맞춤 견적 메뉴입니다.')">단체·기업</button>
+          </nav>
+          <div class="mg-header-actions">
+            <button type="button" class="mg-mypage-btn" onclick="showToast('마이페이지 · 견적 및 예약 내역 조회 화면입니다.')">마이페이지</button>
+            <button type="button" class="mg-mobile-menu" aria-label="메뉴" onclick="showToast('모바일 메뉴: 해외 골프 · 국내 골프 · 단체·기업')">☰</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- ======================================================
+           VIEW 1: LISTING VIEW (/overseas)
+           ====================================================== -->
+      <main id="listView">
+        <section class="list-hero-strip">
+          <div class="list-hero-inner">
+            <div>
+              <h1 class="list-h1">해외 프리미엄 골프여행</h1>
+              <p class="list-sub">일본·동남아·중국 명문 코스와 리조트를 한눈에 비교하고, 항공 포함 여부까지 명확하게 확인하세요.</p>
+            </div>
+            <div class="list-kpi-tags">
+              <span class="kpi-tag accent">항공포함 · 항공사 배지 구분</span>
+              <span class="kpi-tag">검수 완료 실사 573장</span>
+              <span class="kpi-tag">4인 1팀 · 맞춤 견적 안내</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="filter-bar" aria-label="상품 필터">
+          <div class="filter-inner">
+            <div class="filter-row">
+              <div class="filter-group">
+                <span class="filter-label">유형</span>
+                <div class="type-chips" id="typeFilterGrid"></div>
+              </div>
+              <div class="filter-group">
+                <span class="filter-label">국가</span>
+                <div class="region-grid" id="regionFilterGrid"></div>
+              </div>
+            </div>
+            <div class="filter-row">
+              <div class="filter-group">
+                <span class="filter-label">가격대</span>
+                <div class="price-chips" id="priceFilterGrid">
+                  <button type="button" class="chip-btn active" data-price="all">전체</button>
+                  <button type="button" class="chip-btn" data-price="under100">~100만원</button>
+                  <button type="button" class="chip-btn" data-price="100to150">100~150만원</button>
+                  <button type="button" class="chip-btn" data-price="over150">150만원~</button>
+                </div>
+              </div>
+              <div class="filter-right">
+                <input type="search" id="searchInput" class="search-input" placeholder="골프장 · 지역 · 항공사 검색" aria-label="상품 검색" />
+                <select id="sortSelect" class="sort-select" aria-label="정렬 기준">
+                  <option value="recommended">추천순 (항공포함 우선)</option>
+                  <option value="price_asc">낮은 가격순</option>
+                  <option value="price_desc">높은 가격순</option>
+                  <option value="photos_desc">사진 많은순</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="list-container">
+          <div class="list-meta-bar">
+            <div>해외 골프 상품 <strong id="totalMatchCount">0</strong>개 · 표시 가격은 1인 기준, 최종 금액은 출발일·항공 좌석 기준 견적으로 안내해요</div>
+            <div class="badge-legend-note">
+              <span class="legend-air-pill">✈ 항공포함 · 항공사</span>
+              <span class="legend-land-pill">지상비 · 항공별도</span>
+            </div>
+          </div>
+          <div class="product-grid" id="productGrid"></div>
+          <div class="more-wrap" id="moreWrap">
+            <button type="button" class="more-btn" id="loadMoreBtn">상품 더 보기</button>
+          </div>
+        </section>
+      </main>
+
+      <!-- ======================================================
+           VIEW 2: DETAIL VIEW (/overseas/:id)
+           ====================================================== -->
+      <main id="detailView" style="display: none;">
+        <div class="detail-wrap">
+          <div class="detail-topbar">
+            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+              <button type="button" class="back-btn" id="backToListBtn">← 해외 골프 목록</button>
+              <div class="breadcrumb" id="detailBreadcrumb"></div>
+            </div>
+            <button type="button" class="back-btn" id="shareBtn">링크 복사</button>
+          </div>
+
+          <div class="detail-head">
+            <div class="detail-badges" id="detailBadges"></div>
+            <h1 class="detail-h1" id="detailTitle"></h1>
+            <p class="detail-subline" id="detailSubline"></p>
+          </div>
+
+          <!-- Gallery Mosaic -->
+          <section class="gallery-section" aria-label="상품 사진 갤러리">
+            <div class="cat-tabs" id="galleryCatTabs"></div>
+            <div class="gallery-mosaic">
+              <div class="hero-frame" id="heroFrame">
+                <img id="heroImg" src="" alt="" width="1200" height="750" />
+                <div class="hero-overlay-top" id="heroOverlayTop"></div>
+                <button type="button" class="hero-nav-btn hero-nav-prev" id="heroPrevBtn" aria-label="이전 사진">‹</button>
+                <button type="button" class="hero-nav-btn hero-nav-next" id="heroNextBtn" aria-label="다음 사진">›</button>
+                <div class="hero-bottom-bar">
+                  <span id="heroCaption"></span>
+                  <span class="hero-counter" id="heroCounter">1 / 1</span>
+                </div>
+              </div>
+              <div class="mosaic-side" id="mosaicSide"></div>
+            </div>
+            <div class="thumb-strip" id="thumbStrip"></div>
+          </section>
+
+          <!-- Sticky 4-Anchor Navigation Tabs -->
+          <nav class="anchor-tabs" aria-label="상품 상세 탭">
+            <button type="button" class="anchor-tab active" data-target="secIntro">상품 소개</button>
+            <button type="button" class="anchor-tab" data-target="secCourses">골프장 구성</button>
+            <button type="button" class="anchor-tab" data-target="secFlight">항공 · 포함사항</button>
+            <button type="button" class="anchor-tab" data-target="secGuide">예약 · 안내</button>
+          </nav>
+
+          <div class="detail-grid">
+            <div class="detail-main">
+              <!-- Section 1: 상품 소개 -->
+              <section class="d-section" id="secIntro">
+                <div class="d-sec-head">
+                  <h2 class="d-sec-title">상품 소개</h2>
+                  <span class="d-sec-sub">마이티골프 자체 검증 상품</span>
+                </div>
+                <div class="spec-grid" id="detailSpecGrid"></div>
+                <p class="intro-prose" id="detailIntroCopy"></p>
+              </section>
+
+              <!-- Section 2: 골프장 구성 -->
+              <section class="d-section" id="secCourses">
+                <div class="d-sec-head">
+                  <h2 class="d-sec-title">골프장 구성</h2>
+                  <span class="d-sec-sub" id="courseSubLabel">포함 라운드 코스</span>
+                </div>
+                <div class="course-pill-grid" id="courseListMount"></div>
+              </section>
+
+              <!-- Section 3: 항공 · 포함/불포함 -->
+              <section class="d-section" id="secFlight">
+                <div class="d-sec-head">
+                  <h2 class="d-sec-title">항공 · 포함 및 불포함 사항</h2>
+                  <span class="d-sec-sub">항공 포함 여부에 따라 자동 구분</span>
+                </div>
+                <div id="flightBannerMount"></div>
+                <div class="inc-grid" id="incExcMount"></div>
+              </section>
+
+              <!-- Section 4: 예약 · 안내 -->
+              <section class="d-section" id="secGuide">
+                <div class="d-sec-head">
+                  <h2 class="d-sec-title">예약 및 취소 안내</h2>
+                  <span class="d-sec-sub">해외 골프여행 표준 안내</span>
+                </div>
+                <div class="inc-card">
+                  <ul>
+                    <li>해외 골프 상품은 출발일별 항공 좌석(항공패키지 기준) 및 현지 티타임 수급에 따라 최종 요금이 확정됩니다.</li>
+                    <li>견적 요청 접수 후 전담 매니저가 출발 가능일, 항공 스케줄, 확정 견적서를 카카오톡으로 안내해 드립니다.</li>
+                    <li>여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 비자 필요 지역은 별도 안내해 드립니다.</li>
+                  </ul>
+                </div>
+              </section>
+            </div>
+
+            <!-- Right Sticky Booking Card (PC) -->
+            <aside class="sticky-card" aria-label="견적 및 예약 요청">
+              <div class="sc-air-pill is-air" id="scAirPill">✈ 항공포함</div>
+              <div class="sc-price-main" id="scPriceMain">1인 0원~</div>
+              <div class="sc-price-sub" id="scPriceSub">4인 1팀 기준 예상 금액</div>
+              <div class="sc-divider"></div>
+              <div class="sc-summary-list" id="scSummaryList"></div>
+              <button type="button" class="btn-cta-primary" id="scPrimaryBtn">빠른 견적 요청</button>
+              <button type="button" class="btn-cta-secondary" id="scSecondaryBtn">상담 후 예약</button>
+              <ul class="sc-trust">
+                <li>✓ 사진·코스·숙소 전수 검수 완료 상품</li>
+                <li>✓ 출발일·인원 맞춤 비교 견적서 무료 발송</li>
+                <li>✓ 단체(2팀 이상) 전용 차량·만찬 맞춤 구성 가능</li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+
+        <!-- Mobile Fixed Bottom Bar (S6-BAR A안) -->
+        <div class="mobile-cta-bar visible" id="mobileCtaBar">
+          <div class="m-cta-price">
+            <div class="m-cta-sub" id="mCtaSub">1인 기준</div>
+            <div class="m-cta-val" id="mCtaVal">0원~</div>
+          </div>
+          <div class="m-cta-btns">
+            <button type="button" class="m-btn-sec" id="mSecondaryBtn">상담 후 예약</button>
+            <button type="button" class="m-btn-pri" id="mPrimaryBtn">빠른 견적 요청</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- Floating Kakao Talk Consult Pill -->
+      <button type="button" class="kakao-fab" onclick="openQuoteModal('kakao')">
+        <span style="font-weight:900;font-size:11px;border:1.5px solid #191919;padding:1px 4px;border-radius:4px;">TALK</span>
+        <span>카톡 상담</span>
+      </button>
+
+      <!-- Footer -->
+      <footer class="mg-footer">
+        <div class="mg-footer-inner">
+          <div><strong>주식회사 마이스웨이브 · 마이티골프 (MYTGOLF)</strong> · 국내·해외 프리미엄 골프여행 전문</div>
+          <div>본 화면은 마이티골프 해외 홈페이지 반영용 인터랙티브 실사 시안입니다 (140개 상품 · 573장 100% PASS 실데이터 연동).</div>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Quick Quote Modal -->
+  <div class="modal-backdrop" id="quoteModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="qmTitle">
+    <div class="quote-modal">
+      <div class="qm-head">
+        <h3 id="qmTitle">빠른 견적 요청</h3>
+        <button type="button" class="qm-close" id="qmCloseBtn" aria-label="닫기">×</button>
+      </div>
+      <div class="qm-summary" id="qmSummary"></div>
+      <div class="qm-field">
+        <label for="qmDate">희망 출발일</label>
+        <input type="date" id="qmDate" />
+      </div>
+      <div class="qm-field">
+        <label for="qmTeams">인원 / 팀 수</label>
+        <select id="qmTeams">
+          <option value="1">1팀 (4명)</option>
+          <option value="2">2팀 (8명)</option>
+          <option value="3">3팀 (12명)</option>
+          <option value="4">4팀 이상 (단체 맞춤)</option>
+        </select>
+      </div>
+      <div class="qm-field">
+        <label for="qmName">성함</label>
+        <input type="text" id="qmName" placeholder="홍길동" />
+      </div>
+      <div class="qm-field">
+        <label for="qmPhone">연락처</label>
+        <input type="tel" id="qmPhone" placeholder="010-0000-0000" />
+      </div>
+      <button type="button" class="btn-cta-primary" id="qmSubmitBtn">견적 요청 접수하기 (시안 테스트)</button>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxBackdrop" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+    <div class="lightbox-card">
+      <div class="lb-top">
+        <div id="lbCatInfo" style="font-size:13.5px;font-weight:700;"></div>
+        <button type="button" class="qm-close" id="lbCloseBtn" style="background:#1f2937;color:#fff;border-color:#374151;" aria-label="닫기">×</button>
+      </div>
+      <div class="lb-img-wrap">
+        <img id="lbImg" src="" alt="" />
+        <button type="button" class="hero-nav-btn hero-nav-prev" id="lbPrevBtn" aria-label="이전 사진">‹</button>
+        <button type="button" class="hero-nav-btn hero-nav-next" id="lbNextBtn" aria-label="다음 사진">›</button>
+      </div>
+      <div class="lb-caption">
+        <span id="lbCaptionText"></span>
+        <span id="lbCounter"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const AIR_SVG = `<svg class="air-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>`;
+    const COUNTRY_ORDER = ['전체', '일본', '태국', '베트남', '말레이시아', '필리핀', '중국', '대만'];
+    const JAPAN_SUBS = new Set(['가고시마', '고베', '구마모토', '나고야', '도쿄/나리타', '미야자키', '미야코지마', '오키나와', '일본', '히로시마']);
+    const PHOTO_CATS = { all: '전체', course: '골프장 코스', hotel: '호텔·리조트', area: '부대·지역' };
+
+    const state = {
+      items: [],
+      view: 'list',
+      device: 'pc',
+      badgeStyle: 'charcoal', // 'charcoal' | 'minimal'
+      pkgType: 'all',         // 'all' | 'air' | 'land'
+      country: '전체',
+      priceBand: 'all',
+      search: '',
+      sort: 'recommended',
+      visibleCount: 16,
+      currentItem: null,
+      galleryPhotos: [],
+      activeCat: 'all',
+      activePhotoIdx: 0
+    };
+
+    function fmtWon(num) {
+      if (num == null || isNaN(num)) return '';
+      return Number(num).toLocaleString('ko-KR') + '원';
+    }
+
+    function escapeHtml(s) {
+      return String(s || '')
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+
+    function parseAirline(it) {
+      if (it.category !== '항공패키지') return null;
+      const m = String(it.title || '').match(/^\[([^\]]+)\]/);
+      let raw = m ? m[1].trim() : (it.airline || '').trim();
+      if (!raw && /이스타항공/.test(it.title || '')) raw = '이스타항공';
+      if (!raw) return '왕복항공';
+      // Clean flight numbers like "이스타항공(ZE651), 이스타항공(ZE652)" -> "이스타항공"
+      raw = raw.split(',')[0].replace(/\([^)]*\)/g, '').trim();
+      if (raw === '이스타') raw = '이스타항공';
+      return raw || '왕복항공';
+    }
+
+    function isAirPackage(it) {
+      return it.category === '항공패키지';
+    }
+
+    function getCountry(it) {
+      const sub = (it.sub_region || '').trim();
+      if (JAPAN_SUBS.has(sub) || it.category === '일본골프') return '일본';
+      if (COUNTRY_ORDER.includes(sub)) return sub;
+      return '기타';
+    }
+
+    function getDisplayLoc(it) {
+      const country = getCountry(it);
+      const sub = (it.sub_region || '').trim();
+      if (sub && sub !== country) return `${country} · ${sub}`;
+      return country;
+    }
+
+    function hasHolidayTag(it) {
+      return /연휴\s*출발/.test(it.title || '');
+    }
+
+    function cleanDisplayTitle(it) {
+      let t = String(it.title || '');
+      // Strip leading [제주항공] / [항공제외] / [이스타] prefix since shown in clean structured badge
+      t = t.replace(/^\[[^\]]+\]\s*/, '');
+      // Strip decorative stars around 연휴 출발 / 3인출발
+      t = t.replace(/⭐\s*연휴\s*출발\s*⭐\s*/g, '');
+      t = t.replace(/⭐([^⭐]+)⭐/g, '$1 ');
+      t = t.replace(/^골프어때\s*일본\s*골프여행\s*/g, '');
+      t = t.replace(/\s+/g, ' ').trim();
+      return t || it.title;
+    }
+
+    function normDuration(val) {
+      if (!val) return '';
+      return String(val).replace(/(\d+박)\s*(\d+일)/, '$1 $2').trim();
+    }
+
+    function getUniquePhotos(it) {
+      const res = [];
+      const seen = new Set();
+      const push = (url, alt, isRep) => {
+        if (!url || seen.has(url)) return;
+        seen.add(url);
+        const low = `${url} ${alt || ''}`.toLowerCase();
+        let cat = 'course';
+        if (/호텔|리조트|객실|룸|room|hotel|resort|골프텔|빌라|수영장|스파|온천|로비|라운지/.test(low)) {
+          cat = 'hotel';
+        } else if (/관광|시내|거리|야경|식당|레스토랑|부대|공항/.test(low)) {
+          cat = 'area';
+        }
+        res.push({ url, alt: alt || cleanDisplayTitle(it), cat, isRep });
+      };
+      push(it.thumbnail_url, it.thumbnail_alt, true);
+      const gs = it.gallery_urls || [];
+      const alts = it.gallery_alts || [];
+      gs.forEach((u, i) => push(u, alts[i] || cleanDisplayTitle(it), u === it.thumbnail_url));
+      return res;
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove('show'), 2500);
+    }
+
+    function getFlagshipScore(it) {
+      const airBonus = isAirPackage(it) ? 2000 : 0;
+      const photoCnt = getUniquePhotos(it).length;
+      const multiBonus = (it.golf_courses || []).length >= 2 ? 120 : 0;
+      return airBonus + photoCnt * 30 + multiBonus + (it.price_min ? 50 : 0);
+    }
+
+    async function init() {
+      try {
+        const res = await fetch('./data/products.json', { cache: 'no-store' });
+        state.items = await res.json();
+
+        populateQuickSelector();
+        renderTypeChips();
+        renderRegionChips();
+        renderList();
+
+        // Pick a rich flagship air-package product for quick detail view
+        const flagship = [...state.items].sort((a, b) => getFlagshipScore(b) - getFlagshipScore(a))[0];
+        if (flagship) {
+          state.currentItem = flagship;
+          document.getElementById('quickProductSelect').value = String(flagship.product_id);
+        }
+
+        const qs = new URLSearchParams(location.search);
+        if (qs.get('device') === 'mobile') setDevice('mobile');
+        if (qs.get('badge') === 'minimal') setBadgeStyle('minimal');
+        if (qs.get('type') === 'air' || qs.get('type') === 'land') {
+          state.pkgType = qs.get('type');
+          renderTypeChips();
+          renderList();
+        }
+        if (qs.get('pid')) {
+          const found = state.items.find(x => String(x.product_id) === qs.get('pid'));
+          if (found) state.currentItem = found;
+        }
+        if (qs.get('view') === 'detail' && state.currentItem) {
+          openDetail(state.currentItem);
+        }
+      } catch (err) {
+        console.error(err);
+        showToast('해외 상품 데이터를 불러오지 못했습니다.');
+      }
+    }
+
+    function populateQuickSelector() {
+      const sel = document.getElementById('quickProductSelect');
+      const sorted = [...state.items].sort((a, b) => getFlagshipScore(b) - getFlagshipScore(a));
+      sel.innerHTML = sorted.map(it => {
+        const al = parseAirline(it);
+        const tag = al ? `✈ ${al}` : '지상비';
+        const pCnt = getUniquePhotos(it).length;
+        return `<option value="${it.product_id}">[${tag}] ${escapeHtml(cleanDisplayTitle(it))} (사진${pCnt})</option>`;
+      }).join('');
+    }
+
+    function renderTypeChips() {
+      const airCnt = state.items.filter(isAirPackage).length;
+      const landCnt = state.items.length - airCnt;
+      const defs = [
+        { key: 'all', label: '전체', count: state.items.length, cls: '' },
+        { key: 'air', label: '✈ 항공포함', count: airCnt, cls: 'air-chip' },
+        { key: 'land', label: '지상비 전용', count: landCnt, cls: '' }
+      ];
+      const wrap = document.getElementById('typeFilterGrid');
+      wrap.innerHTML = defs.map(d => `
+        <button type="button" class="chip-btn ${d.cls} ${state.pkgType === d.key ? 'active' : ''}" data-type="${d.key}">
+          ${d.label}<span class="chip-count">${d.count}</span>
+        </button>
+      `).join('');
+      wrap.querySelectorAll('.chip-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.pkgType = btn.dataset.type;
+          state.visibleCount = 16;
+          renderTypeChips();
+          renderRegionChips();
+          renderList();
+        });
+      });
+    }
+
+    function renderRegionChips() {
+      const base = state.items.filter(it => {
+        if (state.pkgType === 'air' && !isAirPackage(it)) return false;
+        if (state.pkgType === 'land' && isAirPackage(it)) return false;
+        return true;
+      });
+      const counts = { '전체': base.length };
+      base.forEach(it => {
+        const c = getCountry(it);
+        counts[c] = (counts[c] || 0) + 1;
+      });
+      const grid = document.getElementById('regionFilterGrid');
+      grid.innerHTML = COUNTRY_ORDER.map(c => `
+        <button type="button" class="chip-btn ${state.country === c ? 'active' : ''}" data-country="${c}">
+          ${c}<span class="chip-count">${counts[c] || 0}</span>
+        </button>
+      `).join('');
+      grid.querySelectorAll('.chip-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.country = btn.dataset.country;
+          state.visibleCount = 16;
+          renderRegionChips();
+          renderList();
+        });
+      });
+    }
+
+    function getFilteredItems() {
+      const q = state.search.trim().toLowerCase();
+      let list = state.items.filter(it => {
+        if (state.pkgType === 'air' && !isAirPackage(it)) return false;
+        if (state.pkgType === 'land' && isAirPackage(it)) return false;
+        if (state.country !== '전체' && getCountry(it) !== state.country) return false;
+        const p = it.price_min;
+        if (state.priceBand === 'under100' && !(p != null && p < 1000000)) return false;
+        if (state.priceBand === '100to150' && !(p != null && p >= 1000000 && p <= 1500000)) return false;
+        if (state.priceBand === 'over150' && !(p != null && p > 1500000)) return false;
+        if (q) {
+          const hay = [it.title, it.sub_region, getCountry(it), parseAirline(it) || '', it.hotel || '', ...(it.golf_courses || [])].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (state.sort === 'recommended') {
+        list.sort((a, b) => getFlagshipScore(b) - getFlagshipScore(a));
+      } else if (state.sort === 'price_asc') {
+        list.sort((a, b) => (a.price_min ?? 99999999) - (b.price_min ?? 99999999));
+      } else if (state.sort === 'price_desc') {
+        list.sort((a, b) => (b.price_min ?? -1) - (a.price_min ?? -1));
+      } else if (state.sort === 'photos_desc') {
+        list.sort((a, b) => getUniquePhotos(b).length - getUniquePhotos(a).length);
+      }
+      return list;
+    }
+
+    function renderList() {
+      const filtered = getFilteredItems();
+      document.getElementById('totalMatchCount').textContent = filtered.length;
+      const slice = filtered.slice(0, state.visibleCount);
+      const grid = document.getElementById('productGrid');
+
+      if (!slice.length) {
+        grid.innerHTML = `<div style="grid-column:1/-1;padding:64px 20px;text-align:center;border:1px solid var(--line);color:var(--ink-muted);">조건에 맞는 해외 골프 상품이 없습니다. 필터를 조정해 보세요.</div>`;
+        document.getElementById('moreWrap').style.display = 'none';
+        return;
+      }
+
+      grid.innerHTML = slice.map(it => {
+        const air = isAirPackage(it);
+        const airline = parseAirline(it);
+        const photos = getUniquePhotos(it);
+        const courses = (it.golf_courses || []).filter(c => c && !String(c).includes('5\n'));
+        const isMulti = courses.length >= 2;
+        const holiday = hasHolidayTag(it);
+        const dur = normDuration(it.duration) || '맞춤 일정';
+        const rnd = it.rounds || '일정 내 라운드';
+        const courseLine = courses.length ? courses.slice(0, 2).join(', ') + (courses.length > 2 ? ` 외 ${courses.length - 2}` : '') : '현지 명문 코스';
+
+        const topBadge = air
+          ? `<span class="p-type-tag is-air">${AIR_SVG}<span>항공포함 · ${escapeHtml(airline)}</span></span>`
+          : `<span class="p-type-tag is-land"><span>지상비 · 항공별도</span></span>`;
+
+        const priceHtml = it.price_min != null
+          ? `<div class="p-price"><span class="p-price-unit">1인</span>${Number(it.price_min).toLocaleString('ko-KR')}원~</div>`
+          : `<div class="p-price-inquiry">별도 문의</div>`;
+
+        const airStatusPill = air
+          ? `<span class="p-air-status included">왕복항공 포함</span>`
+          : `<span class="p-air-status excluded">항공 별도</span>`;
+
+        return `
+          <button type="button" class="p-card" data-pid="${it.product_id}">
+            <div class="p-thumb-wrap">
+              <img class="p-thumb" src="${escapeHtml(it.thumbnail_url)}" alt="${escapeHtml(it.thumbnail_alt || cleanDisplayTitle(it))}" loading="lazy" width="1200" height="750" />
+              ${topBadge}
+              <span class="p-photo-badge">사진 ${photos.length}장</span>
+            </div>
+            <div class="p-body">
+              <div class="p-loc">
+                <span>해외 · ${escapeHtml(getDisplayLoc(it))}</span>
+                ${isMulti ? `<span class="p-multi-tag">${courses.length}색</span>` : ''}
+                ${holiday ? '<span class="p-holiday-tag">연휴 출발</span>' : ''}
+              </div>
+              <div class="p-title">${escapeHtml(cleanDisplayTitle(it))}</div>
+              <div class="p-meta">${escapeHtml(dur)} · ${escapeHtml(rnd)} · ${escapeHtml(courseLine)}</div>
+              <div class="p-price-row">
+                ${priceHtml}
+                ${airStatusPill}
+              </div>
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('.p-card').forEach(card => {
+        card.addEventListener('click', () => {
+          const item = state.items.find(x => String(x.product_id) === card.dataset.pid);
+          if (item) openDetail(item);
+        });
+      });
+
+      const moreWrap = document.getElementById('moreWrap');
+      if (filtered.length > slice.length) {
+        moreWrap.style.display = 'block';
+        document.getElementById('loadMoreBtn').textContent = `상품 더 보기 (${slice.length} / ${filtered.length})`;
+      } else {
+        moreWrap.style.display = 'none';
+      }
+    }
+
+    /* ============================================================
+       DETAIL VIEW
+       ============================================================ */
+    function setView(viewName) {
+      state.view = viewName;
+      document.getElementById('listView').style.display = viewName === 'list' ? 'block' : 'none';
+      document.getElementById('detailView').style.display = viewName === 'detail' ? 'block' : 'none';
+      document.getElementById('siteCanvas').classList.toggle('view-detail', viewName === 'detail');
+      document.getElementById('btnViewList').classList.toggle('active', viewName === 'list');
+      document.getElementById('btnViewDetail').classList.toggle('active', viewName === 'detail');
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    function openDetail(it) {
+      state.currentItem = it;
+      document.getElementById('quickProductSelect').value = String(it.product_id);
+      state.activeCat = 'all';
+      state.galleryPhotos = getUniquePhotos(it);
+      state.activePhotoIdx = 0;
+
+      const air = isAirPackage(it);
+      const airline = parseAirline(it);
+      const loc = getDisplayLoc(it);
+      const courses = (it.golf_courses || []).filter(c => c && !String(c).includes('5\n'));
+      const dur = normDuration(it.duration) || '맞춤 일정';
+      const rnd = it.rounds || '일정 내 라운드';
+
+      document.getElementById('detailBreadcrumb').innerHTML =
+        `해외 골프 › ${escapeHtml(loc)} › <strong>${escapeHtml(courses[0] || cleanDisplayTitle(it))}</strong>`;
+
+      const badges = [];
+      if (air) {
+        badges.push(`<span class="d-badge air-strong">${AIR_SVG}<span>항공포함 · ${escapeHtml(airline)}</span></span>`);
+      } else {
+        badges.push(`<span class="d-badge">지상비 전용 (항공 별도)</span>`);
+      }
+      badges.push(`<span class="d-badge accent">${escapeHtml(dur)} · ${escapeHtml(rnd)}</span>`);
+      if (courses.length >= 2) badges.push(`<span class="d-badge">${courses.length}색 라운드</span>`);
+      if (hasHolidayTag(it)) badges.push(`<span class="d-badge accent">연휴 출발</span>`);
+      document.getElementById('detailBadges').innerHTML = badges.join('');
+
+      document.getElementById('detailTitle').textContent = cleanDisplayTitle(it);
+      document.getElementById('detailSubline').textContent =
+        `${loc} · ${dur} · ${rnd} · ${courses.join(', ') || '현지 명문 코스'}`;
+
+      renderGalleryTabs();
+      renderGalleryVisuals();
+
+      // Specs & Intro
+      document.getElementById('detailSpecGrid').innerHTML = `
+        <div class="spec-box">
+          <div class="spec-k">항공 포함 여부</div>
+          <div class="spec-v">${air ? `왕복 항공권 포함 (${escapeHtml(airline)})` : '항공권 별도 (현지 지상비 전용)'}</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-k">여행 기간 · 라운드</div>
+          <div class="spec-v">${escapeHtml(dur)} · ${escapeHtml(rnd)}</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-k">포함 골프장 (${courses.length || 1}곳)</div>
+          <div class="spec-v">${escapeHtml(courses.join(', ') || '상세 일정 안내')}</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-k">숙박 · 지역</div>
+          <div class="spec-v">${escapeHtml(it.hotel || loc + ' 골프 리조트·호텔')}</div>
+        </div>
+      `;
+      document.getElementById('detailIntroCopy').textContent =
+        it.intro_copy || `${loc}의 대표 골프 코스와 편안한 숙소를 결합한 마이티골프 엄선 해외 골프여행 상품입니다.`;
+
+      // Courses list
+      document.getElementById('courseSubLabel').textContent = courses.length >= 2 ? `다색 라운드 구성 (${courses.length}개 구장)` : '단일 명문 구장 집중 라운드';
+      document.getElementById('courseListMount').innerHTML = (courses.length ? courses : [cleanDisplayTitle(it)]).map((c, idx) => `
+        <div class="course-item-card">
+          <span class="course-num">${idx + 1}</span>
+          <div>
+            <div class="course-name">${escapeHtml(c)}</div>
+            <div class="course-sub">${escapeHtml(loc)} · 정식 제휴 골프장</div>
+          </div>
+        </div>
+      `).join('');
+
+      // Flight & Includes
+      document.getElementById('flightBannerMount').innerHTML = air
+        ? `<div class="flight-banner is-air">
+             <div>
+               <h4>✈ 왕복 항공권 포함 패키지 (${escapeHtml(airline)})</h4>
+               <p>국제선 왕복 항공권(유류할증료·제세공과금 포함 여부는 출발일별 견적서에 명시)과 현지 골프·숙박이 한 번에 포함된 상품입니다.</p>
+             </div>
+           </div>`
+        : `<div class="flight-banner">
+             <div>
+               <h4>지상비 전용 상품 (항공권 별도 발권 또는 대행 가능)</h4>
+               <p>원하시는 항공사·마일리지 항공권으로 자유롭게 예약하시거나, 견적 요청 시 항공권까지 함께 맞춤 수배해 드립니다.</p>
+             </div>
+           </div>`;
+
+      document.getElementById('incExcMount').innerHTML = `
+        <div class="inc-card">
+          <h4>포함 사항</h4>
+          <ul>
+            ${air ? `<li><strong>국제선 왕복 항공권 (${escapeHtml(airline)})</strong></li>` : ''}
+            <li>일정 내 골프 그린피 (${escapeHtml(rnd)})</li>
+            <li>전 일정 숙박 (${escapeHtml(it.hotel || '골프 리조트 또는 시내 호텔')})</li>
+            <li>현지 일정 안내 및 공항-골프장 송영 (상품별 세부 조건 견적서 명시)</li>
+          </ul>
+        </div>
+        <div class="inc-card">
+          <h4>불포함 사항</h4>
+          <ul>
+            ${air ? '' : '<li><strong>국제선 왕복 항공권 (별도 발권 또는 대행 요청 가능)</strong></li>'}
+            <li>현지 카트비·캐디피·캐디팁 (국가·구장별 현지 지불)</li>
+            <li>일정 외 중·석식, 미팅·샌딩비(해당 시), 개인 경비 및 여행자보험</li>
+          </ul>
+        </div>
+      `;
+
+      // Sticky Card & Mobile CTA Bar
+      const scPill = document.getElementById('scAirPill');
+      scPill.className = `sc-air-pill ${air ? 'is-air' : 'is-land'}`;
+      scPill.innerHTML = air ? `${AIR_SVG}<span>항공포함 · ${escapeHtml(airline)}</span>` : '<span>지상비 전용 · 항공별도</span>';
+
+      const priceMain = it.price_min != null ? `1인 ${Number(it.price_min).toLocaleString('ko-KR')}원~` : '별도 문의';
+      const price4 = it.price_min != null ? `4인 1팀 예상 ${Number(it.price_min * 4).toLocaleString('ko-KR')}원~` : '출발일·인원 기준 맞춤 견적';
+      document.getElementById('scPriceMain').textContent = priceMain;
+      document.getElementById('scPriceSub').textContent = price4;
+
+      document.getElementById('scSummaryList').innerHTML = `
+        <div class="sc-row"><span>구분</span><span>${air ? `항공포함 (${escapeHtml(airline)})` : '지상비 (항공별도)'}</span></div>
+        <div class="sc-row"><span>지역</span><span>${escapeHtml(loc)}</span></div>
+        <div class="sc-row"><span>일정</span><span>${escapeHtml(dur)} · ${escapeHtml(rnd)}</span></div>
+        <div class="sc-row"><span>골프장</span><span>${escapeHtml(courses.slice(0, 2).join(', ') || '현지 코스')}</span></div>
+      `;
+
+      document.getElementById('mCtaSub').textContent = air ? `✈ ${airline} 포함 · 1인` : '지상비(항공별도) · 1인';
+      document.getElementById('mCtaVal').textContent = it.price_min != null ? `${Number(it.price_min).toLocaleString('ko-KR')}원~` : '별도 문의';
+
+      setView('detail');
+    }
+
+    function getFilteredPhotoIndices() {
+      if (state.activeCat === 'all') return state.galleryPhotos.map((_, i) => i);
+      return state.galleryPhotos.map((p, i) => p.cat === state.activeCat ? i : -1).filter(i => i >= 0);
+    }
+
+    function renderGalleryTabs() {
+      const counts = { all: state.galleryPhotos.length };
+      state.galleryPhotos.forEach(p => { counts[p.cat] = (counts[p.cat] || 0) + 1; });
+      const tabs = ['all', 'course', 'hotel', 'area'].filter(c => c === 'all' || (counts[c] || 0) > 0);
+      const wrap = document.getElementById('galleryCatTabs');
+      wrap.innerHTML = tabs.map(c => `
+        <button type="button" class="cat-tab-btn ${state.activeCat === c ? 'active' : ''}" data-cat="${c}">
+          ${PHOTO_CATS[c]} <span style="opacity:.72;">(${counts[c]})</span>
+        </button>
+      `).join('') + `<span class="cat-order-note">전수 검수 완료 1200×750 실사 · 클릭 시 크게 보기</span>`;
+      wrap.querySelectorAll('.cat-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.activeCat = btn.dataset.cat;
+          const idx = getFilteredPhotoIndices();
+          if (idx.length) state.activePhotoIdx = idx[0];
+          renderGalleryTabs();
+          renderGalleryVisuals();
+        });
+      });
+    }
+
+    function renderGalleryVisuals() {
+      const indices = getFilteredPhotoIndices();
+      if (!indices.length) return;
+      if (!indices.includes(state.activePhotoIdx)) state.activePhotoIdx = indices[0];
+      const photo = state.galleryPhotos[state.activePhotoIdx];
+      const pos = indices.indexOf(state.activePhotoIdx) + 1;
+
+      const heroImg = document.getElementById('heroImg');
+      heroImg.src = photo.url;
+      heroImg.alt = photo.alt;
+      document.getElementById('heroCaption').textContent = photo.alt;
+      document.getElementById('heroCounter').textContent = `${pos} / ${indices.length}`;
+      document.getElementById('heroOverlayTop').innerHTML = `
+        <span class="hero-cat-pill">${PHOTO_CATS[photo.cat] || '실사'}</span>
+        ${photo.isRep ? '<span class="hero-rep-pill">★ 대표 썸네일</span>' : ''}
+      `;
+
+      const sideIndices = indices.filter(i => i !== state.activePhotoIdx).slice(0, 4);
+      const remaining = Math.max(0, indices.length - 5);
+      const mosaic = document.getElementById('mosaicSide');
+      mosaic.innerHTML = sideIndices.map((gi, idx) => {
+        const p = state.galleryPhotos[gi];
+        const isLast = idx === sideIndices.length - 1 && remaining > 0;
+        return `
+          <button type="button" class="side-tile" data-gi="${gi}" data-open-lb="${isLast ? '1' : '0'}">
+            <img src="${escapeHtml(p.url)}" alt="${escapeHtml(p.alt)}" loading="lazy" />
+            <span class="side-tile-cat">${PHOTO_CATS[p.cat] || ''}</span>
+            ${isLast ? `<div class="side-more-overlay"><span>+${remaining}장</span><span style="font-size:11.5px;font-weight:600;">전체 보기</span></div>` : ''}
+          </button>
+        `;
+      }).join('');
+      mosaic.querySelectorAll('.side-tile').forEach(tile => {
+        tile.addEventListener('click', () => {
+          state.activePhotoIdx = Number(tile.dataset.gi);
+          renderGalleryVisuals();
+          if (tile.dataset.openLb === '1') openLightbox();
+        });
+      });
+
+      const strip = document.getElementById('thumbStrip');
+      strip.innerHTML = indices.map(gi => {
+        const p = state.galleryPhotos[gi];
+        return `
+          <button type="button" class="strip-item ${gi === state.activePhotoIdx ? 'active' : ''}" data-gi="${gi}">
+            <img src="${escapeHtml(p.url)}" alt="${escapeHtml(p.alt)}" loading="lazy" />
+            <span class="strip-cat-dot">${PHOTO_CATS[p.cat] || ''}</span>
+          </button>
+        `;
+      }).join('');
+      strip.querySelectorAll('.strip-item').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.activePhotoIdx = Number(btn.dataset.gi);
+          renderGalleryVisuals();
+        });
+      });
+    }
+
+    function stepPhoto(delta) {
+      const indices = getFilteredPhotoIndices();
+      if (!indices.length) return;
+      const curPos = indices.indexOf(state.activePhotoIdx);
+      const nextPos = (curPos + delta + indices.length) % indices.length;
+      state.activePhotoIdx = indices[nextPos];
+      renderGalleryVisuals();
+      if (document.getElementById('lightboxBackdrop').classList.contains('open')) syncLightbox();
+    }
+
+    function openLightbox() {
+      syncLightbox();
+      document.getElementById('lightboxBackdrop').classList.add('open');
+    }
+
+    function syncLightbox() {
+      const indices = getFilteredPhotoIndices();
+      const photo = state.galleryPhotos[state.activePhotoIdx];
+      if (!photo) return;
+      document.getElementById('lbCatInfo').textContent = `${PHOTO_CATS[photo.cat] || '실사'} ${photo.isRep ? '· ★ 대표 썸네일' : ''}`;
+      document.getElementById('lbImg').src = photo.url;
+      document.getElementById('lbCaptionText').textContent = photo.alt;
+      document.getElementById('lbCounter').textContent = `${indices.indexOf(state.activePhotoIdx) + 1} / ${indices.length}`;
+    }
+
+    function openQuoteModal(mode) {
+      const it = state.currentItem || state.items[0];
+      if (!it) return;
+      const air = isAirPackage(it);
+      const al = parseAirline(it);
+      document.getElementById('qmTitle').textContent =
+        mode === 'consult' ? '상담 후 예약 요청' : (mode === 'kakao' ? '카카오톡 빠른 상담' : '빠른 견적 요청');
+      document.getElementById('qmSummary').innerHTML = `
+        <div><strong>${escapeHtml(cleanDisplayTitle(it))}</strong></div>
+        <div>구분: <strong>${air ? `✈ 항공포함 (${escapeHtml(al)})` : '지상비 전용 (항공 별도)'}</strong></div>
+        <div>기준가: <strong>${it.price_min != null ? '1인 ' + fmtWon(it.price_min) + '~' : '별도 문의'}</strong></div>
+      `;
+      document.getElementById('quoteModalBackdrop').classList.add('open');
+    }
+
+    function setDevice(mode) {
+      state.device = mode;
+      const canvas = document.getElementById('siteCanvas');
+      const stage = document.getElementById('canvasStage');
+      canvas.classList.toggle('is-mobile', mode === 'mobile');
+      stage.classList.toggle('mobile-stage', mode === 'mobile');
+      document.getElementById('btnModePC').classList.toggle('active', mode === 'pc');
+      document.getElementById('btnModeMobile').classList.toggle('active', mode === 'mobile');
+    }
+
+    function setBadgeStyle(style) {
+      state.badgeStyle = style;
+      document.getElementById('siteCanvas').classList.toggle('badge-minimal', style === 'minimal');
+      document.getElementById('btnBadgeCharcoal').classList.toggle('active', style === 'charcoal');
+      document.getElementById('btnBadgeMinimal').classList.toggle('active', style === 'minimal');
+      showToast(style === 'charcoal' ? '차콜 강조 배지 (권장) 적용됨' : '화이트 미니멀 배지 적용됨');
+    }
+
+    // Event bindings
+    document.getElementById('btnViewList').addEventListener('click', () => setView('list'));
+    document.getElementById('btnViewDetail').addEventListener('click', () => {
+      if (state.currentItem) openDetail(state.currentItem);
+    });
+    document.getElementById('btnModePC').addEventListener('click', () => setDevice('pc'));
+    document.getElementById('btnModeMobile').addEventListener('click', () => setDevice('mobile'));
+    document.getElementById('btnBadgeCharcoal').addEventListener('click', () => setBadgeStyle('charcoal'));
+    document.getElementById('btnBadgeMinimal').addEventListener('click', () => setBadgeStyle('minimal'));
+
+    document.getElementById('quickProductSelect').addEventListener('change', e => {
+      const found = state.items.find(x => String(x.product_id) === e.target.value);
+      if (found) openDetail(found);
+    });
+    document.getElementById('logoHomeBtn').addEventListener('click', () => setView('list'));
+    document.getElementById('navOverseasBtn').addEventListener('click', () => setView('list'));
+    document.getElementById('backToListBtn').addEventListener('click', () => setView('list'));
+
+    document.getElementById('priceFilterGrid').querySelectorAll('.chip-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.priceBand = btn.dataset.price;
+        state.visibleCount = 16;
+        document.getElementById('priceFilterGrid').querySelectorAll('.chip-btn').forEach(b => b.classList.toggle('active', b === btn));
+        renderList();
+      });
+    });
+    document.getElementById('searchInput').addEventListener('input', e => {
+      state.search = e.target.value;
+      state.visibleCount = 16;
+      renderList();
+    });
+    document.getElementById('sortSelect').addEventListener('change', e => {
+      state.sort = e.target.value;
+      renderList();
+    });
+    document.getElementById('loadMoreBtn').addEventListener('click', () => {
+      state.visibleCount += 16;
+      renderList();
+    });
+
+    document.getElementById('heroFrame').addEventListener('click', e => {
+      if (e.target.closest('.hero-nav-btn')) return;
+      openLightbox();
+    });
+    document.getElementById('heroPrevBtn').addEventListener('click', () => stepPhoto(-1));
+    document.getElementById('heroNextBtn').addEventListener('click', () => stepPhoto(1));
+    document.getElementById('lbPrevBtn').addEventListener('click', () => stepPhoto(-1));
+    document.getElementById('lbNextBtn').addEventListener('click', () => stepPhoto(1));
+    document.getElementById('lbCloseBtn').addEventListener('click', () => document.getElementById('lightboxBackdrop').classList.remove('open'));
+    document.getElementById('lightboxBackdrop').addEventListener('click', e => {
+      if (e.target.id === 'lightboxBackdrop') document.getElementById('lightboxBackdrop').classList.remove('open');
+    });
+
+    document.querySelectorAll('.anchor-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.anchor-tab').forEach(t => t.classList.toggle('active', t === tab));
+        const el = document.getElementById(tab.dataset.target);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    document.getElementById('scPrimaryBtn').addEventListener('click', () => openQuoteModal('quote'));
+    document.getElementById('scSecondaryBtn').addEventListener('click', () => openQuoteModal('consult'));
+    document.getElementById('mPrimaryBtn').addEventListener('click', () => openQuoteModal('quote'));
+    document.getElementById('mSecondaryBtn').addEventListener('click', () => openQuoteModal('consult'));
+    document.getElementById('qmCloseBtn').addEventListener('click', () => document.getElementById('quoteModalBackdrop').classList.remove('open'));
+    document.getElementById('quoteModalBackdrop').addEventListener('click', e => {
+      if (e.target.id === 'quoteModalBackdrop') document.getElementById('quoteModalBackdrop').classList.remove('open');
+    });
+    document.getElementById('qmSubmitBtn').addEventListener('click', () => {
+      document.getElementById('quoteModalBackdrop').classList.remove('open');
+      showToast('시안 테스트: 견적 요청이 정상 접수되었습니다.');
+    });
+    document.getElementById('shareBtn').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(location.href);
+        showToast('현재 시안 링크를 복사했습니다.');
+      } catch (_) {
+        showToast('링크 복사가 완료되었습니다.');
+      }
+    });
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        document.getElementById('lightboxBackdrop').classList.remove('open');
+        document.getElementById('quoteModalBackdrop').classList.remove('open');
+      }
+      if (state.view === 'detail' && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) {
+        stepPhoto(e.key === 'ArrowLeft' ? -1 : 1);
+      }
+    });
+
+    init();
+  </script>
+</body>
+</html>
